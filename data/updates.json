@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-03T11:56:35.984Z",
+ "generatedAt": "2026-12-03T16:43:20.347Z",
  "repo": "cahimanshukakdedata-png/regulatory-register-v1",
- "newThisRun": 78,
+ "newThisRun": 49,
  "sources": [
   {
    "id": "icai-home",
@@ -14,8 +14,8 @@
    "fetched": 36,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 1139
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 1289
   },
   {
    "id": "news-acc",
@@ -28,8 +28,8 @@
    "fetched": 46,
    "kept": 12,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 337
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 376
   },
   {
    "id": "nfra-home",
@@ -42,8 +42,8 @@
    "fetched": 24,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 1558
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 1772
   },
   {
    "id": "taxguru-ca",
@@ -56,8 +56,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 779
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 1015
   },
   {
    "id": "rbi-notifications",
@@ -68,10 +68,10 @@
    "url": "https://www.rbi.org.in/notifications_rss.xml",
    "ok": true,
    "fetched": 10,
-   "kept": 4,
+   "kept": 5,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 104
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 897
   },
   {
    "id": "rbi-press",
@@ -82,10 +82,10 @@
    "url": "https://www.rbi.org.in/pressreleases_rss.xml",
    "ok": true,
    "fetched": 10,
-   "kept": 3,
+   "kept": 4,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 725
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 851
   },
   {
    "id": "taxguru-rbi",
@@ -98,8 +98,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 806
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 785
   },
   {
    "id": "cbic-gst",
@@ -112,8 +112,8 @@
    "fetched": 20,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 1435
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 1424
   },
   {
    "id": "gst-council",
@@ -126,8 +126,8 @@
    "fetched": 20,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 2016
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 1959
   },
   {
    "id": "gst-portal-news",
@@ -140,8 +140,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 1667
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 1604
   },
   {
    "id": "news-gst",
@@ -151,11 +151,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(CBIC%20OR%20GSTN%20OR%20%22GST%20Council%22%20OR%20CGST)%20(notification%20OR%20circular%20OR%20advisory%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 39,
-   "kept": 22,
+   "fetched": 44,
+   "kept": 23,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 302
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 381
   },
   {
    "id": "taxguru-gst",
@@ -168,8 +168,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 3510
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 1807
   },
   {
    "id": "cbdt-communications",
@@ -182,8 +182,8 @@
    "fetched": 4,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 3922
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 4180
   },
   {
    "id": "itd-latest",
@@ -196,8 +196,8 @@
    "fetched": 39,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 1326
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 3176
   },
   {
    "id": "news-it",
@@ -207,11 +207,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=CBDT%20(notification%20OR%20circular%20OR%20%22due%20date%22%20OR%20extended%20OR%20scheme)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 58,
+   "fetched": 55,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 308
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 378
   },
   {
    "id": "taxguru-it",
@@ -224,8 +224,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 1684
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 977
   },
   {
    "id": "epfo-home",
@@ -238,8 +238,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai; page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 43031
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 31965
   },
   {
    "id": "esic-home",
@@ -252,8 +252,8 @@
    "fetched": 52,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 57768
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 81485
   },
   {
    "id": "news-labour",
@@ -263,11 +263,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(EPFO%20OR%20ESIC%20OR%20%22labour%20code%22)%20(notification%20OR%20circular%20OR%20rules%20OR%20extended%20OR%20deadline)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 33,
-   "kept": 7,
+   "fetched": 41,
+   "kept": 10,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 275
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 339
   },
   {
    "id": "cgtmse",
@@ -280,8 +280,8 @@
    "fetched": 1,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 46595
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 57445
   },
   {
    "id": "maitri-mh",
@@ -295,7 +295,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": "2026-11-15T19:52:20.998Z",
-   "ms": 101265
+   "ms": 100458
   },
   {
    "id": "msme-ministry",
@@ -308,8 +308,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 2212
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 1958
   },
   {
    "id": "nabard",
@@ -322,8 +322,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 57674
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 46335
   },
   {
    "id": "news-loan-central",
@@ -336,8 +336,8 @@
    "fetched": 59,
    "kept": 19,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 412
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 483
   },
   {
    "id": "news-loan-east",
@@ -347,11 +347,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22West%20Bengal%22%20OR%20Odisha%20OR%20Jharkhand%20OR%20Chhattisgarh%20OR%20Assam%20OR%20%22North%20East%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 32,
-   "kept": 10,
+   "fetched": 65,
+   "kept": 13,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 306
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 425
   },
   {
    "id": "news-loan-farm",
@@ -361,11 +361,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(NABARD%20OR%20%22Kisan%20Credit%20Card%22%20OR%20%22agriculture%20subsidy%22%20OR%20%22food%20processing%20subsidy%22%20OR%20PMFME)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20notification)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 22,
-   "kept": 4,
+   "fetched": 46,
+   "kept": 8,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 255
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 727
   },
   {
    "id": "news-loan-mh",
@@ -375,11 +375,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20(government%20OR%20notified%20OR%20launched%20OR%20guidelines)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 26,
-   "kept": 2,
+   "fetched": 20,
+   "kept": 1,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 294
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 268
   },
   {
    "id": "news-loan-north",
@@ -389,11 +389,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22Uttar%20Pradesh%22%20OR%20Delhi%20OR%20Punjab%20OR%20Haryana%20OR%20Bihar%20OR%20Uttarakhand%20OR%20%22Himachal%20Pradesh%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 31,
-   "kept": 6,
+   "fetched": 69,
+   "kept": 16,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 324
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 419
   },
   {
    "id": "news-loan-south",
@@ -403,11 +403,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22Tamil%20Nadu%22%20OR%20Karnataka%20OR%20Telangana%20OR%20%22Andhra%20Pradesh%22%20OR%20Kerala)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 30,
-   "kept": 8,
+   "fetched": 32,
+   "kept": 9,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 318
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 352
   },
   {
    "id": "news-loan-west",
@@ -418,10 +418,10 @@
    "url": "https://news.google.com/rss/search?q=(Gujarat%20OR%20%22Madhya%20Pradesh%22%20OR%20Rajasthan%20OR%20Goa)%20(subsidy%20OR%20%22industrial%20policy%22%20OR%20incentive%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
    "fetched": 30,
-   "kept": 10,
+   "kept": 11,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 274
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 322
   },
   {
    "id": "pmegp-kvic",
@@ -435,7 +435,7 @@
    "kept": 0,
    "error": "website address could not be found (DNS)",
    "lastOk": "2026-12-02T00:11:53.867Z",
-   "ms": 63220
+   "ms": 76810
   },
   {
    "id": "sidbi",
@@ -448,8 +448,8 @@
    "fetched": 1,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 3443
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 3476
   },
   {
    "id": "mca-home",
@@ -462,8 +462,8 @@
    "fetched": 33,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 682
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 873
   },
   {
    "id": "news-mca",
@@ -473,11 +473,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=MCA%20(%22general%20circular%22%20OR%20notification%20OR%20%22Companies%20Act%22%20OR%20LLP%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 41,
-   "kept": 17,
+   "fetched": 49,
+   "kept": 22,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 345
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 633
   },
   {
    "id": "taxguru-company",
@@ -490,8 +490,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 797
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 949
   },
   {
    "id": "taxguru-corporate",
@@ -504,7 +504,7 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
+   "lastOk": "2026-12-03T16:43:20.347Z",
    "ms": 907
   },
   {
@@ -519,7 +519,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": null,
-   "ms": 155303
+   "ms": 137936
   },
   {
    "id": "news-mh",
@@ -529,11 +529,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(%22profession%20tax%22%20OR%20MahaGST%20OR%20%22stamp%20duty%22%20OR%20%22amnesty%20scheme%22)%20when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 17,
-   "kept": 13,
+   "fetched": 50,
+   "kept": 20,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 230
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 368
   },
   {
    "id": "sebi-rss",
@@ -544,10 +544,10 @@
    "url": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
    "fetched": 30,
-   "kept": 8,
+   "kept": 9,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 1613
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 2037
   },
   {
    "id": "taxguru-sebi",
@@ -560,8 +560,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 1300
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 1029
   },
   {
    "id": "news-tds",
@@ -571,14 +571,850 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(TDS%20OR%20TCS%20OR%20TRACES)%20(CBDT%20OR%20notification%20OR%20%22due%20date%22%20OR%20form)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 28,
-   "kept": 11,
+   "fetched": 29,
+   "kept": 10,
    "note": "",
-   "lastOk": "2026-12-03T11:56:35.984Z",
-   "ms": 280
+   "lastOk": "2026-12-03T16:43:20.347Z",
+   "ms": 290
   }
  ],
  "items": [
+  {
+   "id": "27887d818c38",
+   "area": "fema",
+   "sourceId": "rbi-notifications",
+   "source": "RBI notifications",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+   "published": "2026-12-03T18:35:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "RBI/2026-27/320 A.P. (DIR Series) Circular No. 30 December 03, 2026 To, All Authorised Dealers Madam / Sir, Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment Attention of Authorised Dealers is invited to the Master Direction - Risk Management and Inter-Bank…",
+   "notes": [
+    "Attention of Authorised Dealers is invited to the Master Direction - Risk Management and Inter-Bank Dealings dated July 05, 2016, as amended from time to time, and the A.P.",
+    "FERR in respect of contracts undertaken on or before the date of this Circular shall continue to be maintained in terms of A.P.",
+    "However, the FERR maintained for foreign exchange derivative transactions undertaken on or before December 03, 2026 shall continue to be maintained till the termination of such contracts."
+   ],
+   "refs": [
+    "Circular No. 30",
+    "Circular No. 26",
+    "Circular No. 24",
+    "Circular No. 03"
+   ],
+   "deadlines": [
+    {
+     "date": "2026-12-03",
+     "kind": "deadline",
+     "context": "However, the FERR maintained for foreign exchange derivative transactions undertaken on or before December 03, 2026 shall continue to be maintained till the termination of such contracts."
+    }
+   ]
+  },
+  {
+   "id": "2db8c9e0c5b6",
+   "area": "fema",
+   "sourceId": "rbi-press",
+   "source": "RBI press releases",
+   "official": true,
+   "publisher": "",
+   "type": "Update",
+   "title": "RBI issues ‘Guidance on Regulatory Principles for Model Risk Management, 2026’",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+   "published": "2026-12-03T18:55:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The Reserve bank of India had issued the draft ‘Guidance on Regulatory Principles for Model Risk Management’ on June 24, 2026, inviting feedback from stakeholders until July 24, 2026. 2. The feedback received on the draft Guidance has been examined and consequent modifications, as deemed…",
+   "notes": [
+    "The Reserve bank of India had issued the draft ‘Guidance on Regulatory Principles for Model Risk Management’ on June 24, 2026, inviting feedback from stakeholders until July 24, 2026."
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "376a7e307e2c",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | GSTAT Pune Sets Aside Interest on Erroneous GST Refund Without Proven ITC Utilisation",
+   "link": "https://taxguru.in/goods-and-service-tax/gstat-pune-sets-interest-erroneous-gst-refund-without-proven-itc-utilisation.html",
+   "published": "2026-12-03T14:26:25.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post GSTAT Pune Sets Aside Interest on Erroneous GST Refund Without Proven ITC Utilisation appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "fb75c6dd58c5",
+   "area": "tds",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Update",
+   "title": "Goods and Services Tax | GST Amendments w.e.f. 1st November 2026 – Comparison Chart",
+   "link": "https://taxguru.in/goods-and-service-tax/gst-amendments-w-e-f-1-november-2026-comparison-chart.html",
+   "published": "2026-12-03T14:24:46.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "Compare GST amendments from 1 November 2026 covering CGST provisions, refunds, rates, ITC, registration, reverse charge, TDS and key judgments.The post GST Amendments w.e.f. 1st November 2026 – Comparison Chart appeared first on TaxGuru.",
+   "notes": [
+    "The article examines the extension of reverse charge and GST TDS requirements to specified scrap categories and used cooking oil, alongside changes affecting motor vehicle rentals and e-commerce operators.",
+    "It distinguishes measures described as effective from November 2026 from those scheduled for later dates or requiring further legislative amendments.",
+    "From 1 November 2026, three CGST Act amendments (Finance Act, 2026), a large set of CGST Rules amendments and nine rate notifications come into force."
+   ],
+   "refs": [
+    "S.O. 5791(E)"
+   ],
+   "deadlines": []
+  },
+  {
+   "id": "66999f3d1245",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | GST Penalty Order Beyond Mandatory Seven-Day Timeline Under Section 129(3) Invalid: GSTAT Thiruvananthapuram",
+   "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-order-mandatory-day-timeline-section-129-3-invalid-gstat-thiruvananthapuram.html",
+   "published": "2026-12-03T14:07:06.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post GST Penalty Order Beyond Mandatory Seven-Day Timeline Under Section 129(3) Invalid: GSTAT Thiruvananthapuram appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "221a9a96bc00",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | Unsigned GST Order Challenge Disposed of Following Telangana Full Bench Ruling",
+   "link": "https://taxguru.in/goods-and-service-tax/unsigned-gst-order-challenge-disposed-telangana-full-bench-ruling.html",
+   "published": "2026-12-03T13:18:18.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Unsigned GST Order Challenge Disposed of Following Telangana Full Bench Ruling appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "1832e2f27faf",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Advisory",
+   "title": "Goods and Services Tax | GST on Renting of Immovable Property: 46 Practical FAQs on RCM, ITC and Hotels",
+   "link": "https://taxguru.in/goods-and-service-tax/gst-renting-immovable-property-46-practical-faqs-rcm-itc-hotels.html",
+   "published": "2026-12-03T13:10:09.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "46 GST FAQs on residential and commercial rent, RCM, hostels, PGs, hotel rates, ITC, registration and OYO leasing, updated to 3 December 2026.The post GST on Renting of Immovable Property: 46 Practical FAQs on RCM, ITC and Hotels appeared first on TaxGuru.",
+   "notes": [
+    "Renting of a residential dwelling by any person to a registered person (w.e.f. 18.07.2022);",
+    "A: With effect from 18.07.2022, the exemption does not apply and the registered tenant must pay GST at 18% under reverse charge.",
+    "determine the time of supply – for RCM supplies from unregistered persons, the earlier of the date of payment and the date of issue of the self-invoice (Section 13(3), as amended w.e.f. 01.11.2024);"
+   ],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-01-01",
+     "kind": "effective",
+     "context": "New: With effect from 01.01.2027, taxpayers covered under e-invoicing will also have to generate an e-invoice (IRN) for self-invoices raised for supplies received from unregistered persons under RCM, which would cover rent paid to unregistered landlords."
+    }
+   ]
+  },
+  {
+   "id": "cff1e94456e8",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | GST ITC Blocking Permissible Only on Grounds Specified Under Rule 86A: Madras HC",
+   "link": "https://taxguru.in/goods-and-service-tax/gst-itc-blocking-permissible-grounds-rule-86a-madras-hc.html",
+   "published": "2026-12-03T12:20:42.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post GST ITC Blocking Permissible Only on Grounds Specified Under Rule 86A: Madras HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "b8ddbf50ab6e",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | GST Recovery Without Intimation Cannot Frustrate Statutory Right of Appeal: Telangana HC",
+   "link": "https://taxguru.in/goods-and-service-tax/gst-recovery-without-intimation-cannot-frustrate-statutory-appeal-telangana-hc.html",
+   "published": "2026-12-03T12:20:07.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post GST Recovery Without Intimation Cannot Frustrate Statutory Right of Appeal: Telangana HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "45e68b63e5a4",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | GST Department Must Pursue Revenue Appeals with Due Diligence: GSTAT Lucknow",
+   "link": "https://taxguru.in/goods-and-service-tax/gst-department-pursue-revenue-appeals-due-diligence-gstat-lucknow.html",
+   "published": "2026-12-03T12:06:44.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post GST Department Must Pursue Revenue Appeals with Due Diligence: GSTAT Lucknow appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "13369f042517",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | Inverted Duty Structure Refund Not Restricted to Manufacturers: GSTAT Lucknow",
+   "link": "https://taxguru.in/goods-and-service-tax/inverted-duty-structure-refund-not-restricted-manufacturers-gstat-lucknow.html",
+   "published": "2026-12-03T12:02:47.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Inverted Duty Structure Refund Not Restricted to Manufacturers: GSTAT Lucknow appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "91d7c11f7297",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | GST Confiscation Cannot Be Invoked Merely for Excess Stock or Non-Production of Books: GSTAT Lucknow",
+   "link": "https://taxguru.in/goods-and-service-tax/gst-confiscation-cannot-invoked-excess-stock-non-production-books-gstat-lucknow.html",
+   "published": "2026-12-03T12:00:46.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post GST Confiscation Cannot Be Invoked Merely for Excess Stock or Non-Production of Books: GSTAT Lucknow appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "e58bb7758ddc",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | Separate UP State E-Way Bill Not Mandatory Between 1 February and 31 March 2018: GSTAT Lucknow",
+   "link": "https://taxguru.in/goods-and-service-tax/separate-state-bill-not-mandatory-1-february-31-march-2018-gstat-lucknow.html",
+   "published": "2026-12-03T11:59:42.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Separate UP State E-Way Bill Not Mandatory Between 1 February and 31 March 2018: GSTAT Lucknow appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "fd657b55833a",
+   "area": "it",
+   "sourceId": "news-it",
+   "source": "News search: Income tax",
+   "official": false,
+   "publisher": "A2Z Taxcorp LLP",
+   "type": "Notification",
+   "title": "CBDT Declares Notification Introducing Rule 288A and Form No. 180A for New Development Bank as Null and Void",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOUNNaHFWa1lnSzVRcnlrcV9NVDhEVjZ2c1V1T09UR0VlamlRZ041X2xGMkxYX04yZVphNnk4WGstdmlneGNEVHZDbzd3MENpV0JRWlRMOEpoeVdyQ1VYZUJtZXRFZ1ZOeEh2b0ZfcW9UdDZQdk5fVDVoMG9LU2l6T0dmRi1mTGxqLVBOZjFoYk4wVnBGQ3lWQ2JKTXd0c2VfalF4MndfN2hiby1NYTBjT1JLUGl4RXRZY3htZ09wX1pRbXEwVW0ySHhJUQ?oc=5",
+   "published": "2026-12-03T13:36:08.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "6da676e78b3d",
+   "area": "it",
+   "sourceId": "news-it",
+   "source": "News search: Income tax",
+   "official": false,
+   "publisher": "SAG Infotech Official Tax Blog",
+   "type": "Update",
+   "title": "CBDT Grants Income Tax Exemption to Statue of Unity Authority Effective from TY 2026-27",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVNsRmZQRlhudnlrekR2b0NyVkxkQjhpZ0dBZ3JGSzRPXzIxeWo0Q01WVWR1WThsMUJsaFQyTHpLQUhjNVJieV9STTlKNV95ajBXbWlpcXpKOHdWUF9vaGNJZ0RHcXR3TEtfZG5nblUxbmJDVzRGZzFiS3BlRndudHdWLWthVXVfbHVlazZQaDByUFBPU3hUeHVYVnhFNHc?oc=5",
+   "published": "2026-12-03T12:22:46.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "34a88f04dc50",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Reassessment Notice Issued Outside Faceless Assessment Scheme Invalid: Bombay HC",
+   "link": "https://taxguru.in/income-tax/reassessment-notice-issued-faceless-assessment-scheme-invalid-bombay-high-court.html",
+   "published": "2026-12-03T16:40:15.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Reassessment Notice Issued Outside Faceless Assessment Scheme Invalid: Bombay HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "600d7fa4542b",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Section 263 Cannot Revise Assessment of Non-Existent Company: ITAT Mumbai",
+   "link": "https://taxguru.in/income-tax/section-263-cannot-revise-assessment-non-existent-company-itat-mumbai.html",
+   "published": "2026-12-03T16:39:30.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Section 263 Cannot Revise Assessment of Non-Existent Company: ITAT Mumbai appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "439749db4757",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Fallow Portions Did Not Change Agricultural Character of Land Sold: ITAT Mumbai",
+   "link": "https://taxguru.in/income-tax/fallow-portions-not-change-agricultural-character-land-sold-itat-mumbai.html",
+   "published": "2026-12-03T14:05:34.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Fallow Portions Did Not Change Agricultural Character of Land Sold: ITAT Mumbai appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "724c1cd7125b",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Uncorroborated Third-Party Excel Data Cannot Justify Unexplained Investment Addition: ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/uncorroborated-party-excel-data-cannot-justify-unexplained-investment-addition.html",
+   "published": "2026-12-03T14:02:42.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Uncorroborated Third-Party Excel Data Cannot Justify Unexplained Investment Addition: ITAT Delhi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "8b611c26e8e9",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Supreme Court Dismisses Revenue SLPs in Mechanical Section 153D Approval Cases",
+   "link": "https://taxguru.in/income-tax/supreme-court-dismisses-revenue-slps-mechanical-section-153d-approval-cases.html",
+   "published": "2026-12-03T13:57:35.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Supreme Court Dismisses Revenue SLPs in Mechanical Section 153D Approval Cases appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "38c192e243b2",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Uncorroborated Survey Disclosure Cannot Justify 8% Profit Estimate: ITAT Ranchi",
+   "link": "https://taxguru.in/income-tax/uncorroborated-survey-disclosure-cannot-justify-8-percent-profit-estimate-itat-ranchi.html",
+   "published": "2026-12-03T12:35:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Uncorroborated Survey Disclosure Cannot Justify 8% Profit Estimate: ITAT Ranchi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "cde356391ae5",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Incorrect Capital Loss Set-Off Claim Does Not Constitute Misreporting: ITAT Hyderabad",
+   "link": "https://taxguru.in/income-tax/incorrect-capital-loss-set-off-claim-does-not-constitute-misreporting-itat-hyderabad.html",
+   "published": "2026-12-03T12:22:33.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Incorrect Capital Loss Set-Off Claim Does Not Constitute Misreporting: ITAT Hyderabad appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "09fd16d49d91",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Suppressed Sales Alone Cannot Justify Reassessment Beyond Six Years: ITAT Chennai",
+   "link": "https://taxguru.in/income-tax/suppressed-sales-cannot-justify-reassessment-years-itat-chennai.html",
+   "published": "2026-12-03T12:22:18.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Suppressed Sales Alone Cannot Justify Reassessment Beyond Six Years: ITAT Chennai appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "3236572eb523",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Mere Notice Cannot Substitute Effective Hearing U/s 250(2)(a): ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/mere-notice-cannot-substitute-effective-hearing-250-2-itat-delhi.html",
+   "published": "2026-12-03T12:15:12.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Mere Notice Cannot Substitute Effective Hearing U/s 250(2)(a): ITAT Delhi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "637d00f82bfe",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Liquidated Damages Cannot Be Recovered Without Establishing Loss: Kerala HC",
+   "link": "https://taxguru.in/income-tax/liquidated-damages-cannot-recovered-without-establishing-loss-kerala-hc.html",
+   "published": "2026-12-03T12:08:38.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Liquidated Damages Cannot Be Recovered Without Establishing Loss: Kerala HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "c9e9d753d1b8",
+   "area": "tds",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Section 194J TDS Alone Cannot Justify Section 44ADA Taxation of YouTubers & Influencers: ITAT Chandigarh",
+   "link": "https://taxguru.in/income-tax/section-194j-tds-cannot-justify-section-44ada-taxation-youtubers-influencers-itat-chandigarh.html",
+   "published": "2026-12-03T11:58:22.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Section 194J TDS Alone Cannot Justify Section 44ADA Taxation of YouTubers & Influencers: ITAT Chandigarh appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "4eb475de3076",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Three-Year Gap Between Cash Withdrawal and Redeposit Cannot Alone Justify Section 69A Addition: ITAT Jaipur",
+   "link": "https://taxguru.in/income-tax/year-gap-cash-withdrawal-redeposit-cannot-justify-section-69a-addition-itat-jaipur.html",
+   "published": "2026-12-03T11:57:01.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Three-Year Gap Between Cash Withdrawal and Redeposit Cannot Alone Justify Section 69A Addition: ITAT Jaipur appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "4ca51de7f15c",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Revenue’s Disagreement With ITAT Order Cannot Deny Charitable Exemption: ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/revenues-disagreement-itat-order-cannot-deny-charitable-exemption-itat-delhi.html",
+   "published": "2026-12-03T11:39:38.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Revenue’s Disagreement With ITAT Order Cannot Deny Charitable Exemption: ITAT Delhi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "6a4f64ccbcd0",
+   "area": "mca",
+   "sourceId": "taxguru-company",
+   "source": "TaxGuru Company Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Company Law | Foreign Liaison Office Not Carrying on Business in India Not a Foreign Company U/s 2(42): Delhi HC",
+   "link": "https://taxguru.in/company-law/foreign-liaison-office-not-carrying-business-india-not-foreign-company-2-42-delhi-hc.html",
+   "published": "2026-12-03T12:17:24.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Foreign Liaison Office Not Carrying on Business in India Not a Foreign Company U/s 2(42): Delhi HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "960f04547133",
+   "area": "mca",
+   "sourceId": "taxguru-company",
+   "source": "TaxGuru Company Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Company Law | Statement of Affairs Not Mandatory With Winding Up Petition Filed by Contributory: NCLAT Delhi",
+   "link": "https://taxguru.in/company-law/statement-affairs-not-mandatory-winding-petition-filed-contributory-nclat-delhi.html",
+   "published": "2026-12-03T12:17:01.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Statement of Affairs Not Mandatory With Winding Up Petition Filed by Contributory: NCLAT Delhi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "de4873e7e6d1",
+   "area": "mca",
+   "sourceId": "taxguru-company",
+   "source": "TaxGuru Company Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Company Law | NCLT Bengaluru Approves Merger of Meridian Medical Research & Hospital with Narayana Hrudayalaya",
+   "link": "https://taxguru.in/company-law/nclt-bengaluru-approves-merger-meridian-medical-research-hospital-narayana-hrudayalaya.html",
+   "published": "2026-12-03T12:12:32.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post NCLT Bengaluru Approves Merger of Meridian Medical Research & Hospital with Narayana Hrudayalaya appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "626dddb45be6",
+   "area": "mca",
+   "sourceId": "taxguru-company",
+   "source": "TaxGuru Company Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Company Law | NCLT Chandigarh Approves Panasonic India Demerger Scheme With Effect From 1 April 2026",
+   "link": "https://taxguru.in/company-law/nclt-chandigarh-approves-panasonic-india-demerger-scheme-effect-1-april-2026.html",
+   "published": "2026-12-03T12:11:38.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post NCLT Chandigarh Approves Panasonic India Demerger Scheme With Effect From 1 April 2026 appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "78e1e8e9ea29",
+   "area": "mca",
+   "sourceId": "taxguru-company",
+   "source": "TaxGuru Company Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Company Law | US Sanctions Cannot Justify Non-Payment of Undisputed Operational Debt: NCLT Mumbai",
+   "link": "https://taxguru.in/company-law/sanctions-cannot-justify-non-payment-undisputed-operational-debt-nclt-mumbai.html",
+   "published": "2026-12-03T12:07:57.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post US Sanctions Cannot Justify Non-Payment of Undisputed Operational Debt: NCLT Mumbai appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "1f400dc55af1",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Judgment",
+   "title": "NCLT Bengaluru Approves Merger of Meridian Medical Research & Hospital with Narayana Hrudayalaya",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYWpfWW8tZXpFWnN4MkdmYXFiVEMwOVhMRUZ1dHJEa0JpRGVJdTlidkZ0bm4zUktRUmFpSVZmNW01Ym15bGpMTG44Y2haZXdrZWpaYkZUdEd0WTFMU25XRGhlUWJRSWl2c1RQVGRBTUtaUmxVcTNTTGd3OVFlUE54dFdaNGRfT1VfZzdySHBpS3hXSmxmYjVOTnh2dThpT2hWSFpVeDNyTXRCSlk3Z0ptc2M3SVdxOF9FdzczaTdwMA?oc=5",
+   "published": "2026-12-03T12:12:32.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "4fa107a850de",
+   "area": "mca",
+   "sourceId": "taxguru-corporate",
+   "source": "TaxGuru Corporate Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Corporate Law | Cheque Bounce Complaint Not Maintainable Without Proof of Payee’s Proprietorship: HP HC",
+   "link": "https://taxguru.in/corporate-law/cheque-bounce-complaint-not-maintainable-without-proof-payees-proprietorship-hp-hc.html",
+   "published": "2026-12-03T12:27:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Cheque Bounce Complaint Not Maintainable Without Proof of Payee’s Proprietorship: HP HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "4e2ce5680395",
+   "area": "mca",
+   "sourceId": "taxguru-corporate",
+   "source": "TaxGuru Corporate Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Corporate Law | Multiple Cheque Bounce Complaints Alone Do Not Prove Moneylending Business: HP HC",
+   "link": "https://taxguru.in/corporate-law/mere-filing-multiple-cheque-bounce-complaints-cannot-establish-moneylending-business-himachal-pradesh-hc.html",
+   "published": "2026-12-03T12:26:19.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Multiple Cheque Bounce Complaints Alone Do Not Prove Moneylending Business: HP HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "dedaec705d40",
+   "area": "mca",
+   "sourceId": "taxguru-corporate",
+   "source": "TaxGuru Corporate Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Corporate Law | Business Loan Recovery Suit Constitutes Commercial Dispute Even Without Mercantile Documents: Calcutta HC",
+   "link": "https://taxguru.in/corporate-law/business-loan-recovery-suit-constitutes-commercial-dispute-without-mercantile-documents-calcutta-hc.html",
+   "published": "2026-12-03T12:02:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Business Loan Recovery Suit Constitutes Commercial Dispute Even Without Mercantile Documents: Calcutta HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "dd40c8fe62ff",
+   "area": "mca",
+   "sourceId": "taxguru-corporate",
+   "source": "TaxGuru Corporate Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Corporate Law | Contract Termination for Quoting Tax-Exclusive Rates as Per Tender Terms Illegal: Kerala HC",
+   "link": "https://taxguru.in/corporate-law/contract-termination-quoting-tax-exclusive-rates-tender-terms-illegal-kerala-high-court.html",
+   "published": "2026-12-03T04:41:08.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "The post Contract Termination for Quoting Tax-Exclusive Rates as Per Tender Terms Illegal: Kerala HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "8ea8a27869da",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Article",
+   "title": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
+   "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html",
+   "published": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
+   "notes": [
+    "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "f8998f162c11",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Article",
+   "title": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
+   "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html",
+   "published": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
+   "notes": [
+    "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "04b3f417d1d1",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Article",
+   "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+   "published": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "d5342b0554d6",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Article",
+   "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
+   "published": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "be6e31d45773",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Article",
+   "title": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+   "published": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "ce103b799d16",
+   "area": "mh",
+   "sourceId": "news-mh",
+   "source": "News search: Maharashtra levies",
+   "official": false,
+   "publisher": "A2Z Taxcorp LLP",
+   "type": "Advisory",
+   "title": "Maharashtra Government Launches Online Appeal Filing Facility under MVAT and CST Acts on MahaGST Portal",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUU9HV1NmYjdaNXQ4YVRON19qbzIzRkFaVnFOcHdVUU9EQmdNcTdsUjBKdUdKM21sUmRTY2J2Tkpkd2dmSzR6SHk3R1hnOVFJcFBnU1M1bUltRkNvdlBOMWstZ21oaTQzYU1rR2E0U0cyeHlvQVpkQ2VuUnl6eU5JZVV2NmszclpfZzRqZ3Z5cE9USER6SlRQTjRDcWdWTlkySHZsc1RXOFI2QVNLb1pTWXhPblE1eVp2OTl2QjZ2S3dhYUpEU2c?oc=5",
+   "published": "2026-12-03T13:36:11.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "06382ebae9ee",
+   "area": "loan",
+   "sourceId": "news-loan-west",
+   "source": "News search: Gujarat, MP, Rajasthan, Goa",
+   "official": false,
+   "publisher": "The Hawk",
+   "type": "Scheme",
+   "title": "Only firms with assured supply of critical minerals eligible for incentive scheme: Govt",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYnVvNVJhT1VjRW00bWNJcklWYURPV0hieHp0RV92X2lySU4tS0E1NUdmRHhIUXJvUWQxMWEtYTB1YzY3SDVlR2ExVlpHNTh3bjNscnhILVF3dFV1clE2TTl3YVpLdDNKU0hDaUlQS1J2X1dNLXVQTTNwelVrWlJiYTAwdTFpLU1IUVhmdWxiMDZqMHQ2TTBsWTdkNGV5VThIaEJKZEViNEo4OUZNMnBKUXJzTHNtQ2VjQ2Y2NVQ1d2VocDF0ZUNqZVVPdEVlcm9D?oc=5",
+   "published": "2026-12-03T16:07:46.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "16da34d4467f",
+   "area": "loan",
+   "sourceId": "news-loan-south",
+   "source": "News search: southern states",
+   "official": false,
+   "publisher": "LiveChennai",
+   "type": "Scheme",
+   "title": "Vetri Veedu Scheme: How to Apply for the ₹5 Lakh Housing Subsidy",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByWTh3cms1ejNlajVoRW5Ra3JON2JobkY3WmtHa0NPUUJNV0wtWDIzZEo4OUdVT0NZeEdpVmNacXdFZHVQTUtHWnk0b3hxYlNUTzdQd2lwdjVYd1FoWlFIS0dKT1JXT1NJeXBFdFM2Yw?oc=5",
+   "published": "2026-12-03T08:53:07.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "e6c66a0721f7",
+   "area": "loan",
+   "sourceId": "news-loan-farm",
+   "source": "News search: agriculture and MSME credit",
+   "official": false,
+   "publisher": "Kashmir Convener",
+   "type": "Update",
+   "title": "NABARD Launches Campaign to Promote Entrepreneurship Among Rural Youth in Anantnag",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb0ZGTGpVQkNISkZJODlLb185eDE4LWZwQ1FCSVc5TWZIbGZ4LWRFMGtLMkducS1sUHlRNHVtSEFVaEg2Mmp6Vk9hWmFHbC1oNUhZQlpBOXdUQ2MxOUNaMUF4NkxVdHVwcEEzSnNuSjNMb0w4aG45Z09faXN2Z1RVX2FybUs3LVBKNjVkcTI4NHNQdGtMNUUzOVdfcjJYaXBkTGp0dUtjZFV5cUdnTWFEUg?oc=5",
+   "published": "2026-12-03T16:04:16.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
   {
    "id": "a8c8c347183d",
    "area": "it",
@@ -1575,7 +2411,10 @@
    "summary": "",
    "notes": [],
    "refs": [],
-   "deadlines": []
+   "deadlines": [],
+   "alsoIn": [
+    "News search: MCA"
+   ]
   },
   {
    "id": "d161d0356a0d",
@@ -2522,6 +3361,23 @@
      "context": "The comments / feedback on the draft Amendment Directions are invited from the NBFCs/HFCs, members of public and other stakeholders till December 24, 2026."
     }
    ]
+  },
+  {
+   "id": "c3561849b766",
+   "area": "loan",
+   "sourceId": "news-loan-west",
+   "source": "News search: Gujarat, MP, Rajasthan, Goa",
+   "official": false,
+   "publisher": "Lokmat Times",
+   "type": "Update",
+   "title": "Solar subsidy: December 15 deadline for applications",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGNXYWM1emdPZTdVOWlJNUh6azEyOWNMeWg5MzlDRmlIZ1ZYTUVrby1CRkxKMWJSeTZfS0RjNUdWejJpNmxFdnQ2NFpjU0lmZ2drNnZlakJ1WmI0LTRscE1UTnVra3ZYRVNaVHlqMXU3R1o2cUpxZV9MRk1lVFl3QXVpSi1FMTlxcUdneVk3MzZJRzdUSDNR0gGcAUFVX3lxTE1ZU3V2S3hYNjJVcTg3b2ljUE5HaGxjNWRVRzE0QUFUclVKZlFhcm45MVZXOTVuMzdmalVZY0NVNHE5OVlUQmROc09FbTY1bnRKelh5MWtVS192bk1HOG1QeWtZeXRVbXpmTXI2Q3pFSWZRQllhNDB3aTV5ZmoybUVES0I1aVJBREZYcVlOQVFnZDhIZV9YY1ZaOHAyUg?oc=5",
+   "published": "2026-12-02T18:11:04.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
   },
   {
    "id": "68f6c73f769d",
@@ -19380,6 +20236,23 @@
    "published": "2026-11-24T20:00:24.000Z",
    "firstSeen": "2026-11-24T20:17:09.301Z",
    "summary": "Understand the Vodafone tax case, Supreme Court ruling, Section 195, indirect transfers, retrospective taxation, international arbitration and 2021 relief.The post Vodafone–Hutchison Tax Dispute: Supreme Court Verdict,…",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "3b8a25d24727",
+   "area": "loan",
+   "sourceId": "news-loan-north",
+   "source": "News search: UP, Delhi, Punjab, Haryana, Bihar",
+   "official": false,
+   "publisher": "Hindustan Times",
+   "type": "Advisory",
+   "title": "Delhi govt to launch dedicated portal for domestic consumers to claim power subsidy | Latest News Delhi",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcmVFb09KQ3ViMUptRFMtbGlmWnhXRXZ3akRDM0w5U2t1clR1VkpFWUctUk92cFdaWjFkMWJoTklZbmcxaTFZcmh0SXdEU0tVYTVrNlg3dE9YclRmTjd1b2tQejhHWWpGTXZneFF1bWl1ZGVNZlVMZTlBcnB2N3VkeFRJdnBUd3FRa0MwcTlnTlRweFUwcllHSXlPYW5BOXZ6QjJkcF9ZOHRadzljV19sUnNqX3g3SWRiMFh3UWRPZllCOE1pUFJhcTAyX3dHd2N2Tmhhc0lvMGdTSjhJRU5mUU8zYjNuZXNF0gHuAUFVX3lxTE95YndtRTV4Tlg2NlZyNnAzRjZ3aEpfMzlzUmppOXdLS2ZOQ1FINVJHMXV3dU1zcVAydkduUmlubk9lb3k1LTR2TFpGSXBuYURTVlJLVGI1TjJCbC1IWEdzcFlsVGlqX05XaU5hbmZiSWRPU2psdmt0czVkUUdFRGFNamhZcjlhLU9XMlZqem42aGFVMlZ1VGd5THh0MHpVdk5kSXRZenFza1NzTnR6T2dyNm9fN1dsRU1lVGFRcG5IaGNQOVZXNklhMWFyY3BJYUVnS3paYW9sSk8wQUFHR24yMzlNbkd1Z3BXajdweUE?oc=5",
+   "published": "2026-11-24T08:00:00.000Z",
+   "firstSeen": "2026-12-03T16:43:20.347Z",
+   "summary": "",
    "notes": [],
    "refs": [],
    "deadlines": []
