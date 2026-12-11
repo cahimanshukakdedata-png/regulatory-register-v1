@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-11T16:42:21.255Z",
+ "generatedAt": "2026-12-11T22:17:05.793Z",
  "repo": "cahimanshukakdedata-png/regulatory-register-v1",
- "newThisRun": 110,
+ "newThisRun": 6,
  "sources": [
   {
    "id": "icai-home",
@@ -14,8 +14,8 @@
    "fetched": 36,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 886
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 879
   },
   {
    "id": "news-acc",
@@ -25,11 +25,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(ICAI%20OR%20NFRA%20OR%20%22Ind%20AS%22%20OR%20UDIN)%20(announcement%20OR%20notification%20OR%20amendment%20OR%20guidance)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 40,
-   "kept": 12,
+   "fetched": 44,
+   "kept": 15,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 302
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 299
   },
   {
    "id": "nfra-home",
@@ -42,8 +42,8 @@
    "fetched": 24,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1547
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 1679
   },
   {
    "id": "taxguru-ca",
@@ -56,8 +56,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1016
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 968
   },
   {
    "id": "rbi-notifications",
@@ -70,8 +70,8 @@
    "fetched": 10,
    "kept": 6,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1123
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 1180
   },
   {
    "id": "rbi-press",
@@ -82,10 +82,10 @@
    "url": "https://www.rbi.org.in/pressreleases_rss.xml",
    "ok": true,
    "fetched": 10,
-   "kept": 1,
+   "kept": 2,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 61
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 636
   },
   {
    "id": "taxguru-rbi",
@@ -98,8 +98,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1039
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 977
   },
   {
    "id": "cbic-gst",
@@ -112,8 +112,8 @@
    "fetched": 20,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1264
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 1453
   },
   {
    "id": "gst-council",
@@ -124,10 +124,10 @@
    "url": "https://gstcouncil.gov.in/",
    "ok": true,
    "fetched": 21,
-   "kept": 1,
+   "kept": 0,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1980
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 1910
   },
   {
    "id": "gst-portal-news",
@@ -140,8 +140,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1484
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 1596
   },
   {
    "id": "news-gst",
@@ -151,11 +151,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(CBIC%20OR%20GSTN%20OR%20%22GST%20Council%22%20OR%20CGST)%20(notification%20OR%20circular%20OR%20advisory%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 65,
+   "fetched": 66,
    "kept": 23,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 611
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 351
   },
   {
    "id": "taxguru-gst",
@@ -168,8 +168,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1947
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 1649
   },
   {
    "id": "cbdt-communications",
@@ -182,8 +182,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1863
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 10841
   },
   {
    "id": "itd-latest",
@@ -196,8 +196,8 @@
    "fetched": 39,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1154
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 1120
   },
   {
    "id": "news-it",
@@ -210,8 +210,8 @@
    "fetched": 64,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 350
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 322
   },
   {
    "id": "taxguru-it",
@@ -224,8 +224,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 2357
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 973
   },
   {
    "id": "epfo-home",
@@ -238,8 +238,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai; page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 24963
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 24108
   },
   {
    "id": "esic-home",
@@ -252,8 +252,8 @@
    "fetched": 52,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 38438
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 31908
   },
   {
    "id": "news-labour",
@@ -263,11 +263,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(EPFO%20OR%20ESIC%20OR%20%22labour%20code%22)%20(notification%20OR%20circular%20OR%20rules%20OR%20extended%20OR%20deadline)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 63,
+   "fetched": 65,
    "kept": 12,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 323
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 386
   },
   {
    "id": "cgtmse",
@@ -280,8 +280,8 @@
    "fetched": 1,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 38127
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 34915
   },
   {
    "id": "maitri-mh",
@@ -295,7 +295,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": "2026-11-15T19:52:20.998Z",
-   "ms": 81048
+   "ms": 81145
   },
   {
    "id": "msme-ministry",
@@ -308,8 +308,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1413
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 2382
   },
   {
    "id": "nabard",
@@ -322,8 +322,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 32432
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 23263
   },
   {
    "id": "news-loan-central",
@@ -333,11 +333,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(MSME%20OR%20PMEGP%20OR%20MUDRA%20OR%20CGTMSE%20OR%20%22Stand-Up%20India%22%20OR%20%22interest%20subvention%22)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20extended%20OR%20notification)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 60,
-   "kept": 19,
+   "fetched": 58,
+   "kept": 17,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 459
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 493
   },
   {
    "id": "news-loan-east",
@@ -347,11 +347,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22West%20Bengal%22%20OR%20Odisha%20OR%20Jharkhand%20OR%20Chhattisgarh%20OR%20Assam%20OR%20%22North%20East%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 66,
-   "kept": 14,
+   "fetched": 65,
+   "kept": 13,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 445
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 407
   },
   {
    "id": "news-loan-farm",
@@ -361,11 +361,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(NABARD%20OR%20%22Kisan%20Credit%20Card%22%20OR%20%22agriculture%20subsidy%22%20OR%20%22food%20processing%20subsidy%22%20OR%20PMFME)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20notification)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 6,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 354
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 356
   },
   {
    "id": "news-loan-mh",
@@ -375,11 +375,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20(government%20OR%20notified%20OR%20launched%20OR%20guidelines)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "kept": 3,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 285
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 331
   },
   {
    "id": "news-loan-north",
@@ -389,11 +389,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22Uttar%20Pradesh%22%20OR%20Delhi%20OR%20Punjab%20OR%20Haryana%20OR%20Bihar%20OR%20Uttarakhand%20OR%20%22Himachal%20Pradesh%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 81,
-   "kept": 22,
+   "fetched": 80,
+   "kept": 23,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 427
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 426
   },
   {
    "id": "news-loan-south",
@@ -403,11 +403,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22Tamil%20Nadu%22%20OR%20Karnataka%20OR%20Telangana%20OR%20%22Andhra%20Pradesh%22%20OR%20Kerala)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 54,
+   "fetched": 53,
    "kept": 7,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 342
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 433
   },
   {
    "id": "news-loan-west",
@@ -417,11 +417,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(Gujarat%20OR%20%22Madhya%20Pradesh%22%20OR%20Rajasthan%20OR%20Goa)%20(subsidy%20OR%20%22industrial%20policy%22%20OR%20incentive%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 60,
-   "kept": 17,
+   "fetched": 59,
+   "kept": 15,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 401
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 414
   },
   {
    "id": "pmegp-kvic",
@@ -435,7 +435,7 @@
    "kept": 0,
    "error": "website address could not be found (DNS)",
    "lastOk": "2026-12-02T00:11:53.867Z",
-   "ms": 22965
+   "ms": 39831
   },
   {
    "id": "sidbi",
@@ -448,8 +448,8 @@
    "fetched": 1,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 3523
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 7189
   },
   {
    "id": "mca-home",
@@ -462,8 +462,8 @@
    "fetched": 34,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 744
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 743
   },
   {
    "id": "news-mca",
@@ -473,11 +473,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=MCA%20(%22general%20circular%22%20OR%20notification%20OR%20%22Companies%20Act%22%20OR%20LLP%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 50,
+   "fetched": 49,
    "kept": 19,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 401
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 387
   },
   {
    "id": "taxguru-company",
@@ -490,8 +490,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1097
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 1774
   },
   {
    "id": "taxguru-corporate",
@@ -504,8 +504,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1215
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 752
   },
   {
    "id": "mahagst-pt",
@@ -519,7 +519,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": null,
-   "ms": 135547
+   "ms": 118810
   },
   {
    "id": "news-mh",
@@ -532,8 +532,8 @@
    "fetched": 50,
    "kept": 15,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 343
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 306
   },
   {
    "id": "sebi-rss",
@@ -546,8 +546,8 @@
    "fetched": 30,
    "kept": 13,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1373
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 1041
   },
   {
    "id": "taxguru-sebi",
@@ -560,8 +560,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 1425
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 944
   },
   {
    "id": "news-tds",
@@ -571,14 +571,99 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(TDS%20OR%20TCS%20OR%20TRACES)%20(CBDT%20OR%20notification%20OR%20%22due%20date%22%20OR%20form)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 62,
-   "kept": 13,
+   "fetched": 63,
+   "kept": 14,
    "note": "",
-   "lastOk": "2026-12-11T16:42:21.255Z",
-   "ms": 427
+   "lastOk": "2026-12-11T22:17:05.793Z",
+   "ms": 386
   }
  ],
  "items": [
+  {
+   "id": "899cf145d5da",
+   "area": "tds",
+   "sourceId": "news-tds",
+   "source": "News search: TDS/TCS",
+   "official": false,
+   "publisher": "Business Standard",
+   "type": "Update",
+   "title": "Missed ITR deadline? Know costs, rules of filing a belated return by Dec 31",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmY2NjdPRGJaSnlia0dyRXRsTTVJZzRyTzlPSHU2YnJuRmlQSl84N09sQlh0bWlJdGxRQU4wUEFpMVZMcEhRYlVwNVFrWFN4X1BYNWV3czNmOGJLQ0tzMzk3REI0Y1NlM2V1QmRkTWpFWVVOZ0ZRQ2d6R0labmI2eTAyMXQwRUtZQUluY1Fnb3VrWHBQRjBSR1NGN09BWm9vQ1lEOFRhNzRjOXloWGFFenNzUXUwQUJ1bU9PNXVURU1vNVduTWYtZzVGa09Xa1NqZE5jZmdYb9IB3AFBVV95cUxPNmRkdWNsUEQ1Yjl4UEFvRWVpSE9WRVRfV0RKUmxYMjFpVnpMUGdobl9mYmVfcy1XbjRUZmZXTVFMc0ltQUozSmNkOF9SVGNRZGI4M0xMMGhlMUFlUG5FMFZqN0h2M3drMlIzNkhxS2pMTk9LMTFGR1ZwWVU5QnVxS2lSbFZBZ1VyNFZVdE9CRXViNE43RWoweGZUQXNUam5oZlkzVzFqWUlLMUxwTHkxTjZiY09jUi0zWm9XLU1vXzZvOEJtbWpCUFJJRHlPTWtrS2xiVlVuQ29uWEpt?oc=5",
+   "published": "2026-12-11T17:03:44.000Z",
+   "firstSeen": "2026-12-11T22:17:05.793Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "c154886313bf",
+   "area": "acc",
+   "sourceId": "news-acc",
+   "source": "News search: ICAI and Ind AS",
+   "official": false,
+   "publisher": "StudyCafe",
+   "type": "Judgment",
+   "title": "ITAT Holds Donaldson Company Inc. Has No Fixed Place or Dependent Agent PE in India",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbExtazRodVRKVTR4QUlYc000QkpaT1A1d2xkeWo4MFFrZHNjVkQ2RENWNWtCcTMxV1U4SDRwalpCYW9DWDhCSlZseUlvelZhNDl1NnBsWDJoWlhyTk9LY3ZsZmI3blo3eV9mbTl1S1JjU1Rfc0FIYy1tOURqcFF4Q2VJQmFDektQNEdEenhIenhla04tUXBWejVGWmRMTXdmN1JBd2sxdlBIUmZNR09CTEFOVXNXZw?oc=5",
+   "published": "2026-12-11T05:19:06.000Z",
+   "firstSeen": "2026-12-11T22:17:05.793Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "86c0814133c9",
+   "area": "acc",
+   "sourceId": "news-acc",
+   "source": "News search: ICAI and Ind AS",
+   "official": false,
+   "publisher": "StudyCafe",
+   "type": "Judgment",
+   "title": "GSTAT Holds GSTR-2A Mismatch Alone Cannot Justify Denial of Import Credit",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2tBWElSQTdudXFYMkxGTU9KTTU1Z3hDOFR1Yy0yekRkY1BiOUplMTRXcDJPSzFjS0tPdXlRZnFvY3hCS0FvbW5wNE4tcHRFSmxUVldFdnZoRGtlN1lvVlFmdFVnbnB2WWlFNC1kd1FkRkxvcjI5TmV2T3BFRGJncnVXWmpBSjltZkl3WWNBYmVHeGFIRVg4eWt5UndqN3BoTVd2Qm5Zbi00UQ?oc=5",
+   "published": "2026-12-11T13:05:10.000Z",
+   "firstSeen": "2026-12-11T22:17:05.793Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "48ca65cc55cf",
+   "area": "acc",
+   "sourceId": "news-acc",
+   "source": "News search: ICAI and Ind AS",
+   "official": false,
+   "publisher": "StudyCafe",
+   "type": "Judgment",
+   "title": "ITAT Holds That Extended Reassessment Time Limit Under Amended Section 149 Cannot Revive Notices Already Barred",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaUJtUDZ3OWNFNXBoeEdjeUlPbFVTVzNTd0pFMGNlbkFPakJPbVVPT0tIanp0R2g0WHlBb2RTWlpPYlYwT2dzS1ZSOGwxWlc3WVh6eXdPbE85Q2lRdHZoQ2NnSHdtT1ROVjBDcmFHSUtmS290eWdmMUNtN3lQY2l2TkFKMjVUdEVCMU5OWVJ5OWIxQmprYVhKU0VqRlhVRnhKNmptU2NZUDdEMGktWFVSbzdMSEtlU0hxT3dWZ0g4bmJJeHR4UE9yN0U4bUN0X3A5cjRWY3dDYWxXa3Y4?oc=5",
+   "published": "2026-12-11T09:39:48.000Z",
+   "firstSeen": "2026-12-11T22:17:05.793Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "0c1c4f7f645d",
+   "area": "loan",
+   "sourceId": "news-loan-central",
+   "source": "News search: central schemes",
+   "official": false,
+   "publisher": "MSME Africa",
+   "type": "Update",
+   "title": "FG Makes NIN, BVN Mandatory for Renewed Hope Housing Applicants",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGt4Y2s0dHA1YzZSWm55ZUpkS2prZ0lhQjEzQVBXM0plaS1IZVJWSTFvd0QwWXMtSVNlZ01UY1M2R1QxX3djSWlLSVh1eXV0bzNpN1VtbnlnM3l3QktWZ0hvS0VQbHBrWHExcFNiLW1tMUQ3UXZMQWVFOXNBLTZUWnNndmR1blVrNG01b184SDdldmJpX19z?oc=5",
+   "published": "2026-12-10T18:36:54.000Z",
+   "firstSeen": "2026-12-11T22:17:05.793Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
   {
    "id": "5e76f57e682b",
    "area": "gst",
@@ -15379,6 +15464,23 @@
    "notes": [
     "The Reserve bank of India had issued the draft ‘Guidance on Regulatory Principles for Model Risk Management’ on June 24, 2026, inviting feedback from stakeholders until July 24, 2026."
    ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "32b5cde9032c",
+   "area": "gst",
+   "sourceId": "news-gst",
+   "source": "News search: GST",
+   "official": false,
+   "publisher": "CAclubindia",
+   "type": "Judgment",
+   "title": "GST: Cancellation of registration on taxpayer's request cannot be held up for assessment or recovery proceedings - Delhi HC",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRzM5dEFaMXMwWUxjWmIyMDlkaXdodmx3Zm95X2FDdDlIZlVNWXIteEtUQzVqR1JDVVNxNW9UMEk3VnNYeHlGYV9waFpuNjljSjdYZUhqQ1cwUXlPRk5LdFhGOV8yeHNtWDA2U1d1Y2VpcmVnd09Ba2NxVHhZcW5VeWZYalh2VGJqejM4dXBMZlhKTVF6VDFHZ0ZsN09DN1RyYjNIMGZKV3ZMSmZHY0trQ282YmJKRXc4NmY4Nnk5SVk5SlRVVHVJd2V2aUxNenUxMVZVWjZUemxHb3lYVWdENXVSSk9ncTdrOUQ2S2lSQmhRdGdSVFhDOWdKYw?oc=5",
+   "published": "2026-12-02T21:43:00.000Z",
+   "firstSeen": "2026-12-11T22:17:05.793Z",
+   "summary": "",
+   "notes": [],
    "refs": [],
    "deadlines": []
   },
@@ -128399,180 +128501,6 @@
    "published": "2026-09-03T15:31:47.000Z",
    "firstSeen": "2026-09-18T19:21:02.564Z",
    "summary": "ICSI Council approves revised CSAS, insider trading guidance, Class X provisional CSEET registration, student fund and other key measures.The post ICSI Council Approves Revised Auditing Standards, CSEET Eligibility and Student Fund appeared first on TaxGuru.",
-   "notes": [],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "2089fcd55e47",
-   "area": "loan",
-   "sourceId": "news-loan-north",
-   "source": "News search: UP, Delhi, Punjab, Haryana, Bihar",
-   "official": false,
-   "publisher": "business-standard.com",
-   "type": "Update",
-   "title": "UP Higher Education Incentive Policy 2024: Key features, incentives, eligibility and implementation - business-standard.com",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3NuX3pYY3ZCUC0wV3Nrc0txUjRBZExhLW5uZjFJcHI1LUZVTVJEQ0dSMUZmWDJmbFViTHdBdnJyeTV0Uzd5Z2RfalpGRlpnZ2ZJTzlESE1qTXY4TXRscFVPSnF3bDhnUklXRVZabnFyM0ZvQVU1cmhBdU83OTAzUG1KTHhJajZzUnBZcEhrZzBfZW1ud2VKWjE0N2ZJaEVXdzZXd2gxMGVFZXNKek81c2x2c1dXYUlTR0NtS25MRnBYYzZFMDVHM193dkdfbVl2WGN3dEJhRFlTY2hUTGNld3IwYVN1WEt1XzZlY2JkWDVXQ2s0RXE3RkZITDFCTW9DdkHSAYcCQVVfeXFMUHJ6ejhsVzRhSmJocjc5a202bUhJcmxpN2NFLVlWNjRnUFV4QUVEc3NuNzJ6YUE2WXhQUWJSYVlTSkpZcFB6WnJ3a2piNVJSUjNsRWtUQWhTN3lwREZLblhjSTFzcXBxM2pidEpqTlR5Y0N4VDdKcGQ4QnVzZ0hBQXlCVkRLYXVQdnI1S2h0dzIydHRZNldlZlpudUpMX0FVVFVZSzAtRUVoNDRHeGVldlphT3BfQUtvSF90UWg5cWhlVkRqMzVhTVkxWDA4X1Y4UzRCTnpreHJjbnJScklYRG1NcTNfVkpmdkRuNTMyRGl6cUtORktFODJfcC0wWG83SHZkT2xrRWs?oc=5",
-   "published": "2026-09-02T07:00:00.000Z",
-   "firstSeen": "2026-09-21T05:42:53.612Z",
-   "summary": "",
-   "notes": [],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "10319cdb433a",
-   "area": "loan",
-   "sourceId": "news-loan-farm",
-   "source": "News search: agriculture and MSME credit",
-   "official": false,
-   "publisher": "Cityairnews",
-   "type": "Update",
-   "title": "HDFC Bank launches Shaurya, 1st-of-its-kind card for armed forces",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV3psUG9ENlpPd3pWT1Q4SkdCWnZTTmN5LUhNVUVGSS02Z0J3ZXNjb2w4dElGRzgyWkY4U1hWZDR4YjlqNHdZSFQxYUE5LUkwVXNJdTg5dTYxN0ZsdVdqMmFObUk4eWRGRTJSQlhnb3hKa2VMdDhEQWd0bFVqRWhOcWppWDZTV2REeEZQMjVkbUx4VXdaUnRTYjZFQk5xa1ctWXc?oc=5",
-   "published": "2026-09-02T07:00:00.000Z",
-   "firstSeen": "2026-09-21T05:42:53.612Z",
-   "summary": "",
-   "notes": [],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "613decabfbf9",
-   "area": "loan",
-   "sourceId": "news-loan-mh",
-   "source": "News search: Maharashtra subsidies",
-   "official": false,
-   "publisher": "News On AIR",
-   "type": "Scheme",
-   "title": "Maharashtra govt to introduce soft loan scheme for sugar mills",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaVJRQ0RyWDIweElQRmRYa3BiNTdzX0JIYjlQRFp1SlZ6a3dud21lTkwxMVV2emVjcmoyQXRkQ3JlM0lMcm1nbW1vS2xNeVRjbElhNmFyajFBN3RVOUZHNEtJMnRuUWl3a3hCLTh3ZDMwTXBNdW84NGlnX0RtYW96LUtDX2VJbHFxVExQQUhjam1yZw?oc=5",
-   "published": "2026-09-02T07:00:00.000Z",
-   "firstSeen": "2026-09-20T18:46:29.436Z",
-   "summary": "",
-   "notes": [],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "3d1e4e5413e7",
-   "area": "loan",
-   "sourceId": "news-loan-north",
-   "source": "News search: UP, Delhi, Punjab, Haryana, Bihar",
-   "official": false,
-   "publisher": "The Economic Times",
-   "type": "Scheme",
-   "title": "Delhi free solar panel scheme: Govt to provide 3 kW rooftop panels at zero installation cost for household",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNczVXWGd2Zk5lRXJSUmo4bjNxQ19tSmdDWTZiazBDTF94TkpVUnpqWVNueFFQU1Y4NDB6Sk9Ia3NGSWhaLW83czBxS05TS3V3M21GclF5WlZPNDZPMUhxWWhkVjZjOVdBSlVfRWRUN0F5VHZEeHpBaWQ4RmFfVU5uQy1NdkEwdFFQdll6ZmZSTXk4dHJFeU03NzN5THpmWjU4aUZTYWJDSlRsYldvRGhUa09qcjRTZ1N2Z2FYN0NXNHdqcXhBR0hFT3BhNnhlTnRSWlV5dTlTaHk2d2sxb2hOYTVYRVNDajE2ZlhtUFV5QW1GRmdGQXY5RkFnamlGeEEzLWt6QlcxNTRCNTd0V3FWeGVETXQwVjNCcUF0X3F0YUZncW4tc1VDWmIyZGlYRGRoSzZRX0hFZlZ6TjZCRS05QVZn0gHHAkFVX3lxTFBwUDY4bkRMYWFPTDdBRXpKS2JQV3FyclNsZ0JoR3VTU052NGI1ekNPNGx6U0x3LVBTSy1ndHVNLU9wS21DLWkzSk1WWHc4OXlxUlhYbnd4T2NQWlFCY0RWbzcyUUFkSmcwVjh6UHRVX1lQaW9TeGpNWlpSTWR1ZURPYXFIU1F0MDhUSk84UHY1bzAtYzBncFltWjRfTzM4TlJVYkZmUXZKcDljMW1KdmdxMWFFcWdkcDNNaklQZDl5S0oxcjF4ZW01anZqblN5Qk02UFBGTFF2Y3lXc3NoeWhpc3dyMERhNjVlTXFKVFNkUUlKVGlKeGVYUlNTV0thLWE0Z0dFd2ppVVZFUHczOWJoWjI0dzRSbHRVdThNUzRONjhPZUpSeXd5OWxUZTNWdVRoUDZRbE54VWpRZElXeGdTeGsybWdhNA?oc=5",
-   "published": "2026-09-02T07:00:00.000Z",
-   "firstSeen": "2026-09-20T18:46:29.436Z",
-   "summary": "",
-   "notes": [],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "7ea7ce06577d",
-   "area": "mh",
-   "sourceId": "news-mh",
-   "source": "News search: Maharashtra levies",
-   "official": false,
-   "publisher": "Free Press Journal",
-   "type": "Scheme",
-   "title": "EPFO Allows PF Trusts To Regularise Defaults Under One-Time Amnesty Scheme Until December 28",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSVZKX2c3bzJSUEdyRTlha2h1WTRxM3M1M1pXSmNMVHV4WE9ZeU12SGQ3V2ZZTmNaaUxzZGtqZ1lzOXgxVm1RMkRwTk12U282emMwTDcxNWhQVVVCbC0yNjJFeEFOTmt2ZFhxZTdQSHBLMWVYOWRBQk9LZVZhVXlralVWaVo0QzVSTXItbjJRYjh2WU1YMTQxWVVGRzdvc0d3NmI3eUU0aE9nV3ZQcUFob0JvdkxsYjBra083ZDVxd2xSakx3ZHpKUHhhX3FoZ9IB0wFBVV95cUxPM0NCaDVFMDYyN3JFY2QwaF9uZHBqalozZEhDMVdpcjdLYzBqWnp6NGJjSDA4b1dVRUNJWU9VZUlwaXIzUVk4NVkySHMzWHRaLUQta3VoSFNuTWJGWnhLWTJtbldTXzFHRHFpMDlIWXBJcnd3bTlwTFFuVm9EdzJaMWlyclVxTkZydEM1THlseHYwa1pTMm8tQ3JJU3ZPUUtzd0ZLcGNDZ1JlVHc2TG85MzNGTTVNVDFFMmdTSlFvXzBJbzlIemJsMTdnNHU1N2pyLWRn?oc=5",
-   "published": "2026-09-02T07:00:00.000Z",
-   "firstSeen": "2026-09-19T09:40:21.336Z",
-   "summary": "",
-   "notes": [],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "ad6244ce6159",
-   "area": "acc",
-   "sourceId": "taxguru-ca",
-   "source": "TaxGuru CA/CS/CMA",
-   "official": false,
-   "publisher": "",
-   "type": "Update",
-   "title": "CA, CS, CMA | How to Secure Mandatory 20 ICSI CPE Credits for 2026-27",
-   "link": "https://taxguru.in/chartered-accountant/secure-mandatory-20-icsi-cpe-credits-2026-27.html",
-   "published": "2026-09-02T12:02:21.000Z",
-   "firstSeen": "2026-09-18T19:21:02.564Z",
-   "summary": "Learn the ICSI CPE Credit requirements for 2026-27, including Structured and Unstructured Credits, exemptions, relaxations and shortfall rules.The post How to Secure Mandatory 20 ICSI CPE Credits for 2026-27 appeared first on TaxGuru.",
-   "notes": [],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "cc2d31f71cb2",
-   "area": "acc",
-   "sourceId": "taxguru-ca",
-   "source": "TaxGuru CA/CS/CMA",
-   "official": false,
-   "publisher": "",
-   "type": "Council",
-   "title": "CA, CS, CMA | ICAI Establishes Bokaro Branch of Central India Regional Council",
-   "link": "https://taxguru.in/chartered-accountant/pursuance-regulation-159-1-chartered-accountants-regulations-1988-council-institute-chartered-accountants-india-pleased-notify-setting-branch-central-india-regional-council.html",
-   "published": "2026-09-02T08:47:54.000Z",
-   "firstSeen": "2026-09-18T19:21:02.564Z",
-   "summary": "ICAI establishes Bokaro Branch of Central India Regional Council with jurisdiction covering Bokaro and specified nearby towns from 29 July 2026.The post ICAI Establishes Bokaro Branch of Central India Regional Council appeared first on TaxGuru.",
-   "notes": [
-    "ICAI establishes Bokaro Branch of Central India Regional Council with jurisdiction covering Bokaro and specified nearby towns from 29 July 2026.The post ICAI Establishes Bokaro Branch of Central India Regional Council appeared first on TaxGuru."
-   ],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "effdb4d300a3",
-   "area": "acc",
-   "sourceId": "taxguru-ca",
-   "source": "TaxGuru CA/CS/CMA",
-   "official": false,
-   "publisher": "",
-   "type": "Council",
-   "title": "CA, CS, CMA | ICAI Notifies CA Madhukar Hiregange’s Council Resignation Amid Governance Concerns",
-   "link": "https://taxguru.in/chartered-accountant/icai-notifies-madhukar-narayan-hireganges-resignation-26th-council.html",
-   "published": "2026-09-02T05:44:04.000Z",
-   "firstSeen": "2026-09-18T19:21:02.564Z",
-   "summary": "ICAI notifies CA Madhukar Hiregange’s resignation from its 26th Council; he cited governance, transparency, accountability and reform concerns.The post ICAI Notifies CA Madhukar Hiregange’s Council Resignation Amid Governance Concerns appeared first on TaxGuru.",
-   "notes": [],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "3f11e93e9fa2",
-   "area": "fema",
-   "sourceId": "taxguru-rbi",
-   "source": "TaxGuru RBI/FEMA",
-   "official": false,
-   "publisher": "",
-   "type": "Update",
-   "title": "Fema / RBI | RBI Allows UCBs to Invest in IDPIC for Acquiring Membership",
-   "link": "https://taxguru.in/rbi/rbi-ucbs-invest-idpic-acquiring-membership.html",
-   "published": "2026-09-02T13:26:58.000Z",
-   "firstSeen": "2026-09-18T19:21:02.564Z",
-   "summary": "RBI amends UCB investment directions to permit equity investment in IDPIC for acquiring membership, effective September 2, 2026.The post RBI Allows UCBs to Invest in IDPIC for Acquiring Membership appeared first on TaxGuru.",
-   "notes": [
-    "RBI amends UCB investment directions to permit equity investment in IDPIC for acquiring membership, effective September 2, 2026.The post RBI Allows UCBs to Invest in IDPIC for Acquiring Membership appeared first on TaxGuru."
-   ],
-   "refs": [],
-   "deadlines": []
-  },
-  {
-   "id": "43d46119710e",
-   "area": "mh",
-   "sourceId": "news-mh",
-   "source": "News search: Maharashtra levies",
-   "official": false,
-   "publisher": "Lawtext",
-   "type": "Judgment",
-   "title": "High Court of Bombay at Nagpur Bench Allows Bank's Petition, Holds Secured Creditor's Charge Prevails Over State's Statutory First Charge Under MVAT Act and Profession Tax Act. The court ruled that Section 26E of the SARFAESI Act, 2002 gives priority to t",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQbnduUUs3ZFZlVWhYVmJha3hzcGRXdDJXZGRJTVNmdnpnUXNiQXVvV3B6S1dmUFk3WVlJbDFVWlNJMTJ1Y3lWRi13dU03QzdGQldYbg?oc=5",
-   "published": "2026-09-02T07:00:00.000Z",
-   "firstSeen": "2026-09-18T19:21:02.564Z",
-   "summary": "",
    "notes": [],
    "refs": [],
    "deadlines": []
