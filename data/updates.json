@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T12:54:55.305Z",
+ "generatedAt": "2026-12-22T17:06:00.887Z",
  "repo": "cahimanshukakdedata-png/regulatory-register-v1",
- "newThisRun": 30,
+ "newThisRun": 18,
  "sources": [
   {
    "id": "icai-home",
@@ -14,8 +14,8 @@
    "fetched": 36,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 833
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 938
   },
   {
    "id": "news-acc",
@@ -25,11 +25,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(ICAI%20OR%20NFRA%20OR%20%22Ind%20AS%22%20OR%20UDIN)%20(announcement%20OR%20notification%20OR%20amendment%20OR%20guidance)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 58,
+   "fetched": 59,
    "kept": 16,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 399
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 364
   },
   {
    "id": "nfra-home",
@@ -42,8 +42,8 @@
    "fetched": 22,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 1803
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 1571
   },
   {
    "id": "taxguru-ca",
@@ -56,8 +56,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 1005
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 1030
   },
   {
    "id": "rbi-notifications",
@@ -70,8 +70,8 @@
    "fetched": 10,
    "kept": 3,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 3246
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 1181
   },
   {
    "id": "rbi-press",
@@ -84,8 +84,8 @@
    "fetched": 10,
    "kept": 2,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 88
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 63
   },
   {
    "id": "taxguru-rbi",
@@ -98,8 +98,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 987
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 779
   },
   {
    "id": "cbic-gst",
@@ -112,8 +112,8 @@
    "fetched": 20,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 1325
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 1297
   },
   {
    "id": "gst-council",
@@ -126,8 +126,8 @@
    "fetched": 21,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 1913
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 2042
   },
   {
    "id": "gst-portal-news",
@@ -140,8 +140,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 1423
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 1639
   },
   {
    "id": "news-gst",
@@ -151,11 +151,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(CBIC%20OR%20GSTN%20OR%20%22GST%20Council%22%20OR%20CGST)%20(notification%20OR%20circular%20OR%20advisory%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 64,
+   "fetched": 65,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 434
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 504
   },
   {
    "id": "taxguru-gst",
@@ -168,8 +168,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 2061
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 2298
   },
   {
    "id": "cbdt-communications",
@@ -179,11 +179,11 @@
    "official": true,
    "url": "https://incometaxindia.gov.in/pages/communications/index.aspx",
    "ok": true,
-   "fetched": 5,
+   "fetched": 6,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 2700
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 1922
   },
   {
    "id": "itd-latest",
@@ -196,8 +196,8 @@
    "fetched": 39,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 1100
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 1144
   },
   {
    "id": "news-it",
@@ -207,11 +207,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=CBDT%20(notification%20OR%20circular%20OR%20%22due%20date%22%20OR%20extended%20OR%20scheme)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 27,
-   "kept": 17,
+   "fetched": 30,
+   "kept": 20,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 273
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 325
   },
   {
    "id": "taxguru-it",
@@ -224,8 +224,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 2590
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 776
   },
   {
    "id": "epfo-home",
@@ -238,8 +238,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai; page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 27466
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 27361
   },
   {
    "id": "esic-home",
@@ -252,8 +252,8 @@
    "fetched": 92,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 43484
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 43996
   },
   {
    "id": "news-labour",
@@ -263,11 +263,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(EPFO%20OR%20ESIC%20OR%20%22labour%20code%22)%20(notification%20OR%20circular%20OR%20rules%20OR%20extended%20OR%20deadline)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 62,
-   "kept": 21,
+   "fetched": 63,
+   "kept": 22,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 418
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 347
   },
   {
    "id": "cgtmse",
@@ -278,10 +278,10 @@
    "url": "https://www.cgtmse.in/",
    "ok": true,
    "fetched": 3,
-   "kept": 2,
+   "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 35293
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 33168
   },
   {
    "id": "maitri-mh",
@@ -295,7 +295,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": "2026-11-15T19:52:20.998Z",
-   "ms": 85701
+   "ms": 75333
   },
   {
    "id": "msme-ministry",
@@ -308,8 +308,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 2179
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 2066
   },
   {
    "id": "nabard",
@@ -322,8 +322,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 26778
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 40814
   },
   {
    "id": "news-loan-central",
@@ -334,10 +334,10 @@
    "url": "https://news.google.com/rss/search?q=(MSME%20OR%20PMEGP%20OR%20MUDRA%20OR%20CGTMSE%20OR%20%22Stand-Up%20India%22%20OR%20%22interest%20subvention%22)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20extended%20OR%20notification)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
    "fetched": 55,
-   "kept": 14,
+   "kept": 16,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 351
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 447
   },
   {
    "id": "news-loan-east",
@@ -347,11 +347,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22West%20Bengal%22%20OR%20Odisha%20OR%20Jharkhand%20OR%20Chhattisgarh%20OR%20Assam%20OR%20%22North%20East%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 62,
-   "kept": 10,
+   "fetched": 64,
+   "kept": 8,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 418
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 424
   },
   {
    "id": "news-loan-farm",
@@ -361,11 +361,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(NABARD%20OR%20%22Kisan%20Credit%20Card%22%20OR%20%22agriculture%20subsidy%22%20OR%20%22food%20processing%20subsidy%22%20OR%20PMFME)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20notification)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 67,
-   "kept": 24,
+   "fetched": 70,
+   "kept": 25,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 352
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 387
   },
   {
    "id": "news-loan-mh",
@@ -375,11 +375,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20(government%20OR%20notified%20OR%20launched%20OR%20guidelines)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 36,
+   "fetched": 40,
    "kept": 5,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 295
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 397
   },
   {
    "id": "news-loan-north",
@@ -390,10 +390,10 @@
    "url": "https://news.google.com/rss/search?q=(%22Uttar%20Pradesh%22%20OR%20Delhi%20OR%20Punjab%20OR%20Haryana%20OR%20Bihar%20OR%20Uttarakhand%20OR%20%22Himachal%20Pradesh%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
    "fetched": 73,
-   "kept": 18,
+   "kept": 20,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 399
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 587
   },
   {
    "id": "news-loan-south",
@@ -406,8 +406,8 @@
    "fetched": 78,
    "kept": 13,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 396
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 419
   },
   {
    "id": "news-loan-west",
@@ -417,11 +417,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(Gujarat%20OR%20%22Madhya%20Pradesh%22%20OR%20Rajasthan%20OR%20Goa)%20(subsidy%20OR%20%22industrial%20policy%22%20OR%20incentive%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 56,
+   "fetched": 55,
    "kept": 17,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 368
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 371
   },
   {
    "id": "pmegp-kvic",
@@ -435,7 +435,7 @@
    "kept": 0,
    "error": "website address could not be found (DNS)",
    "lastOk": "2026-12-02T00:11:53.867Z",
-   "ms": 44636
+   "ms": 26602
   },
   {
    "id": "sidbi",
@@ -448,8 +448,8 @@
    "fetched": 1,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 3181
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 9056
   },
   {
    "id": "mca-home",
@@ -462,8 +462,8 @@
    "fetched": 34,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 896
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 918
   },
   {
    "id": "news-mca",
@@ -473,11 +473,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=MCA%20(%22general%20circular%22%20OR%20notification%20OR%20%22Companies%20Act%22%20OR%20LLP%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 48,
+   "fetched": 46,
    "kept": 7,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 293
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 318
   },
   {
    "id": "taxguru-company",
@@ -490,8 +490,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 941
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 766
   },
   {
    "id": "taxguru-corporate",
@@ -504,8 +504,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 1112
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 803
   },
   {
    "id": "mahagst-pt",
@@ -519,7 +519,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": null,
-   "ms": 117790
+   "ms": 129011
   },
   {
    "id": "news-mh",
@@ -529,11 +529,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(%22profession%20tax%22%20OR%20MahaGST%20OR%20%22stamp%20duty%22%20OR%20%22amnesty%20scheme%22)%20when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 57,
-   "kept": 21,
+   "fetched": 56,
+   "kept": 20,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 329
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 333
   },
   {
    "id": "sebi-rss",
@@ -544,10 +544,10 @@
    "url": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
    "fetched": 30,
-   "kept": 22,
+   "kept": 19,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 1973
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 1439
   },
   {
    "id": "taxguru-sebi",
@@ -560,8 +560,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 1012
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 743
   },
   {
    "id": "news-tds",
@@ -571,14 +571,356 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(TDS%20OR%20TCS%20OR%20TRACES)%20(CBDT%20OR%20notification%20OR%20%22due%20date%22%20OR%20form)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 9,
    "note": "",
-   "lastOk": "2026-12-22T12:54:55.305Z",
-   "ms": 349
+   "lastOk": "2026-12-22T17:06:00.887Z",
+   "ms": 462
   }
  ],
  "items": [
+  {
+   "id": "d359623612a6",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Non-Filing of Earlier Year’s ITR Alone Cannot Justify Section 69A Addition: ITAT Ahmedabad",
+   "link": "https://taxguru.in/income-tax/non-filing-earlier-years-itr-cannot-justify-section-69a-addition-itat-ahmedabad.html",
+   "published": "2026-12-22T13:18:30.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "The post Non-Filing of Earlier Year’s ITR Alone Cannot Justify Section 69A Addition: ITAT Ahmedabad appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "bc7c24d147d0",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Offshore Supplies Not Taxable Merely Due to Link With Onshore Services: ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/offshore-supplies-not-taxable-due-link-onshore-services-itat-delhi.html",
+   "published": "2026-12-22T12:45:02.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "The post Offshore Supplies Not Taxable Merely Due to Link With Onshore Services: ITAT Delhi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "9540a3f4b4fd",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Section 28 Interest Forms Part of Enhanced Compensation, Not Income from Other Sources: ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/section-28-interest-forms-part-enhanced-compensation-not-income-sources-itat-delhi.html",
+   "published": "2026-12-22T12:31:50.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "The post Section 28 Interest Forms Part of Enhanced Compensation, Not Income from Other Sources: ITAT Delhi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "4b984be32c09",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Article",
+   "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+   "published": "2026-12-22T00:00:00.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+   "notes": [
+    "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "18d549a00d46",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Fema / RBI | RBI NBFC Governance Second Amendment Directions, 2026: Revised Risk, Compliance and Internal Audit Framework",
+   "link": "https://taxguru.in/rbi/rbi-nbfc-governance-amendment-directions-2026-revised-risk-compliance-internal-audit-framework.html",
+   "published": "2026-12-22T13:45:49.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "RBI revises NBFC governance norms for risk management, compliance, internal audit and appointment of control function heads, effective April 1, 2027.The post RBI NBFC Governance Second Amendment Directions, 2026: Revised Risk, Compliance and Internal Audit Framework appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India issued the Reserve Bank of India (Non-Banking Financial Companies – Governance) Second Amendment Directions, 2026 on December 22, 2026, effective April 1, 2027.",
+    "(1) These Directions shall be called the Reserve Bank of India (Non-Banking Financial Companies – Governance) Second Amendment Directions, 2026.",
+    "(vii) In paragraph 9 of the said Directions, after the words “An NBFC”, the words and figures “, other than a deposit accepting NBFC (NBFC-D), having total assets less than ₹5000 crore (as per audited balance sheet as on March 31 of the previous financial…"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "583b66ed70a9",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Fema / RBI | RBI (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+   "link": "https://taxguru.in/rbi/rbi-asset-reconstruction-companies-amendment-directions-2026-2.html",
+   "published": "2026-12-22T13:44:13.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "RBI mandates independent compliance and internal audit functions, Chief Compliance Officers and risk-based internal audits for ARCs from July 1, 2027.The post RBI (Asset Reconstruction Companies) Second Amendment Directions, 2026 appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI) has issued the Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026, dated December 22, 2026, amending the 2025 Directions.",
+    "Effective from July 1, 2027, the amendments strengthen corporate governance through independent Compliance and Internal Audit Functions.",
+    "(1) These Directions shall be called the Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026."
+   ],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-07-01",
+     "kind": "effective",
+     "context": "Effective from July 1, 2027, the amendments strengthen corporate governance through independent Compliance and Internal Audit Functions."
+    }
+   ]
+  },
+  {
+   "id": "3fec2c003cbe",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Update",
+   "title": "Fema / RBI | RBI Strengthens Compliance and Internal Audit Framework for Credit Information Companies",
+   "link": "https://taxguru.in/rbi/rbi-strengthens-compliance-internal-audit-framework-credit-information-companies.html",
+   "published": "2026-12-22T13:43:07.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "RBI introduces independent compliance and risk-based internal audit requirements for Credit Information Companies, effective from July 1, 2027.The post RBI Strengthens Compliance and Internal Audit Framework for Credit Information Companies appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide Notification RBI/DOR/2026-27/348, DOR.GOV.REC.No.292/18.10.016/2026-27, dated December 22, 2026, has issued the Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026, effective from…",
+    "The amendment introduces Chapter VI-A into the Reserve Bank of India (Credit Information Companies) Directions, 2025, prescribing a comprehensive governance framework for Compliance and Internal Audit Functions.",
+    "(1) These Directions shall be called the Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026."
+   ],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-07-01",
+     "kind": "effective",
+     "context": "RBI introduces independent compliance and risk-based internal audit requirements for Credit Information Companies, effective from July 1, 2027."
+    }
+   ]
+  },
+  {
+   "id": "b20324768a10",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Fema / RBI | RBI (Urban Co-operative Banks – Governance) Second Amendment Directions, 2026",
+   "link": "https://taxguru.in/rbi/rbi-urban-operative-banks-governance-amendment-directions-2026.html",
+   "published": "2026-12-22T13:42:06.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "RBI strengthens UCB governance through revised risk management, compliance, internal audit and senior management appointment norms from April 1, 2027.The post RBI (Urban Co-operative Banks – Governance) Second Amendment Directions, 2026 appeared first on TaxGuru.",
+   "notes": [
+    "Summary: Reserve Bank of India (Urban Co-operative Banks – Governance) Second Amendment Directions, 2026, effective from April 1, 2027.",
+    "Urban Co-operative Banks (UCBs) having total assets of ₹5,000 crore or above must establish a Risk Management Function headed by a Chief Risk Officer (CRO).",
+    "(1) These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks – Governance) Second Amendment Directions, 2026."
+   ],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-04-01",
+     "kind": "effective",
+     "context": "Summary: Reserve Bank of India (Urban Co-operative Banks – Governance) Second Amendment Directions, 2026, effective from April 1, 2027."
+    }
+   ]
+  },
+  {
+   "id": "6e269ba68819",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Fema / RBI | RBI All India Financial Institutions (Miscellaneous) Amendment Directions, 2026",
+   "link": "https://taxguru.in/rbi/rbi-india-financial-institutions-miscellaneous-amendment-directions-2026.html",
+   "published": "2026-12-22T13:41:16.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "RBI introduces revised risk management, compliance and internal audit governance requirements for All India Financial Institutions from July 1, 2027.The post RBI All India Financial Institutions (Miscellaneous) Amendment Directions, 2026 appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI) issued the Reserve Bank of India (All India Financial Institutions – Miscellaneous) Amendment Directions, 2026, on December 22, 2026, effective July 1, 2027.",
+    "Risk management must remain separate from credit sanction, with risk officials acting only in an advisory capacity without voting rights.",
+    "(1) These Directions shall be called the Reserve Bank of India (All India Financial Institutions – Miscellaneous) Amendment Directions, 2026."
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "9d7935ae472a",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Update",
+   "title": "Fema / RBI | RBI Strengthens Payments Banks’ Risk Management, Compliance and Internal Audit Framework",
+   "link": "https://taxguru.in/rbi/rbi-strengthens-payments-banks-risk-management-compliance-internal-audit-framework.html",
+   "published": "2026-12-22T13:33:54.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "RBI amends Payments Banks Governance Directions, introducing independent control functions, risk committees and risk-based internal audits from April 2027.The post RBI Strengthens Payments Banks’ Risk Management, Compliance and Internal Audit Framework appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide Notification RBI/DOR/2026-27/341 dated 22 December 2026, has issued the Reserve Bank of India (Payments Banks – Governance) Second Amendment Directions, 2026, effective from 1 April 2027.",
+    "(1) These Directions shall be called the Reserve Bank of India (Payments Banks – Governance) Second Amendment Directions, 2026.",
+    "(2) These Directions shall come into effect from April 1, 2027."
+   ],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-04-01",
+     "kind": "effective",
+     "context": "Summary: The Reserve Bank of India (RBI), vide Notification RBI/DOR/2026-27/341 dated 22 December 2026, has issued the Reserve Bank of India (Payments Banks – Governance) Second Amendment Directions, 2026, effective from 1 April 2027."
+    }
+   ]
+  },
+  {
+   "id": "51a5d533369f",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Update",
+   "title": "Fema / RBI | RBI Strengthens Small Finance Banks’ Risk Management, Compliance and Internal Audit Framework",
+   "link": "https://taxguru.in/rbi/rbi-strengthens-small-finance-banks-risk-management-compliance-internal-audit-framework.html",
+   "published": "2026-12-22T13:24:23.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "RBI amends Small Finance Banks’ governance directions, prescribing independent control functions, appointment norms and risk-based audits from April 2027.The post RBI Strengthens Small Finance Banks’ Risk Management, Compliance and Internal Audit Framework appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide Notification RBI/DOR/2026-27/340 dated 22 December 2026, has issued the Reserve Bank of India (Small Finance Banks – Governance) Second Amendment Directions, 2026, effective from 1 April 2027.",
+    "(1) These Directions shall be called the Reserve Bank of India (Small Finance Banks – Governance) Second Amendment Directions, 2026.",
+    "(2) These Directions shall come into effect from April 1, 2027."
+   ],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-04-01",
+     "kind": "effective",
+     "context": "Summary: The Reserve Bank of India (RBI), vide Notification RBI/DOR/2026-27/340 dated 22 December 2026, has issued the Reserve Bank of India (Small Finance Banks – Governance) Second Amendment Directions, 2026, effective from 1 April 2027."
+    }
+   ]
+  },
+  {
+   "id": "2f0260ebe8b6",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Update",
+   "title": "Fema / RBI | RBI Strengthens Commercial Banks’ Risk Management, Compliance and Internal Audit Framework",
+   "link": "https://taxguru.in/rbi/rbi-strengthens-commercial-banks-risk-management-compliance-internal-audit-framework.html",
+   "published": "2026-12-22T13:24:04.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "RBI amends commercial bank governance directions, strengthening control functions, audit independence and appointment norms effective 1 April 2027.The post RBI Strengthens Commercial Banks’ Risk Management, Compliance and Internal Audit Framework appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide Notification RBI/DOR/2026-27/339 dated 22 December 2026, has issued the Reserve Bank of India (Commercial Banks – Governance) Second Amendment Directions, 2026, effective from 1 April 2027.",
+    "(1) These Directions shall be called the Reserve Bank of India (Commercial Banks – Governance) Second Amendment Directions, 2026.",
+    "(2) These Directions shall come into effect from April 1, 2027."
+   ],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-04-01",
+     "kind": "effective",
+     "context": "Summary: The Reserve Bank of India (RBI), vide Notification RBI/DOR/2026-27/339 dated 22 December 2026, has issued the Reserve Bank of India (Commercial Banks – Governance) Second Amendment Directions, 2026, effective from 1 April 2027."
+    }
+   ]
+  },
+  {
+   "id": "4df3d893672f",
+   "area": "loan",
+   "sourceId": "news-loan-central",
+   "source": "News search: central schemes",
+   "official": false,
+   "publisher": "India Today NE",
+   "type": "Scheme",
+   "title": "Tripura targets 24,000 MSMEs for capacity building under RAMP scheme, 2,400 model units planned",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTTEzdGlTUnNOM1J1em1YQUNjN3J1bF9tckxDSjVDSFFydzJwWG1OUTRMUV9xd3pYS0ozN19BTm5WdEl5Mno1bV9TaEUxYldZVVk0TDNLNndHNXFkSHhHZi1DOXgyeGNSOGtwOVFrRy1FQ3lDV004N1M1QTlTWndmTUNqcE8xckhzaFYyZWxlUFp6M05GLThraDB0aWwwSnpVZ0pUczlYZEhWRjY0Yi1EbGxXc2xjTVdsdU90LWdaNVRnckYyUmRkcHRzZ0lCSUh1Mm9lX1MtcGVKUHhTYkpJQ3NNb04zTGJl0gHuAUFVX3lxTE9aWi00R3pFMENYWWdaaE1mWGpYWFFwMjVvU3lMV2JHNVI1Qm1CT0VPTFBCT3VsZXltMGJsSVE2VGpUcVFFalVueEZOX08wTldsYV9JTWxFVVk0cE0za3pscXBqQUY2T2N1cG9BWWJKS0NISkdJei10S0pQTDJRckJfOXB5NldIUjVlMFZqY2JQc3k5QllFUEYzWUN5ZmgwVTc5eER0YjZyVHJzYnhybURlUUEtV2ZqTFNLVUdsQmU2RHR4RWpnd2ZmWUpLakZYdzFsMVFHcmFKQXRDeGhjY2ZudFZPdW1ydVhUOTZOWFE?oc=5",
+   "published": "2026-12-22T14:08:03.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "df37b1db5309",
+   "area": "loan",
+   "sourceId": "news-loan-farm",
+   "source": "News search: agriculture and MSME credit",
+   "official": false,
+   "publisher": "Adda247",
+   "type": "Notification",
+   "title": "NABARD Grade A Recruitment 2026 Notification Out, Total 158 Posts, Check Apply Online Link",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVGQ4aWxXSE5pdXZXOHRITnpyd1NHSmVLSTVhRU5tTDM0YUNYUDNlTTdzSEEwOVdVRnNYYWNzV1c4V0VFRHJ6MWVPV0oyTmV1NHBtM1hVX24zM0JIX1dmN3dTeFh4cE1yalZkU0MzVUFLRllwNjN0Z1ViRFlBNnVhN0xLSjItVzhzR3ZsSQ?oc=5",
+   "published": "2026-12-22T14:51:56.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "9ff91c4501f8",
+   "area": "loan",
+   "sourceId": "news-loan-farm",
+   "source": "News search: agriculture and MSME credit",
+   "official": false,
+   "publisher": "FreeJobAlert.Com",
+   "type": "Notification",
+   "title": "NABARD Grade A Recruitment 2026 Notification Out for 158 Assistant Manager Posts",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSThwcHpfZWJWR09xN2lQSTZiMEJvNkdBeElpNWVQWlRmdkxUSTMtbWVCYUVhaloxRGpxcVlWRnA2Z3VZTTB6dmVybHNCTHRIQ1Z3eE9GcWFSS1BNQ250WVBHa0psM0R3YVpoS2M1czdtamZrQUhlUHhQS01Ld3FBTm5OcG05M2xwTExYOEI4Y2Zoa0t5YzNqeWNBVQ?oc=5",
+   "published": "2026-12-22T10:30:01.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "225273c81f49",
+   "area": "loan",
+   "sourceId": "news-loan-farm",
+   "source": "News search: agriculture and MSME credit",
+   "official": false,
+   "publisher": "FreeJobAlert.Com",
+   "type": "Notification",
+   "title": "Mizoram PSC JSO, JAO & SGMHS Admit Card 2026 Out - Download Notification 10 of 2026-27 Admit Card at mpsc.mizoram.gov.in",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcU9SV1Bvb1lYbFA5d25TYzhwYTJQNG5KR0ZYSUYtSTdDMWNtb1ktZUYxaDJuazhtNF9Cby1ZTEFLaEItMHAzMS1RUXROMVViM29lcjNtUnk1eHhQS18xWmc1Ujlzd0ZyZVh2M0RmaEd1WF9yVml3MUIyV2theGpTdTRqNndzNXVaUmFMZmQtYWcwT3JGRUgyNmNNYw?oc=5",
+   "published": "2026-12-22T11:00:11.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
   {
    "id": "f7d2e2023d66",
    "area": "gst",
@@ -2120,7 +2462,10 @@
    "summary": "",
    "notes": [],
    "refs": [],
-   "deadlines": []
+   "deadlines": [],
+   "alsoIn": [
+    "News search: UP, Delhi, Punjab, Haryana, Bihar"
+   ]
   },
   {
    "id": "15dfdbdab212",
@@ -11222,6 +11567,23 @@
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQQXZVVUY4WlB5RTd0OUtCR28ydVBBLXpvRC1Eb3dtSlRXZEZYbDA3V01aR3pEd3hhbUZ6a0pCemU4YkhoOVI3TXdiOXVnN2pEb2hZSlVOanVTdGRKRTg1N3BWYnpFY2Z3VVAwTXlHeTdIZzVyaDNuQ1ozbEszbWx4a05pU1lkdUpMSl84OU00Wkc4aGdvSUV0NUhpQUNfVUVSTXJ3THNsSHBtOHpoUFEtTXFTSnBpQng1UGdkT1ljTHNOek9Rdldoend6WFlOTDc2SHRNMFd3OHNhalNrZUQtRzlQVGJLVjhBaElQRk9GZVpFalMxek1RNjNCTGxxOFpSaFJyMUw0NklPYk9sNFVkMXRVWmVfa1U?oc=5",
    "published": "2026-12-16T19:00:09.000Z",
    "firstSeen": "2026-12-16T22:15:18.859Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "7d274e5e28d7",
+   "area": "labour",
+   "sourceId": "news-labour",
+   "source": "News search: EPFO, ESIC, labour codes",
+   "official": false,
+   "publisher": "Careers360",
+   "type": "Notification",
+   "title": "EPFO SSA Recruitment 2027 - Notification (Soon), Vacancies, Syllabus, Eligibility",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zSGFkVjJIcW53SkJ3SzdWZVdPOVotaEhEeUNReWRpeENjWkpyRDkyMFc5aUhLZ2g3OEdBODhYRnhqVlJMSU5VYmVVcklHSGlHYWNJTEdLemh3bHFoZ0RYSzJ1WDR4akxzaTBXbTlCLVd6UQ?oc=5",
+   "published": "2026-12-16T09:31:00.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
    "summary": "",
    "notes": [],
    "refs": [],
@@ -28274,6 +28636,23 @@
    "alsoIn": [
     "News search: UP, Delhi, Punjab, Haryana, Bihar"
    ]
+  },
+  {
+   "id": "e106060e74f7",
+   "area": "loan",
+   "sourceId": "news-loan-farm",
+   "source": "News search: agriculture and MSME credit",
+   "official": false,
+   "publisher": "Bankersadda",
+   "type": "Update",
+   "title": "NABARD Recruitment 2026 Last Date to Apply, Apply Online for 24 Junior & Senior Project Associate Posts",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QY05vUzd0VDItenhTRWUxN293RzEteXdIN05uU2ZkdGMyT1RBaEtBNjBSeEZSdEJPM3AyS0FsYzdFbEp5T1d1VlZWOFAyZ082Z2hZMzBiUGxab0x2cERidHBid2xYdjA?oc=5",
+   "published": "2026-12-07T08:00:00.000Z",
+   "firstSeen": "2026-12-22T17:06:00.887Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
   },
   {
    "id": "97d6e4e7a744",
