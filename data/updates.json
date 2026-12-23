@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-23T12:36:15.908Z",
+ "generatedAt": "2026-12-23T16:49:18.805Z",
  "repo": "cahimanshukakdedata-png/regulatory-register-v1",
- "newThisRun": 14,
+ "newThisRun": 15,
  "sources": [
   {
    "id": "icai-home",
@@ -14,8 +14,8 @@
    "fetched": 36,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 898
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 1265
   },
   {
    "id": "news-acc",
@@ -25,11 +25,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(ICAI%20OR%20NFRA%20OR%20%22Ind%20AS%22%20OR%20UDIN)%20(announcement%20OR%20notification%20OR%20amendment%20OR%20guidance)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 58,
+   "fetched": 55,
    "kept": 11,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 351
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 340
   },
   {
    "id": "nfra-home",
@@ -42,8 +42,8 @@
    "fetched": 22,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 2034
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 2282
   },
   {
    "id": "taxguru-ca",
@@ -52,12 +52,12 @@
    "kind": "rss",
    "official": false,
    "url": "https://taxguru.in/category/chartered-accountant/feed/",
-   "ok": true,
-   "fetched": 75,
-   "kept": 25,
-   "note": "",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "the address did not return a feed; check the URL",
    "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 1063
+   "ms": 242
   },
   {
    "id": "rbi-notifications",
@@ -70,8 +70,8 @@
    "fetched": 10,
    "kept": 3,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 993
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 1302
   },
   {
    "id": "rbi-press",
@@ -84,8 +84,8 @@
    "fetched": 10,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 245
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 1213
   },
   {
    "id": "taxguru-rbi",
@@ -94,12 +94,12 @@
    "kind": "rss",
    "official": false,
    "url": "https://taxguru.in/category/rbi/feed/",
-   "ok": true,
-   "fetched": 75,
-   "kept": 25,
-   "note": "",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "the address did not return a feed; check the URL",
    "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 1078
+   "ms": 241
   },
   {
    "id": "cbic-gst",
@@ -112,8 +112,8 @@
    "fetched": 20,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 1233
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 1361
   },
   {
    "id": "gst-council",
@@ -126,8 +126,8 @@
    "fetched": 21,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 2006
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 2136
   },
   {
    "id": "gst-portal-news",
@@ -140,8 +140,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 1680
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 1854
   },
   {
    "id": "news-gst",
@@ -151,11 +151,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(CBIC%20OR%20GSTN%20OR%20%22GST%20Council%22%20OR%20CGST)%20(notification%20OR%20circular%20OR%20advisory%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 65,
+   "fetched": 67,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 491
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 399
   },
   {
    "id": "taxguru-gst",
@@ -164,12 +164,12 @@
    "kind": "rss",
    "official": false,
    "url": "https://taxguru.in/category/goods-and-service-tax/feed/",
-   "ok": true,
-   "fetched": 75,
-   "kept": 25,
-   "note": "",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "the address did not return a feed; check the URL",
    "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 2350
+   "ms": 671
   },
   {
    "id": "cbdt-communications",
@@ -182,8 +182,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 1890
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 2215
   },
   {
    "id": "itd-latest",
@@ -196,8 +196,8 @@
    "fetched": 39,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 1261
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 1313
   },
   {
    "id": "news-it",
@@ -207,11 +207,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=CBDT%20(notification%20OR%20circular%20OR%20%22due%20date%22%20OR%20extended%20OR%20scheme)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 32,
-   "kept": 20,
+   "fetched": 34,
+   "kept": 21,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 293
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 268
   },
   {
    "id": "taxguru-it",
@@ -220,12 +220,12 @@
    "kind": "rss",
    "official": false,
    "url": "https://taxguru.in/category/income-tax/feed/",
-   "ok": true,
-   "fetched": 75,
-   "kept": 25,
-   "note": "",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "the address did not return a feed; check the URL",
    "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 2486
+   "ms": 242
   },
   {
    "id": "epfo-home",
@@ -238,8 +238,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai; page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 28674
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 22910
   },
   {
    "id": "esic-home",
@@ -252,8 +252,8 @@
    "fetched": 92,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 34242
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 41830
   },
   {
    "id": "news-labour",
@@ -264,10 +264,10 @@
    "url": "https://news.google.com/rss/search?q=(EPFO%20OR%20ESIC%20OR%20%22labour%20code%22)%20(notification%20OR%20circular%20OR%20rules%20OR%20extended%20OR%20deadline)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
    "fetched": 63,
-   "kept": 21,
+   "kept": 23,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 370
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 346
   },
   {
    "id": "cgtmse",
@@ -280,8 +280,8 @@
    "fetched": 3,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 43623
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 43514
   },
   {
    "id": "maitri-mh",
@@ -295,7 +295,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": "2026-11-15T19:52:20.998Z",
-   "ms": 88131
+   "ms": 85872
   },
   {
    "id": "msme-ministry",
@@ -308,8 +308,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 2338
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 1979
   },
   {
    "id": "nabard",
@@ -322,8 +322,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 43868
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 45516
   },
   {
    "id": "news-loan-central",
@@ -333,11 +333,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(MSME%20OR%20PMEGP%20OR%20MUDRA%20OR%20CGTMSE%20OR%20%22Stand-Up%20India%22%20OR%20%22interest%20subvention%22)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20extended%20OR%20notification)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 54,
-   "kept": 20,
+   "fetched": 55,
+   "kept": 21,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 396
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 391
   },
   {
    "id": "news-loan-east",
@@ -347,11 +347,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22West%20Bengal%22%20OR%20Odisha%20OR%20Jharkhand%20OR%20Chhattisgarh%20OR%20Assam%20OR%20%22North%20East%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 62,
+   "fetched": 61,
    "kept": 9,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 374
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 455
   },
   {
    "id": "news-loan-farm",
@@ -364,8 +364,8 @@
    "fetched": 68,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 376
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 306
   },
   {
    "id": "news-loan-mh",
@@ -375,11 +375,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20(government%20OR%20notified%20OR%20launched%20OR%20guidelines)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 37,
+   "fetched": 38,
    "kept": 5,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 324
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 301
   },
   {
    "id": "news-loan-north",
@@ -390,10 +390,10 @@
    "url": "https://news.google.com/rss/search?q=(%22Uttar%20Pradesh%22%20OR%20Delhi%20OR%20Punjab%20OR%20Haryana%20OR%20Bihar%20OR%20Uttarakhand%20OR%20%22Himachal%20Pradesh%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
    "fetched": 76,
-   "kept": 21,
+   "kept": 19,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 439
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 393
   },
   {
    "id": "news-loan-south",
@@ -403,11 +403,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22Tamil%20Nadu%22%20OR%20Karnataka%20OR%20Telangana%20OR%20%22Andhra%20Pradesh%22%20OR%20Kerala)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 74,
-   "kept": 15,
+   "fetched": 78,
+   "kept": 14,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 377
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 413
   },
   {
    "id": "news-loan-west",
@@ -417,11 +417,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(Gujarat%20OR%20%22Madhya%20Pradesh%22%20OR%20Rajasthan%20OR%20Goa)%20(subsidy%20OR%20%22industrial%20policy%22%20OR%20incentive%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 57,
+   "fetched": 59,
    "kept": 14,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 346
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 356
   },
   {
    "id": "pmegp-kvic",
@@ -435,7 +435,7 @@
    "kept": 0,
    "error": "website address could not be found (DNS)",
    "lastOk": "2026-12-02T00:11:53.867Z",
-   "ms": 44071
+   "ms": 36505
   },
   {
    "id": "sidbi",
@@ -448,8 +448,8 @@
    "fetched": 1,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 3744
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 3768
   },
   {
    "id": "mca-home",
@@ -462,8 +462,8 @@
    "fetched": 34,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 4774
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 1641
   },
   {
    "id": "news-mca",
@@ -473,11 +473,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=MCA%20(%22general%20circular%22%20OR%20notification%20OR%20%22Companies%20Act%22%20OR%20LLP%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 42,
+   "fetched": 47,
    "kept": 7,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 304
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 303
   },
   {
    "id": "taxguru-company",
@@ -486,12 +486,12 @@
    "kind": "rss",
    "official": false,
    "url": "https://taxguru.in/category/company-law/feed/",
-   "ok": true,
-   "fetched": 75,
-   "kept": 25,
-   "note": "",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "the address did not return a feed; check the URL",
    "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 1053
+   "ms": 229
   },
   {
    "id": "taxguru-corporate",
@@ -500,12 +500,12 @@
    "kind": "rss",
    "official": false,
    "url": "https://taxguru.in/category/corporate-law/feed/",
-   "ok": true,
-   "fetched": 75,
-   "kept": 25,
-   "note": "",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "the address did not return a feed; check the URL",
    "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 912
+   "ms": 323
   },
   {
    "id": "mahagst-pt",
@@ -519,7 +519,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": null,
-   "ms": 110682
+   "ms": 121422
   },
   {
    "id": "news-mh",
@@ -530,10 +530,10 @@
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(%22profession%20tax%22%20OR%20MahaGST%20OR%20%22stamp%20duty%22%20OR%20%22amnesty%20scheme%22)%20when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
    "fetched": 53,
-   "kept": 18,
+   "kept": 17,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 410
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 347
   },
   {
    "id": "sebi-rss",
@@ -546,8 +546,8 @@
    "fetched": 30,
    "kept": 15,
    "note": "",
-   "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 1054
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 1685
   },
   {
    "id": "taxguru-sebi",
@@ -556,12 +556,12 @@
    "kind": "rss",
    "official": false,
    "url": "https://taxguru.in/category/sebi/feed/",
-   "ok": true,
-   "fetched": 75,
-   "kept": 25,
-   "note": "",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "the address did not return a feed; check the URL",
    "lastOk": "2026-12-23T12:36:15.908Z",
-   "ms": 1055
+   "ms": 239
   },
   {
    "id": "news-tds",
@@ -570,15 +570,191 @@
    "kind": "gnews",
    "official": false,
    "url": "https://news.google.com/rss/search?q=(TDS%20OR%20TCS%20OR%20TRACES)%20(CBDT%20OR%20notification%20OR%20%22due%20date%22%20OR%20form)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "the address did not return a feed; check the URL",
-   "lastOk": "2026-12-23T07:29:55.427Z",
-   "ms": 17391
+   "ok": true,
+   "fetched": 40,
+   "kept": 11,
+   "note": "",
+   "lastOk": "2026-12-23T16:49:18.805Z",
+   "ms": 365
   }
  ],
  "items": [
+  {
+   "id": "96987dff464d",
+   "area": "gst",
+   "sourceId": "news-gst",
+   "source": "News search: GST",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Judgment",
+   "title": "GSTAT Deletes Interest but Upholds Penalty on Wrong Head Payment: GSTAT Kolkata",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYW9lU05LTXdsLS1kRFhJVmtCZHJSSzZja21rVlFSXy0ybWs3eGdDd3NMM19paDhFZE82QTVaaHFjM0otSll5b1pKNWM1dUVmMG14LUFza0hYamxjdlA3Vm1neDU2cjZKNzlWWHl4aUJaRnNwQ0FvTVg5dF92Nlk0bHNpMXJRcW5Va3gtM2pna3QzbU5rRDRPR25ZaGdRX0Y1Y2lrNVF0SjY4cDVJc05TbFBvdGtRNVFYWFNRMUJ2RjVYQQ?oc=5",
+   "published": "2026-12-23T10:54:02.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "0480cb5beff1",
+   "area": "it",
+   "sourceId": "news-it",
+   "source": "News search: Income tax",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Judgment",
+   "title": "Revenue Appeal Against CIT(A) Remand Dismissed for Low Tax Effect: ITAT Chennai",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPandyUmo5eGpRWmdkSTkxc3hLS2RSNF9nUEU5bnYzYWlkV2NZTFJZWXo1aGdpMjN6S1owUGtLeURhNnpsMFN2MnN0ZnBCamp3TVcyZU1mbkszcEtyaVZsS0p4eGhLdjhWbnlHVGZQeVdUejNfTEVHa2t3cktiTlhpY2YyUkZZcTNnTWlHa1JOYTFxemoxVHdmYjZfbjFqV3Q2N3Z1ZnF1S2YxNEpGQzhfdA?oc=5",
+   "published": "2026-12-23T11:42:56.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "325f90672522",
+   "area": "tds",
+   "sourceId": "news-tds",
+   "source": "News search: TDS/TCS",
+   "official": false,
+   "publisher": "CAclubindia",
+   "type": "Judgment",
+   "title": "Income Tax: Section 201(3) limitation for TDS default order runs quarter-wise from filing of statement - Bombay HC",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVE9hazJ3Qjc5cHlVUjd4ZUxvRzIwbmtzWkRSMHVPVS15enB2X2hodUxxYTRFNVNvQ2t3NFVZTHNzQmI0MkhOSmcwX2xTa1h5TEp4WVpYbmc0b0NZQW0tNEV6allaVnZxNW5Obm1mYUlVUUszUlRSdHp4ekNyT21QcWE2VU95enRET2lGNENTUXQwMVBJV0s4S3ByM1R4NVpVNUY2NUN1S0MwNllHamUzSVlaVV9YRlgzaUg3UmlSMERIT2h1dld5WUdMMWtrZWZEU1BqMDNRZkV3SUFBM0hNTVEwSjVrYWRubjg3MVZnUQ?oc=5",
+   "published": "2026-12-23T03:13:00.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "61a9432f7fb9",
+   "area": "tds",
+   "sourceId": "news-tds",
+   "source": "News search: TDS/TCS",
+   "official": false,
+   "publisher": "Udayavani",
+   "type": "Update",
+   "title": "TDS refund pending? December 31 deadline approaches to claim excess tax deducted",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUi1uZzc3RmI0aDdjXy01d210TWpGMjhkLVRjTnlKbW5ScXVXUzNqbGU0NU1SRUFOVTl0a3NrcGNkRm40aExwTWJVdzNaUXNMWnlWSDRobV9VWjJZTk1kX2lsUG1IZHVxSkV1NGNqZG1KUFJtN0JITTRRZkU0N0ZkUkhJalM0dGRxQ0NqQkx6d1dqdzZhMTlQMzZPakhWaEtTOERxZjBCNnRCMmJic3JTOXZJTkZDX08tZ2ZtQ1R5elZSSnM?oc=5",
+   "published": "2026-12-23T11:28:15.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "70d352cb014a",
+   "area": "tds",
+   "sourceId": "news-tds",
+   "source": "News search: TDS/TCS",
+   "official": false,
+   "publisher": "PSU Connect",
+   "type": "Update",
+   "title": "Indian Oil (IOC) ₹3 Dividend: 10% Tax Cut? Form 121 Deadline 30 Dec",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZU5GVE1EVXAyUzZnSm9XNWlHSWNpZzNOTkpLSmRZTVFjU2Q2ajRreUxBX1RNTm9BZWVXRUhjam5mMXVWNGptZUNBV2FqdTk4ZEdJTVlvdUlXTnlRaFFNczNIS2xNNmJQWUxXVlhVSndrTjc4aUdLNWxVYVpZS0M0cWpfZ2xJZW1RcDA5NzJlcjRkTGdmQS14NFBB?oc=5",
+   "published": "2026-12-23T10:55:00.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "41d109dbd3b6",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "FreeJobAlert.Com",
+   "type": "Notification",
+   "title": "IIT Delhi Direct Recruitment 2026 Notification Out for 200 Group A, B and C Posts, Apply Online",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbDB2WEpTX2dTMUwzdk82OXF5NWozQU1kMHRvTlRfcVcyTnBnUjVseE1VeDg0Y3NXSUNzTXlTS1hwNjl6bElZY2ZtN2xvMU92WHpHTEdTaFJKbVR6bVJfVjR0N3ZhdkVIT01nTzQyM3JhcTM4Z0Fpa0ZfWDdWenlrZ1VTS1o3elU5dVpUSEFFU1BlZ1NxcG5haVJDNEtlS1pOM3hBcg?oc=5",
+   "published": "2026-12-23T08:11:05.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "79d5655da6a0",
+   "area": "labour",
+   "sourceId": "news-labour",
+   "source": "News search: EPFO, ESIC, labour codes",
+   "official": false,
+   "publisher": "Inshorts",
+   "type": "Due date",
+   "title": "EPFO extends 'VISHWAS 2026' scheme deadline to June 2027 | Tap to know more | Inshorts",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1BQeWlKX1I2WFoxMEt1LTFRd1g0Y1U1RXh1RmZZX1BWazgyUU1IR3g0QzB4VGkxWmlRNzV5UUo5Ulcxd0xzNk12WWRzY3JNcXJJNGJyeFBsZUxkdVVPMGhIY05QUGxrTE1oQmV0d2hzNUlwZll4U05OQlo1SUttc1R1cElwaXRIVDJLMDZaUmI1SzBUT3ZtTXZYMmRIZ9IBowFBVV95cUxOZFU1TEEyT0tCdFhSeE93Rmg4ZE5vWUlGN1BLWExqQzZqSkt0NmRnSDFZdUxNTXJhVm9BZnpOSnFIYzBYNVowVU1fQmtqeEFjSG9OZzVMN3BWZ0ZZMllxUUd5VmFrSllnelJHajVSWlF3S19zbDVfb1JwWXJ3ZVpvSGQ0RVdNZ091Y191MzVmNnAtSzc2ckNMMU5qb1hlVlZLZG9F?oc=5",
+   "published": "2026-12-23T16:17:46.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "dea58fd40a5f",
+   "area": "labour",
+   "sourceId": "news-labour",
+   "source": "News search: EPFO, ESIC, labour codes",
+   "official": false,
+   "publisher": "NewsBytes",
+   "type": "Due date",
+   "title": "EPFO extends VISHWAS 2026 scheme deadline to June 28, 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU25xZlZpbUJPMmFtRTZ3RUlpSk9WdjJoUmxjSk9hVDk1X25sSzV5NlJzZ0lfSG4ydW9zbHpGTUxrOUc4ZVF3a0FEWl9lcTNNMXdFTHhwVm9TYTBzcGlzVDhrZDBzLWxTSlFLWnBvMHRlZWh2cjNGSXI2S3pfTU9vcDhsNzNXSHQ3Q2dEV29samFiOWJOQnI5WkttX0ZDamlibnBGU1F5b2c?oc=5",
+   "published": "2026-12-23T16:09:47.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-06-28",
+     "kind": "deadline",
+     "context": "EPFO extends VISHWAS 2026 scheme deadline to June 28, 2027"
+    }
+   ]
+  },
+  {
+   "id": "32731e40dcbe",
+   "area": "labour",
+   "sourceId": "news-labour",
+   "source": "News search: EPFO, ESIC, labour codes",
+   "official": false,
+   "publisher": "Moneycontrol.com",
+   "type": "Scheme",
+   "title": "EPFO extends ‘VISHWAS, 2026’ dispute settlement scheme by six months",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0tKRnVvdjk4ZmxJRm1sT1BvaGN6MlZHeTJKbUotWHB5bkxfNnBISGhaVFc4anNMaURtdmNvYzZ6UW91RlhralNnTmdpT0FJZDRQS3FETlNIRG5KaUppelFlbUhvS2FQd0JSa25zc2Zab2FCOVF5dVpoU2V3REdzTmEyUi1HdjUwekI3TmJ1Tllfb2NjY0c0YUhNbzhiSjFsNEtoN0RiLXp5VGd0TmlLUlNBWXl6SlNpZWFGUk1nRdIBxAFBVV95cUxPbHdPYnZCV0J2cENaNXdRWkdBU0ZCOTBpckxpQXFCMXBXZzNJZUJMN3duUUU3VDZPWEY0NjI0MWpqeUJPVXBRQVg3bWl3aE5OX3RGVGhOaUhkdGlBSVI0TlBxSmlFQ19aVXhWSGZFVXJ2S0ZEX05JQlBFaGo1UlRkM0RrTlpNaDlXRmtJR0FLLTRxU1FyNDF4cnpyNzZ3TWxBQlZHNTU3OHRkNXFmRXBfd3Jid0dGY29jdllzckszQ2dRbkJ0?oc=5",
+   "published": "2026-12-23T15:56:32.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "d2602bb25b22",
+   "area": "loan",
+   "sourceId": "news-loan-central",
+   "source": "News search: central schemes",
+   "official": false,
+   "publisher": "Cityairnews",
+   "type": "Scheme",
+   "title": "CICU Organises Another Successful BNG Meeting under RAMP Scheme, Promoting Business Networking and Industrial Transformation",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQci1iU1VRZlVGOWd4Y0hBaEFMTko0eWtucWVyMGRfMTBsazJDSDQ1MklOcXd3ZmVlVmNuVlRxZjcxNEpSYVlLVTRDSXFtaS1DbVNwYjJDSzd2cnlnSV9EaWU3WTJJbnlVVVZHYzBvWE03NTNQTWFybkctQkJQelZSUGYxYmZjd1JjN1hpSHZFbnlwVXE4MGdMR0VidXU3bk8yU2dlM2poRHAxUEZUMVZHRnNSdVc1dzRMd2E0c3Jod1dfM1RWQVRRMHR3eGtod0MzVEVsZjlUNjNaMUZNS0tJTzlZOGVTR0NKaFh6LXFOeDQ?oc=5",
+   "published": "2026-12-23T16:18:03.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
   {
    "id": "6bbcb71b9398",
    "area": "gst",
@@ -685,7 +861,10 @@
    "summary": "",
    "notes": [],
    "refs": [],
-   "deadlines": []
+   "deadlines": [],
+   "alsoIn": [
+    "News search: central schemes"
+   ]
   },
   {
    "id": "3e079080505d",
@@ -1164,6 +1343,23 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb3VUbV9HSUFjWTJjYk1acGFlV0gwM1ZuX0MzTXY3clkxbEhJdWdOU3VVZjVxSnlUVFFsZFAzSGhsQllZZ2Z3djhVTk5aVk5HeU9MYnRZNF80Wlp1NFZrRHRBT1Vta2hlZ19iQWpNYXU5M29oX2d2c3VESWF1Y3RRODdzYzdvTjZXVTYyd3pndEtqLUpGaFF6RU9EZGE4UXBYNTR2MngwMXc4QUI2ZEdNQ0RHdmhpWFhxUE5iVdIBwgFBVV95cUxPTXdLQjg1djBqcjF2ZnlyOUFjN3l6eVRhUUctNVE1SklmVTNiOVBOektrd2J2TjlTeUh2Sl9GN3JzRFJUOTFybG5WaU5WbElMaDRuYThoTnpnajNBYTVPQ0lMbE1ub1RhRDZOaXNfaEduVFhVWENYaVF1a2lTNHRSblR3MGMzR1FzVGdIVXp3ekthVDhEZmQzVEg5cUZxMk9EdkZZNXhLdUNoN2lXWHF5dXZFbEUxNDV3SEVpODh4TTBuUQ?oc=5",
    "published": "2026-12-22T18:55:16.000Z",
    "firstSeen": "2026-12-22T20:28:18.892Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "a9d5fbe08e35",
+   "area": "gst",
+   "sourceId": "news-gst",
+   "source": "News search: GST",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Judgment",
+   "title": "GSTAT Pune holds no Section 74 invocation in GSTR-3B/9 & 2A ITC Mismatch Cases",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVJfZGhQWXVKQUNYUnRKeHJOa3VFUEc3RXk0ZkVNZ29kcng3QzRHNU9pdFFUNGJXYTJaT3l0b2gzWFBNUy1QUzM0cUVab0ZrRTBwMmRBTEl2dUVkZlhXM01aRHBycHEzalJjNU5NdTBIVWU3OWdQbWJqQXUyRndfa1Jpa1Nxd3JsbzZRMWxrOGFqX2NISldhNldKTnFyREZCc2d0V0UwZ21lVzQxb2NPWDUxSzVJZUx1ZlY0?oc=5",
+   "published": "2026-12-22T02:28:15.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
    "summary": "",
    "notes": [],
    "refs": [],
@@ -3090,6 +3286,23 @@
    "alsoIn": [
     "News search: UP, Delhi, Punjab, Haryana, Bihar"
    ]
+  },
+  {
+   "id": "f998de320c88",
+   "area": "loan",
+   "sourceId": "news-loan-west",
+   "source": "News search: Gujarat, MP, Rajasthan, Goa",
+   "official": false,
+   "publisher": "EEHerald",
+   "type": "Update",
+   "title": "BREAKING: Gujarat launches Viksit Gujarat Semiconductor Policy 2.0, layering State support on top of Semicon 2.0",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMnJxYngxRWRBLVZUTkE4X3lHSGlWTElPaGc5LVFnYUNsd2dMdUJzNUpfOVJCX0x5bUJTVWNma2F6MWRseThUUVFjbjMwc2NsUHpSOGVwY3FUaVBwcUg1U1JBNGl6V3VoRnFRLTRwaUdZMHQ1LXJqRDE1bWZhQ2hnSHpvQnhHUjZqVmZBQ0tkdXdnOXJINDliTzAyWDUtQQ?oc=5",
+   "published": "2026-12-21T12:34:00.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
   },
   {
    "id": "f9720e7a335d",
@@ -6837,6 +7050,23 @@
    "published": "2026-12-18T18:33:37.000Z",
    "firstSeen": "2026-12-18T19:06:10.762Z",
    "summary": "The post GST Fake Invoice Inquiry Requires Custodial Interrogation: P&H HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "2c8d7be9348f",
+   "area": "gst",
+   "sourceId": "news-gst",
+   "source": "News search: GST",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Judgment",
+   "title": "Non-Production of Books Alone Cannot Justify GST Confiscation: GSTAT Lucknow",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUklBNUt6NU12Qzhub0txd0hnTlVDSGVqeEZON1lYcFotb1N6dVpVazBMcHdydUw0b3Y2TDhPLW5XRE00RGxZdTJyclZhYWJpbjl0bUZINy1UdkZjNTNxc29neFkwOVhXdVJORHRMdkZsbGpZVkxCNzZ0eVcxd0hMQjhvNmk1RnNsNmRmQWZNdUhHd1FYSlZGM3Blb2VacjF3NFdWRncyZkJaal82MkNpdUxR?oc=5",
+   "published": "2026-12-18T01:29:24.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
    "notes": [],
    "refs": [],
    "deadlines": []
@@ -12296,6 +12526,23 @@
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQQXZVVUY4WlB5RTd0OUtCR28ydVBBLXpvRC1Eb3dtSlRXZEZYbDA3V01aR3pEd3hhbUZ6a0pCemU4YkhoOVI3TXdiOXVnN2pEb2hZSlVOanVTdGRKRTg1N3BWYnpFY2Z3VVAwTXlHeTdIZzVyaDNuQ1ozbEszbWx4a05pU1lkdUpMSl84OU00Wkc4aGdvSUV0NUhpQUNfVUVSTXJ3THNsSHBtOHpoUFEtTXFTSnBpQng1UGdkT1ljTHNOek9Rdldoend6WFlOTDc2SHRNMFd3OHNhalNrZUQtRzlQVGJLVjhBaElQRk9GZVpFalMxek1RNjNCTGxxOFpSaFJyMUw0NklPYk9sNFVkMXRVWmVfa1U?oc=5",
    "published": "2026-12-16T19:00:09.000Z",
    "firstSeen": "2026-12-16T22:15:18.859Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "23714dcab46b",
+   "area": "it",
+   "sourceId": "news-it",
+   "source": "News search: Income tax",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Judgment",
+   "title": "Delay in Regularising Section 10(23C) Approval Condoned: ITAT Mumbai",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUQyMnJLQUU3SGF4ZkRuNy01SkJ1SXMzUXdoYVo2cUs4UFNGTmhRb0ItTXlnNFo0ZWlVLTQ3NHVBY2hTeU9EdTZaNV9oTDZzRFNRY3RNR3Rsdy1HT0NTaU11UXA4TWRzRWprUUZwTnZZVy1IV2ozRG00SHg4aVctT3MxSW5EbnhWVkFUTTZDV1BsLTVZaE9zYllCeXVpdG9j?oc=5",
+   "published": "2026-12-16T11:39:06.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
    "summary": "",
    "notes": [],
    "refs": [],
@@ -23767,6 +24014,23 @@
    "refs": [
     "circular No. FIDD.CO.LBS.BC.No.12/02.08.001"
    ],
+   "deadlines": []
+  },
+  {
+   "id": "0a8385be3c92",
+   "area": "acc",
+   "sourceId": "news-acc",
+   "source": "News search: ICAI and Ind AS",
+   "official": false,
+   "publisher": "Upstox",
+   "type": "Circular",
+   "title": "Indian currency notes featuring Bhagat Singh, Netaji, Patel and Shivaji? RBI calls viral video 'misinformation'; clarifies no such announcement has been made",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPX1lBUHVXZmd4cXpZaUw5N1FFaEtqRnVyaFVYdGtLbmVwejVjb3hpbldXblFzMDQ0YUF0TFFBcEM1NE9FMkR2eTN1dC1aNVpaWHhkenZBeXVDeGhlZV9qZFVEVUo5V2ZGUE01cDVBRnYxRzBFdlVJdVVDUWRQdkFSMWJIdjhUMTVsVXJsTDNhUmhLRnYwWmRnOTRaRzRTTHZXYmJObl9zNkpWYmZWMUpCSXpzSEVvVkp5dGxkTmp6ZzJSY3JBenBmZmMwaXBuV0pOR0VoSXNnWHA1YzhKNWR5bkJ3YUR0UDZWUGNSeDlrV3lPUll1QWt2X1pTSVRTejNzWXRESFZtZWdHR0RtYzQ0SnlPY1JJaDJ5bVJXVEV3Zk5rd3EzMEhiZk9fMmRXbC1lNGhOSC1oY0x6T0h0UGJRdWhDQVI4UQ?oc=5",
+   "published": "2026-12-10T08:00:00.000Z",
+   "firstSeen": "2026-12-23T16:49:18.805Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
    "deadlines": []
   },
   {
