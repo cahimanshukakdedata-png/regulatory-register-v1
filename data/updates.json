@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T08:33:47.934Z",
+ "generatedAt": "2026-12-29T13:51:35.507Z",
  "repo": "cahimanshukakdedata-png/regulatory-register-v1",
- "newThisRun": 86,
+ "newThisRun": 40,
  "sources": [
   {
    "id": "icai-home",
@@ -14,8 +14,8 @@
    "fetched": 36,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 784
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 937
   },
   {
    "id": "news-acc",
@@ -25,11 +25,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(ICAI%20OR%20NFRA%20OR%20%22Ind%20AS%22%20OR%20UDIN)%20(announcement%20OR%20notification%20OR%20amendment%20OR%20guidance)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 65,
-   "kept": 13,
+   "fetched": 64,
+   "kept": 14,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 332
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 384
   },
   {
    "id": "nfra-home",
@@ -42,8 +42,8 @@
    "fetched": 22,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 1945
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 1897
   },
   {
    "id": "taxguru-ca",
@@ -56,8 +56,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 741
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 1015
   },
   {
    "id": "rbi-notifications",
@@ -70,8 +70,8 @@
    "fetched": 10,
    "kept": 5,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 134
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 73
   },
   {
    "id": "rbi-press",
@@ -82,10 +82,10 @@
    "url": "https://www.rbi.org.in/pressreleases_rss.xml",
    "ok": true,
    "fetched": 10,
-   "kept": 0,
+   "kept": 3,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 16
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 43
   },
   {
    "id": "taxguru-rbi",
@@ -98,8 +98,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 965
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 869
   },
   {
    "id": "cbic-gst",
@@ -112,8 +112,8 @@
    "fetched": 20,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 1253
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 1619
   },
   {
    "id": "gst-council",
@@ -126,8 +126,8 @@
    "fetched": 21,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 1876
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 2083
   },
   {
    "id": "gst-portal-news",
@@ -140,8 +140,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 1569
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 1749
   },
   {
    "id": "news-gst",
@@ -151,11 +151,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(CBIC%20OR%20GSTN%20OR%20%22GST%20Council%22%20OR%20CGST)%20(notification%20OR%20circular%20OR%20advisory%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 69,
+   "fetched": 67,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 473
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 492
   },
   {
    "id": "taxguru-gst",
@@ -168,8 +168,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 1138
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 2003
   },
   {
    "id": "cbdt-communications",
@@ -182,8 +182,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 1761
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 1658
   },
   {
    "id": "itd-latest",
@@ -196,8 +196,8 @@
    "fetched": 39,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 1145
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 1356
   },
   {
    "id": "news-it",
@@ -207,11 +207,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=CBDT%20(notification%20OR%20circular%20OR%20%22due%20date%22%20OR%20extended%20OR%20scheme)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 51,
+   "fetched": 49,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 263
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 315
   },
   {
    "id": "taxguru-it",
@@ -224,8 +224,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 717
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 694
   },
   {
    "id": "epfo-home",
@@ -238,8 +238,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai; page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 22665
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 26995
   },
   {
    "id": "esic-home",
@@ -252,8 +252,8 @@
    "fetched": 89,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 38676
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 38232
   },
   {
    "id": "news-labour",
@@ -263,11 +263,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(EPFO%20OR%20ESIC%20OR%20%22labour%20code%22)%20(notification%20OR%20circular%20OR%20rules%20OR%20extended%20OR%20deadline)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 70,
+   "fetched": 68,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 375
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 364
   },
   {
    "id": "cgtmse",
@@ -280,8 +280,8 @@
    "fetched": 3,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 48625
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 38807
   },
   {
    "id": "maitri-mh",
@@ -295,7 +295,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": "2026-11-15T19:52:20.998Z",
-   "ms": 82017
+   "ms": 81857
   },
   {
    "id": "msme-ministry",
@@ -308,8 +308,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 2018
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 1612
   },
   {
    "id": "nabard",
@@ -322,8 +322,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 20460
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 39198
   },
   {
    "id": "news-loan-central",
@@ -333,11 +333,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(MSME%20OR%20PMEGP%20OR%20MUDRA%20OR%20CGTMSE%20OR%20%22Stand-Up%20India%22%20OR%20%22interest%20subvention%22)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20extended%20OR%20notification)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 53,
-   "kept": 19,
+   "fetched": 54,
+   "kept": 18,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 419
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 457
   },
   {
    "id": "news-loan-east",
@@ -347,11 +347,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22West%20Bengal%22%20OR%20Odisha%20OR%20Jharkhand%20OR%20Chhattisgarh%20OR%20Assam%20OR%20%22North%20East%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 63,
+   "fetched": 64,
    "kept": 9,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 355
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 434
   },
   {
    "id": "news-loan-farm",
@@ -361,11 +361,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(NABARD%20OR%20%22Kisan%20Credit%20Card%22%20OR%20%22agriculture%20subsidy%22%20OR%20%22food%20processing%20subsidy%22%20OR%20PMFME)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20notification)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 62,
-   "kept": 18,
+   "fetched": 63,
+   "kept": 20,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 315
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 354
   },
   {
    "id": "news-loan-mh",
@@ -375,11 +375,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20(government%20OR%20notified%20OR%20launched%20OR%20guidelines)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 34,
-   "kept": 3,
+   "fetched": 42,
+   "kept": 7,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 341
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 359
   },
   {
    "id": "news-loan-north",
@@ -389,11 +389,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22Uttar%20Pradesh%22%20OR%20Delhi%20OR%20Punjab%20OR%20Haryana%20OR%20Bihar%20OR%20Uttarakhand%20OR%20%22Himachal%20Pradesh%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 64,
-   "kept": 14,
+   "fetched": 65,
+   "kept": 13,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 385
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 600
   },
   {
    "id": "news-loan-south",
@@ -403,11 +403,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22Tamil%20Nadu%22%20OR%20Karnataka%20OR%20Telangana%20OR%20%22Andhra%20Pradesh%22%20OR%20Kerala)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 51,
-   "kept": 14,
+   "fetched": 49,
+   "kept": 13,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 365
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 460
   },
   {
    "id": "news-loan-west",
@@ -417,11 +417,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(Gujarat%20OR%20%22Madhya%20Pradesh%22%20OR%20Rajasthan%20OR%20Goa)%20(subsidy%20OR%20%22industrial%20policy%22%20OR%20incentive%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 46,
+   "fetched": 50,
    "kept": 10,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 331
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 347
   },
   {
    "id": "pmegp-kvic",
@@ -435,7 +435,7 @@
    "kept": 0,
    "error": "website address could not be found (DNS)",
    "lastOk": "2026-12-02T00:11:53.867Z",
-   "ms": 41296
+   "ms": 22633
   },
   {
    "id": "sidbi",
@@ -448,8 +448,8 @@
    "fetched": 1,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 3588
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 3944
   },
   {
    "id": "mca-home",
@@ -459,11 +459,11 @@
    "official": true,
    "url": "https://www.mca.gov.in/",
    "ok": true,
-   "fetched": 33,
+   "fetched": 0,
    "kept": 0,
-   "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 659
+   "note": "site refused a direct request (HTTP 503); read through r.jina.ai; page returned no usable links (it may need a real browser); this section relies on its other sources",
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 30976
   },
   {
    "id": "news-mca",
@@ -473,11 +473,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=MCA%20(%22general%20circular%22%20OR%20notification%20OR%20%22Companies%20Act%22%20OR%20LLP%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 38,
+   "fetched": 40,
    "kept": 13,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 263
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 313
   },
   {
    "id": "taxguru-company",
@@ -490,8 +490,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 1090
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 3504
   },
   {
    "id": "taxguru-corporate",
@@ -504,8 +504,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 1503
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 3347
   },
   {
    "id": "mahagst-pt",
@@ -519,7 +519,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": null,
-   "ms": 118845
+   "ms": 144445
   },
   {
    "id": "news-mh",
@@ -529,11 +529,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(%22profession%20tax%22%20OR%20MahaGST%20OR%20%22stamp%20duty%22%20OR%20%22amnesty%20scheme%22)%20when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 54,
-   "kept": 13,
+   "fetched": 57,
+   "kept": 15,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 327
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 416
   },
   {
    "id": "sebi-rss",
@@ -544,10 +544,10 @@
    "url": "https://www.sebi.gov.in/sebirss.xml",
    "ok": true,
    "fetched": 30,
-   "kept": 11,
+   "kept": 6,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 2036
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 1999
   },
   {
    "id": "taxguru-sebi",
@@ -560,8 +560,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 719
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 800
   },
   {
    "id": "news-tds",
@@ -571,14 +571,750 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(TDS%20OR%20TCS%20OR%20TRACES)%20(CBDT%20OR%20notification%20OR%20%22due%20date%22%20OR%20form)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 65,
+   "fetched": 62,
    "kept": 19,
    "note": "",
-   "lastOk": "2026-12-29T08:33:47.934Z",
-   "ms": 431
+   "lastOk": "2026-12-29T13:51:35.507Z",
+   "ms": 523
   }
  ],
  "items": [
+  {
+   "id": "9b0d35169e04",
+   "area": "gst",
+   "sourceId": "news-gst",
+   "source": "News search: GST",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Judgment",
+   "title": "Biodegradable Bags Attract 5% GST, Otherwise 18%: Telangana AAR",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHFmQWUzWlQwMjBBS0FMbGl4RV9GOTJQRktJaTd6U3dBOEdEOUVKaVkzbHpmVEgtd1Zpc3VzWlJhX0VrUEFPSFBHTUF5ajAzQjloLUUxSFdjc2RuSFJfaG1PdkMtNS02RFlENG15d2pfNnBvbUxwMmxtYnF0Vk96ZDdpTF9fZ0R2SHJhbkFCX3pjTkZRRXlNSEUtcXppcG9WYXF1S1NVdXVKUVZXc0ljbw?oc=5",
+   "published": "2026-12-29T04:24:25.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "f31f64f95a38",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | MAT Credit Excluded from Book Profit; Toll Road Depreciation Allowed: Gujarat HC",
+   "link": "https://taxguru.in/income-tax/mat-credit-excluded-book-profit-toll-road-depreciation-allowed-gujarat-hc.html",
+   "published": "2026-12-29T13:32:02.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post MAT Credit Excluded from Book Profit; Toll Road Depreciation Allowed: Gujarat HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "822301a43d27",
+   "area": "tds",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Wrong Appeal Grounds Cannot Defeat Justice; PF/ESI Ruling Inapplicable to TDS and GST: ITAT Ranchi",
+   "link": "https://taxguru.in/income-tax/wrong-appeal-grounds-cannot-defeat-justice-pf-esi-ruling-inapplicable-tds-gst-itat-ranchi.html",
+   "published": "2026-12-29T10:05:29.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Wrong Appeal Grounds Cannot Defeat Justice; PF/ESI Ruling Inapplicable to TDS and GST: ITAT Ranchi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "09eb52616fd5",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Section 68 Enhancement Requires Proper Verification and Fair Hearing: ITAT Rajkot",
+   "link": "https://taxguru.in/income-tax/section-68-enhancement-requires-proper-verification-fair-hearing-itat-rajkot.html",
+   "published": "2026-12-29T09:52:01.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Section 68 Enhancement Requires Proper Verification and Fair Hearing: ITAT Rajkot appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "d746c5f56572",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Reassessment Beyond Three Years Quashed for Wrong Sanctioning Authority: ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/reassessment-years-quashed-wrong-sanctioning-authority-itat-delhi.html",
+   "published": "2026-12-29T09:45:38.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Reassessment Beyond Three Years Quashed for Wrong Sanctioning Authority: ITAT Delhi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "9dbc435a620a",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Cash Deposits Already Taxed U/s 44AD Cannot Be Added U/s 68: ITAT Rajkot",
+   "link": "https://taxguru.in/income-tax/cash-deposits-taxed-44ad-cannot-added-68-itat-rajkot.html",
+   "published": "2026-12-29T09:38:09.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Cash Deposits Already Taxed U/s 44AD Cannot Be Added U/s 68: ITAT Rajkot appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "0efc9da4a697",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | ITO Lacks Jurisdiction Over Non-Corporate Metro Income Above ₹20 Lakh: ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/ito-lacks-jurisdiction-non-corporate-metro-income-rs-20-lakh-itat-delhi.html",
+   "published": "2026-12-29T09:19:29.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post ITO Lacks Jurisdiction Over Non-Corporate Metro Income Above ₹20 Lakh: ITAT Delhi appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "c84fde595f67",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Third-Party Excel Sheets Alone Cannot Justify On-Money Addition: ITAT Rajkot",
+   "link": "https://taxguru.in/income-tax/party-excel-sheets-cannot-justify-money-addition-itat-rajkot.html",
+   "published": "2026-12-29T09:08:27.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Third-Party Excel Sheets Alone Cannot Justify On-Money Addition: ITAT Rajkot appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "70123833cfeb",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Residential Search Alone Does Not Invalidate Section 153C Proceedings: Karnataka HC",
+   "link": "https://taxguru.in/income-tax/residential-search-not-invalidate-section-153c-proceedings-karnataka-hc.html",
+   "published": "2026-12-29T08:54:56.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Residential Search Alone Does Not Invalidate Section 153C Proceedings: Karnataka HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "0576f0275553",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Section 132 Search Is Person-Centric, Not Premises-Centric: Karnataka HC",
+   "link": "https://taxguru.in/income-tax/section-132-search-person-centric-not-premises-centric-karnataka-hc.html",
+   "published": "2026-12-29T08:44:16.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Section 132 Search Is Person-Centric, Not Premises-Centric: Karnataka HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "5e378c0df8b6",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Only Embedded Profit in Explained Cash Deposits Taxable at Normal Rates: ITAT Rajkot",
+   "link": "https://taxguru.in/income-tax/embedded-profit-explained-cash-deposits-taxable-normal-rates-itat-rajkot.html",
+   "published": "2026-12-29T08:36:47.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Only Embedded Profit in Explained Cash Deposits Taxable at Normal Rates: ITAT Rajkot appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "2b639f61a9fe",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Section 234E Late Fee Not Leviable Before June 2015: ITAT Hyderabad",
+   "link": "https://taxguru.in/income-tax/section-234e-late-fee-not-leviable-june-2015-itat-hyderabad.html",
+   "published": "2026-12-29T08:28:04.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Section 234E Late Fee Not Leviable Before June 2015: ITAT Hyderabad appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "0926dd707b47",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Ad Hoc Reduction of Agricultural Income Unjustified: ITAT Hyderabad",
+   "link": "https://taxguru.in/income-tax/ad-hoc-reduction-agricultural-income-unjustified-itat-hyderabad.html",
+   "published": "2026-12-29T08:11:13.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Ad Hoc Reduction of Agricultural Income Unjustified: ITAT Hyderabad appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "4c161891f8f2",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Revenue Cannot Contest Relief Based on Favourable Remand Report: ITAT Hyderabad",
+   "link": "https://taxguru.in/income-tax/revenue-cannot-contest-relief-based-favourable-remand-report-itat-hyderabad.html",
+   "published": "2026-12-29T08:02:33.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Revenue Cannot Contest Relief Based on Favourable Remand Report: ITAT Hyderabad appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "8c70edbc3c98",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Investigation Report Alone Cannot Justify Section 68 Addition: ITAT Hyderabad",
+   "link": "https://taxguru.in/income-tax/investigation-report-cannot-justify-section-68-addition-itat-hyderabad.html",
+   "published": "2026-12-29T07:44:59.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post Investigation Report Alone Cannot Justify Section 68 Addition: ITAT Hyderabad appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "853d946e2a27",
+   "area": "tds",
+   "sourceId": "news-tds",
+   "source": "News search: TDS/TCS",
+   "official": false,
+   "publisher": "SAG Infotech Official Tax Blog",
+   "type": "Judgment",
+   "title": "Delhi HC: Belated ITR Filing Does Not Bar First-Time TDS Credit Claim Before Appellate Authorities",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT01BakNicnB3WFV6QVJfWXplODZwSWhFUm5UNEtxSkdPYzdPSVN5QzJCTzg0ZWh0S3RWR25RU1N3dGk4UWV1Yk5yTHMweS13QmVXNnlIS1c2NjA1QVhhMkFoaFBpNVJXWUhqd3Z2UVhnSzlsWVdaZGZEYUZlYk5tVTJrS2t4U0FEa3c2NUR3S0FiQmJsTHVGVmlPcTB5dEF0TTZuT0Ribm9Fcms?oc=5",
+   "published": "2026-12-29T13:10:59.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "187081ba37bb",
+   "area": "tds",
+   "sourceId": "news-tds",
+   "source": "News search: TDS/TCS",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Judgment",
+   "title": "Section 234E Late Fee Not Leviable Before June 2015: ITAT Hyderabad",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWU1FM21Dd1V1UTkwN0hXamNSZ3lLWVNwSUhLbklaSGJOSVZfb2tvd19LMjVZT01rSGItcUoyTlpZd05RWUdjVHdJUGktSnlqcFQ5UUVscjZGbWlPMWNkbUIxQS1LTjQweWVjdkZqOXBlY1ZINDdJa3hpX0NLNkZEdld6c214ZzdXR2RnRmxzN19IVk5rVnNhZGt3?oc=5",
+   "published": "2026-12-29T08:28:04.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "19ea6a145733",
+   "area": "tds",
+   "sourceId": "news-tds",
+   "source": "News search: TDS/TCS",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Judgment",
+   "title": "Investigation Report Alone Cannot Justify Section 68 Addition: ITAT Hyderabad",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdjdacEpTVkZVVE9MVWhkd1p0WXp4RDlISktTUHR0TUlCaTdqSzhjTUR6aXR0a1hqUmliRHpVWF9tYVZ5T3N1eWhNYkR5eXItazVPbi03aHRQc3JNczdYdzlrRmdQMEhtT3MzMEtYMWZZQTd3eU01ME0tU0U5Z3JsYTlfYmNYRjBLVWlMOGx0emp2ZmFHTzMteHlPbW02NUNjbl81aWw1cng?oc=5",
+   "published": "2026-12-29T07:44:59.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "0b126b1626b9",
+   "area": "mca",
+   "sourceId": "taxguru-corporate",
+   "source": "TaxGuru Corporate Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Corporate Law | SC Strikes Down Retrospective Amendment Excluding Actual Sugarcane Cost from Levy Sugar Pricing",
+   "link": "https://taxguru.in/corporate-law/supreme-court-strikes-retrospective-amendment-excluding-actual-sugarcane-cost-levy-sugar-pricing.html",
+   "published": "2026-12-29T13:19:25.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The post SC Strikes Down Retrospective Amendment Excluding Actual Sugarcane Cost from Levy Sugar Pricing appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "04625d0c6747",
+   "area": "fema",
+   "sourceId": "rbi-notifications",
+   "source": "RBI notifications",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+   "published": "2026-12-29T16:25:00.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI/DOR/2026-27/359 DOR.RAUG.AUT.REC.No.302/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Rural Co-operative Banks – Digital Banking…",
+   "notes": [
+    "Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment…",
+    "(1) These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+    "(1) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time."
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "63bcc4e74df7",
+   "area": "fema",
+   "sourceId": "rbi-notifications",
+   "source": "RBI notifications",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+   "published": "2026-12-29T16:25:00.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI/DOR/2026-27/358 DOR.RAUG.AUT.REC.No.301/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Urban Co-operative Banks – Digital Banking…",
+   "notes": [
+    "Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment…",
+    "(1)These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+    "(1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Urban Co-operative Banks – Managing Risks in Outsourcing) Directions, 2025, dated November 28, 2025 (for Tier 3 and Tier 4 banks), as amended from time…"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "d409bf863c3d",
+   "area": "fema",
+   "sourceId": "rbi-notifications",
+   "source": "RBI notifications",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+   "published": "2026-12-29T16:25:00.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI/DOR/2026-27/355 DOR.RAUG.AUT.REC.No.298/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation)…",
+   "notes": [
+    "Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter…",
+    "(1)These Directions shall be called the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+    "(1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Payment Banks – Managing Risks in Outsourcing) Directions, 2025 dated November 28, 2025, as amended from time to time."
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "f87cc871a001",
+   "area": "fema",
+   "sourceId": "rbi-notifications",
+   "source": "RBI notifications",
+   "official": true,
+   "publisher": "",
+   "type": "Article",
+   "title": "Government Sponsored Schemes - Implementation",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+   "published": "2026-12-29T16:05:00.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI/2026-27/352 FIDD.CO.GSSD.BC.No.14/09.09.01/2026-27 December 29, 2026 The Chairman / Managing Director / Chief Executive Officer Commercial Banks (including Small Finance Banks), Regional Rural Banks, Urban Co-operative Banks and Rural Co-operative Banks (State Co-operative Banks and District…",
+   "notes": [
+    "In order to provide Regulated Entities with a single reference point, the guidelines governing the implementation of select Government sponsored schemes are being issued in the form of a consolidated circular.",
+    "RPCD.SP.BC.No.101/09.07.01/2006-07 June13, 2007 Revision of Differential Rate of Interest Scheme",
+    "FIDD.GSSD.CO.BC.No.01/09.01.003/2025-26 April 1, 2025 Master Circular – Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "b99fcbd0e46c",
+   "area": "fema",
+   "sourceId": "rbi-notifications",
+   "source": "RBI notifications",
+   "official": true,
+   "publisher": "",
+   "type": "Update",
+   "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+   "published": "2026-12-29T14:40:00.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI/2026-27/350 A.P. (DIR Series) Circular No. 32 December 29, 2026 To All Authorised Persons Madam / Sir, Customer Service by Authorised Persons – Cross-border Transactions Attention of Authorised Persons (APs) is invited to Regulation 19 of Foreign Exchange Management (Export and Import of Goods…",
+   "notes": [
+    "In order to promote transparency in Cross-border transactions, the Reserve Bank had issued a Press Release dated December 3, 2026, stating that it had advised all Authorised Dealer (AD) Category I banks to display on their websites information on charges,…",
+    "On the same lines as above, it has now been decided that all APs shall ensure similar disclosures on their websites by January 15, 2027.",
+    "The Directions contained in this Circular have been issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act (FEMA), 1999 (42 of 1999) and are without prejudice to permissions / approvals, if any, required under any other law."
+   ],
+   "refs": [
+    "Circular No. 32"
+   ],
+   "deadlines": []
+  },
+  {
+   "id": "76a5e98c2ddf",
+   "area": "fema",
+   "sourceId": "rbi-press",
+   "source": "RBI press releases",
+   "official": true,
+   "publisher": "",
+   "type": "Draft",
+   "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+   "published": "2026-12-29T17:10:00.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Directions, 2025 (hereafter referred as the ‘Master Directions’), on November 28, 2025 (updated as on April 15, 2026), which inter alia prescribes regulations on opening and closure of…",
+   "notes": [
+    "The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Directions, 2025 (hereafter referred as the ‘Master Directions’), on November 28, 2025 (updated as on April 15, 2026), which inter alia…",
+    "The Reserve Bank has today published the draft Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions, 2026 to amend the regulations pertaining to closure of branches by NBFCs so as to provide operational…",
+    "The comments on the draft Amendment Directions are invited from the Regulated Entities, and other interested parties till January 19, 2027."
+   ],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-01-19",
+     "kind": "deadline",
+     "context": "The comments on the draft Amendment Directions are invited from the Regulated Entities, and other interested parties till January 19, 2027."
+    }
+   ]
+  },
+  {
+   "id": "26c3ffab5e1f",
+   "area": "fema",
+   "sourceId": "rbi-press",
+   "source": "RBI press releases",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+   "published": "2026-12-29T16:25:00.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "The Reserve Bank has issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025 by consolidating and updating the existing instructions on use of digital channels for providing banking services. 2. In view of the consolidated technological guidelines issued by Department of…",
+   "notes": [
+    "Accordingly, the Reserve Bank has today issued the following Amendment Directions:",
+    "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+    "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "3bb22fc40c34",
+   "area": "fema",
+   "sourceId": "rbi-press",
+   "source": "RBI press releases",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+   "published": "2026-12-29T16:00:00.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "Under Section O.3, Chapter IV of the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025, Nominated banks are authorized to function as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). 2. In light of the International…",
+   "notes": [
+    "In light of the International Financial Services Centre Authority’s (IFSCA) recent directive dated October 26, 2026, reviewing the SCC framework, the Reserve Bank has issued the following Amendment.",
+    "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026."
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "0bd47c5302d9",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Fema / RBI | RBI Amends Banks’ Financial Services Directions on IIBX Trading",
+   "link": "https://taxguru.in/rbi/rbi-amends-banks-financial-services-directions-iibx-trading.html",
+   "published": "2026-12-29T13:39:35.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI amends Commercial Banks Financial Services Directions, deleting paragraph 72 and SCC references in paragraph 74 with immediate effect.The post RBI Amends Banks’ Financial Services Directions on IIBX Trading appeared first on TaxGuru.",
+   "notes": [
+    "RBI/DOR/2026-27/351 dated December 29, 2026, has issued the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026, with immediate effect.",
+    "The amendments follow the review of the Special Category Client (SCC) framework for trading on the India International Bullion Exchange (IIBX) by the International Financial Services Centres Authority (IFSCA) through its circular dated October 27, 2026.",
+    "The amended provisions shall come into force with immediate effect."
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "38f9299c68dc",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Update",
+   "title": "Fema / RBI | RBI Issues Consolidated Guidelines for Government Sponsored Schemes",
+   "link": "https://taxguru.in/rbi/rbi-issues-consolidated-guidelines-government-sponsored-schemes.html",
+   "published": "2026-12-29T13:38:54.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI consolidates DAY-NRLM, KCC interest subvention, DRI and PM Vishwakarma scheme guidelines, revises reporting requirements and repeals 24 circulars.The post RBI Issues Consolidated Guidelines for Government Sponsored Schemes appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide Circular No.",
+    "RBI/2026-27/352 dated December 29, 2026, has issued consolidated guidelines for the implementation of select Government Sponsored Schemes to provide regulated entities with a single reference point and facilitate institutional credit to targeted sections…",
+    "The circular covers the Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY-NRLM), Modified Interest Subvention Scheme (MISS) for short-term agricultural and allied activity loans through Kisan Credit Cards (KCC), Differential Rate of…"
+   ],
+   "refs": [
+    "Circular No. RBI/2026-27/352"
+   ],
+   "deadlines": []
+  },
+  {
+   "id": "7f98554e451d",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Fema / RBI | RBI Updates Digital Banking Channels Authorisation Directions, 2026",
+   "link": "https://taxguru.in/rbi/rbi-updates-digital-banking-channels-authorisation-directions-2026.html",
+   "published": "2026-12-29T13:37:39.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI amends digital banking directions for commercial banks, updating IT outsourcing, cybersecurity, digital payment security and fraud risk requirements.The post RBI Updates Digital Banking Channels Authorisation Directions, 2026 appeared first on TaxGuru.",
+   "notes": [
+    "RBI/DOR/2026-27/353 dated December 29, 2026, has issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026, with immediate effect.",
+    "The Amendment Directions have been issued under Section 35A of the Banking Regulation Act, 1949, in the public interest, aligning the digital banking authorisation framework with the updated technological, cybersecurity, outsourcing, payment security and…",
+    "Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter…"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "d58025fc3cf3",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Fema / RBI | RBI Amends Payments Banks Digital Banking Channels Authorisation Directions, 2026",
+   "link": "https://taxguru.in/rbi/rbi-amends-payments-banks-digital-banking-channels-authorisation-directions-2026.html",
+   "published": "2026-12-29T13:35:43.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI amends digital banking directions for payments banks, updating requirements on IT outsourcing, cybersecurity, payment security and fraud risk management.The post RBI Amends Payments Banks Digital Banking Channels Authorisation Directions, 2026 appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide RBI/DOR/2026-27/355, DOR.RAUG.AUT.REC.No.298/24.01.056/2026-27 dated December 29, 2026, has issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+    "The Amendment Directions have been issued under Section 35A of the Banking Regulation Act, 1949, and are effective immediately.",
+    "Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter…"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "6d556a533e10",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Update",
+   "title": "Fema / RBI | RBI Revises Digital Banking Authorisation Directions for Local Area Banks",
+   "link": "https://taxguru.in/rbi/rbi-revises-digital-banking-authorisation-directions-local-area-banks.html",
+   "published": "2026-12-29T13:34:55.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI amends digital banking directions for Local Area Banks, covering IT outsourcing, cybersecurity, digital payment security and fraud risk management.The post RBI Revises Digital Banking Authorisation Directions for Local Area Banks appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide Notification RBI/DOR/2026-27/356, DOR.RAUG.AUT.REC.No.299/24.01.056/2026-27 dated December 29, 2026, has issued the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment…",
+    "The amendment specifically extends Chapters II, III, IV and V of the Reserve Bank of India (Urban Co-operative Banks – Digital Payment Security Controls) Directions, 2026, to Local Area Banks.",
+    "The revised framework incorporates the relevant regulatory directions issued on November 28, 2025, and July 31, 2026, as amended from time to time."
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "cbbfdfbfdb00",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Fema / RBI | RBI Amends Digital Banking Channels Authorisation Directions for RRBs",
+   "link": "https://taxguru.in/rbi/rbi-amends-digital-banking-channels-authorisation-directions-rrbs.html",
+   "published": "2026-12-29T13:33:01.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI amends digital banking directions for regional rural banks, updating cybersecurity, technology risk, digital payment security and fraud management norms.The post RBI Amends Digital Banking Channels Authorisation Directions for RRBs appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide Circular RBI/DOR/2026-27/357 dated December 29, 2026, has issued the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026, with immediate effect.",
+    "Exercising powers under Section 35A of the Banking Regulation Act, 1949, RBI has substituted Paragraph 8 of the principal Master Direction issued in 2025.",
+    "Under the revised provisions, banks offering digital banking services must comply with the applicable Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions, 2026, and Digital Payment Security Controls Directions, 2026, originally…"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "dc7d01b3eff3",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Fema / RBI | RBI Amends Digital Banking Channels Authorisation Directions for UCBs",
+   "link": "https://taxguru.in/rbi/rbi-amends-digital-banking-channels-authorisation-directions-ucbs.html",
+   "published": "2026-12-29T13:32:48.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI amends digital banking directions for urban co-operative banks, covering IT outsourcing, cybersecurity, digital payment security and fraud risk management.The post RBI Amends Digital Banking Channels Authorisation Directions for UCBs appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide Circular RBI/DOR/2026-27/358 dated December 29, 2026, has issued the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026, with immediate effect.",
+    "Exercising powers under Section 35A read with Section 56 of the Banking Regulation Act, 1949, RBI has substituted Paragraph 8 of the principal Master Direction issued in 2025.",
+    "Banks offering digital banking services must also comply with the Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions, 2026, Digital Payment Security Controls Directions, 2026, and Fraud Risk Management Directions, 2026, dated…"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "f78e3e5237ce",
+   "area": "fema",
+   "sourceId": "taxguru-rbi",
+   "source": "TaxGuru RBI/FEMA",
+   "official": false,
+   "publisher": "",
+   "type": "Update",
+   "title": "Fema / RBI | RBI Revises Digital Banking Security Directions for Rural Co-operative Banks",
+   "link": "https://taxguru.in/rbi/rbi-revises-digital-banking-security-directions-rural-operative-banks.html",
+   "published": "2026-12-29T13:31:35.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "RBI amends digital banking directions for rural co-operative banks, updating cybersecurity, technology risk, digital payment security and fraud risk norms.The post RBI Revises Digital Banking Security Directions for Rural Co-operative Banks appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Reserve Bank of India (RBI), vide Circular RBI/DOR/2026-27/359 dated December 29, 2026, has issued the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026, with immediate effect.",
+    "Exercising powers under Section 35A read with Section 56 of the Banking Regulation Act, 1949, RBI has substituted Paragraph 8 of the principal Master Direction issued in 2025.",
+    "Under the revised provisions, banks offering digital banking services must comply with the applicable Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions, 2026, and Digital Payment Security Controls Directions, 2026, originally…"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "cdfc2302bf64",
+   "area": "loan",
+   "sourceId": "news-loan-mh",
+   "source": "News search: Maharashtra subsidies",
+   "official": false,
+   "publisher": "Realty Plus Magazine",
+   "type": "Scheme",
+   "title": "Maharashtra’s First Tribal Solar Village Powers All 52 Homes Through Surya Ghar Scheme",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMjZ5UF94RldfUG9xdXdRUVJhUVdKbm9tTnpDcndQZEhpWGJqQjVKVElvdF8zVUJGSWRVTFNtM1dGYkM5UVpLdlhnMjRydWZCS0RSR3dkRGJjS2dTa0V1TmxIbFo4WWQ2R05XdUVGeFh3a0JjMkdIRVZSdlBXRDBvRHZ4M2p4UWhyb0cwOTJoMUN4RS1IazMwWDR5MXp4ZXMxOUpPZnRETEVMd0twUUlCUWREWGJYWVUtRmVrT1I1bEZSdUtzb0FhTUhvSkRJejh4NG5N?oc=5",
+   "published": "2026-12-29T12:06:56.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "4e5be01cf0b0",
+   "area": "loan",
+   "sourceId": "news-loan-mh",
+   "source": "News search: Maharashtra subsidies",
+   "official": false,
+   "publisher": "Free Press Journal",
+   "type": "Update",
+   "title": "Maharashtra Drought: Cockroach Janta Partys Abhijeet Dipke Urges Dharashiv Villagers To Launch Protest Over",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPN0h5cHdsaEFCMnB1V0hONTJhZFJrOWJ2d2s1a0NxVDU3Q0pZR3FrUnhkN1pLTmtFMnZ5MW1kUVloSzc2aFhIXzZEdFVuSXNwRUM1SzE5U1dCYVQ4VnpjYlJ0a1kwZC1EWHVNcnJUcF9tdU5sSWJuNlNjSDVaYl9Xd3RvaW9QUnpzcGl4bmk2YmxhWTdDSXctN1drckN3QnNVLWs2RUlKYjJrOHc0bk5hYXRwd3Y3cFdZOFVMTDB5Mjd2U2tHUXdtcHpxd1JOYzFTckZkcmIxdGxpYjlSeThnX0JtUTk0UzdrdDJ4alcwSdIB9AFBVV95cUxPNHp5MlZha3U0TzhSVWJkak5qSE1PcFNiT0JXSTVJT1NMTEtpR005NUJ0RlA0dmswNUdlSXBEdjNQeGZSY25BV0EyWFFXSC1zNXpKejRoM0x5V25lYklYdlQ1aDFBSllkWjZkMjJpTmh2UGpQOG1xSlVwdk1BOXhUcVM0aVp3M3REczR0eVJuTjFLTWpjTjVjX3JiMXhkWTZ1YUZJTmF2cVJOUm1CNzRXUUFvRUEyNnJkZDRyY1pxSmtlcTF2a1BDY2psRFljMnJqWDN1c3Vrby02T2piX003emltY0R6cW1NSjFZd2dHek9MclJ0?oc=5",
+   "published": "2026-12-29T12:15:06.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "8f083afe87c2",
+   "area": "loan",
+   "sourceId": "news-loan-mh",
+   "source": "News search: Maharashtra subsidies",
+   "official": false,
+   "publisher": "Asianet Newsable",
+   "type": "Scheme",
+   "title": "Maharashtra Government Unveils Drought-Affected Farmers Auto Scheme",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX1dWTWQ1X21Yb0lzdFAtWlJGb2tTc2tFYVRtTXRzRkhTQnZObXF6U1FwVWtsRjJyYS1TeXd3eERhQm51Q2JMYnJaRkcyaGNiT2FuamZTbmoxY2JzbTJYQ2F0MUZfbmZqV2xuejVuOWxhTndKSnpfS1hfa2hXS1VtUzY0dGZaRDd1WDZ2VGFQMUdCZGhlM2hHejg1N3A4Z016R2lYY1EtYU1KdFNINEdVMUltNWctWFU0X1JXeFpnRUpoOG1m0gHKAUFVX3lxTFByV3Q4dWZ6cDZHZUtORjRfUkdnNE1uYTlBcmdHSXlNVXRDTmZYc1I4eWVScWRuTFJyR0NGUmozLXc4TEFrajFfLWlpQ015T2thLU1HeTFCMHdPWTdKZU1aQWdlYnJlNGdXYmRZOWZVLVQ3YWRKeVdzaG9aeHlnMjNBcFBCUlVRUzlDUTdjaUxaOWFGbnBtaHFVUXI0dEdUZGwyYnVXNVBTZXFGYmN4dnVhTEdFeUpKWnZYdk5HLTB5eHhTY1ZHR2VoT1E?oc=5",
+   "published": "2026-12-29T11:00:06.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "39e01c2a219a",
+   "area": "loan",
+   "sourceId": "news-loan-mh",
+   "source": "News search: Maharashtra subsidies",
+   "official": false,
+   "publisher": "DNP India",
+   "type": "Scheme",
+   "title": "Maharashtra Auto-Rickshaw Scheme: how permits could give drought-hit farmers another livelihood",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFpXRVhEanVjdEhYS0dUNVBxaEVpaEplbmlxNTNOenVkT0xwVGNraS1aQUJWME95LWpjbXFxNFVmNWEzT3lwZUJpc3ZFUUlTTTZHT280anZEd2thV0lzMFpQWWo3a25VZmJpZVVWQXJpZGQxSHVkaHF5TWRoZFVuRFgxMlBzQdIBhgFBVV95cUxOaFpXRVhEanVjdEhYS0dUNVBxaEVpaEplbmlxNTNOenVkT0xwVGNraS1aQUJWME95LWpjbXFxNFVmNWEzT3lwZUJpc3ZFUUlTTTZHT280anZEd2thV0lzMFpQWWo3a25VZmJpZVVWQXJpZGQxSHVkaHF5TWRoZFVuRFgxMlBzQQ?oc=5",
+   "published": "2026-12-29T10:51:59.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
   {
    "id": "6fa721c13515",
    "area": "fema",
@@ -10173,6 +10909,23 @@
    "deadlines": []
   },
   {
+   "id": "1556d3091ea8",
+   "area": "loan",
+   "sourceId": "news-loan-farm",
+   "source": "News search: agriculture and MSME credit",
+   "official": false,
+   "publisher": "Jagran Josh",
+   "type": "Update",
+   "title": "NABARD Grade A Apply Online 2026-27: Direct Registration Link, Last Date, Exam Dates & Step-by-Step Guide",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSjItUk9kSXR6eGRVMVJRamZ0alB5R1A3RXQ3LU9LNlZ6RzVlVHRkNXl0aUNFc3ZLUnJ3dUtMNzdQX1JfN3RtR3JwTTYxUGtPamMzbUVHSGZrYWlSRE5ueW84U3hwLVVHdWhBNUpVV3VYZG5HaE5hWFhnUHlLcVJ4bHVBUzNmdy1ILW94T3prTFVWcFRQVUdvX3ZlZ3czWnpXRlYzTTQxTzAyajZHS1JIaVVTNi1sbGJsQnNzTUg2cXRZRkIwUGpxeTFsRmt4a1ZaeXRiTW9ERXhVRHc5NVNJTXFB0gHoAUFVX3lxTE9YT01GZ0xWM0hhSWZNMTJnR0t2ZEY2Sm5paDBDa25IRHJPRTJabTBTcXEzVnJSeThQLVo1QjRtb0x1WUFBSm95anExNDlLd2g5UzdsamRNMW1MSE5vUE1WMDZtNmcyY3NReHIzbEZWbHloSmJFbE1CRF9JUzI5cjBUWmlpdEhITzRWODJrcGMtMkxXVWxBRldwclhUNkl5ckdISEZIbnlOWC1JaldiRGhKeS1TTnR2ZUlSYVI2MWxVcUNJVVBKaUw1QnhUVFI3UlFWbm5XakIzcEFSZjl2bjJDdWFEb0VGVUM?oc=5",
+   "published": "2026-12-24T07:28:40.000Z",
+   "firstSeen": "2026-12-29T13:51:35.507Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
    "id": "1fccc4f3be56",
    "area": "loan",
    "sourceId": "news-loan-central",
@@ -12280,7 +13033,10 @@
    "summary": "",
    "notes": [],
    "refs": [],
-   "deadlines": []
+   "deadlines": [],
+   "alsoIn": [
+    "News search: central schemes"
+   ]
   },
   {
    "id": "3a3b9a0bef7a",
