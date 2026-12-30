@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30T08:07:57.951Z",
+ "generatedAt": "2026-12-30T13:04:11.285Z",
  "repo": "cahimanshukakdedata-png/regulatory-register-v1",
- "newThisRun": 67,
+ "newThisRun": 30,
  "sources": [
   {
    "id": "icai-home",
@@ -14,8 +14,8 @@
    "fetched": 36,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1031
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 867
   },
   {
    "id": "news-acc",
@@ -25,11 +25,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(ICAI%20OR%20NFRA%20OR%20%22Ind%20AS%22%20OR%20UDIN)%20(announcement%20OR%20notification%20OR%20amendment%20OR%20guidance)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 60,
-   "kept": 15,
+   "fetched": 59,
+   "kept": 14,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 409
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 346
   },
   {
    "id": "nfra-home",
@@ -42,8 +42,8 @@
    "fetched": 22,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1948
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1677
   },
   {
    "id": "taxguru-ca",
@@ -56,8 +56,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 2221
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1804
   },
   {
    "id": "rbi-notifications",
@@ -70,8 +70,8 @@
    "fetched": 10,
    "kept": 5,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 915
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1195
   },
   {
    "id": "rbi-press",
@@ -82,10 +82,10 @@
    "url": "https://www.rbi.org.in/pressreleases_rss.xml",
    "ok": true,
    "fetched": 10,
-   "kept": 2,
+   "kept": 0,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 830
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 37
   },
   {
    "id": "taxguru-rbi",
@@ -98,8 +98,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1663
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 872
   },
   {
    "id": "cbic-gst",
@@ -112,8 +112,8 @@
    "fetched": 20,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1265
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1516
   },
   {
    "id": "gst-council",
@@ -126,8 +126,8 @@
    "fetched": 21,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1850
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1981
   },
   {
    "id": "gst-portal-news",
@@ -140,8 +140,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1727
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1719
   },
   {
    "id": "news-gst",
@@ -151,11 +151,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(CBIC%20OR%20GSTN%20OR%20%22GST%20Council%22%20OR%20CGST)%20(notification%20OR%20circular%20OR%20advisory%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 67,
+   "fetched": 68,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 407
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 462
   },
   {
    "id": "taxguru-gst",
@@ -168,8 +168,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 2766
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 2199
   },
   {
    "id": "cbdt-communications",
@@ -182,8 +182,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1594
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1768
   },
   {
    "id": "itd-latest",
@@ -196,8 +196,8 @@
    "fetched": 39,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1326
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1235
   },
   {
    "id": "news-it",
@@ -207,11 +207,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=CBDT%20(notification%20OR%20circular%20OR%20%22due%20date%22%20OR%20extended%20OR%20scheme)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 60,
+   "fetched": 59,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 327
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 336
   },
   {
    "id": "taxguru-it",
@@ -224,8 +224,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 2930
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 4898
   },
   {
    "id": "epfo-home",
@@ -238,8 +238,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai; page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 25571
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 27714
   },
   {
    "id": "esic-home",
@@ -250,10 +250,10 @@
    "url": "https://www.esic.gov.in/",
    "ok": true,
    "fetched": 90,
-   "kept": 2,
+   "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 27758
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 38515
   },
   {
    "id": "news-labour",
@@ -263,11 +263,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(EPFO%20OR%20ESIC%20OR%20%22labour%20code%22)%20(notification%20OR%20circular%20OR%20rules%20OR%20extended%20OR%20deadline)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 65,
+   "fetched": 68,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 342
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 405
   },
   {
    "id": "cgtmse",
@@ -280,8 +280,8 @@
    "fetched": 3,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 30902
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 38307
   },
   {
    "id": "maitri-mh",
@@ -295,7 +295,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": "2026-11-15T19:52:20.998Z",
-   "ms": 83617
+   "ms": 80783
   },
   {
    "id": "msme-ministry",
@@ -308,8 +308,8 @@
    "fetched": 0,
    "kept": 0,
    "note": "page returned no usable links (it may need a real browser); this section relies on its other sources",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 3719
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1422
   },
   {
    "id": "nabard",
@@ -322,8 +322,8 @@
    "fetched": 5,
    "kept": 0,
    "note": "site refused a direct request (known to refuse direct requests); read through r.jina.ai",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 38275
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 60713
   },
   {
    "id": "news-loan-central",
@@ -333,11 +333,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(MSME%20OR%20PMEGP%20OR%20MUDRA%20OR%20CGTMSE%20OR%20%22Stand-Up%20India%22%20OR%20%22interest%20subvention%22)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20extended%20OR%20notification)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 49,
-   "kept": 16,
+   "fetched": 54,
+   "kept": 18,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 367
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 391
   },
   {
    "id": "news-loan-east",
@@ -350,8 +350,8 @@
    "fetched": 65,
    "kept": 9,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 363
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 386
   },
   {
    "id": "news-loan-farm",
@@ -360,12 +360,12 @@
    "kind": "gnews",
    "official": false,
    "url": "https://news.google.com/rss/search?q=(NABARD%20OR%20%22Kisan%20Credit%20Card%22%20OR%20%22agriculture%20subsidy%22%20OR%20%22food%20processing%20subsidy%22%20OR%20PMFME)%20(scheme%20OR%20subsidy%20OR%20guidelines%20OR%20notification)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "the address did not return a feed; check the URL",
-   "lastOk": "2026-12-29T21:24:32.183Z",
-   "ms": 20908
+   "ok": true,
+   "fetched": 62,
+   "kept": 24,
+   "note": "",
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 341
   },
   {
    "id": "news-loan-mh",
@@ -375,11 +375,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20(government%20OR%20notified%20OR%20launched%20OR%20guidelines)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 43,
-   "kept": 8,
+   "fetched": 44,
+   "kept": 11,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 332
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 344
   },
   {
    "id": "news-loan-north",
@@ -390,10 +390,10 @@
    "url": "https://news.google.com/rss/search?q=(%22Uttar%20Pradesh%22%20OR%20Delhi%20OR%20Punjab%20OR%20Haryana%20OR%20Bihar%20OR%20Uttarakhand%20OR%20%22Himachal%20Pradesh%22)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
    "fetched": 61,
-   "kept": 11,
+   "kept": 13,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 405
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 401
   },
   {
    "id": "news-loan-south",
@@ -403,11 +403,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(%22Tamil%20Nadu%22%20OR%20Karnataka%20OR%20Telangana%20OR%20%22Andhra%20Pradesh%22%20OR%20Kerala)%20(subsidy%20OR%20incentive%20OR%20%22industrial%20policy%22%20OR%20%22loan%20scheme%22)%20when%3A21d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 55,
-   "kept": 16,
+   "fetched": 56,
+   "kept": 15,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 407
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 399
   },
   {
    "id": "news-loan-west",
@@ -420,8 +420,8 @@
    "fetched": 55,
    "kept": 12,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 350
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 309
   },
   {
    "id": "pmegp-kvic",
@@ -435,7 +435,7 @@
    "kept": 0,
    "error": "website address could not be found (DNS)",
    "lastOk": "2026-12-02T00:11:53.867Z",
-   "ms": 41758
+   "ms": 44435
   },
   {
    "id": "sidbi",
@@ -448,8 +448,8 @@
    "fetched": 1,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 3877
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 3741
   },
   {
    "id": "mca-home",
@@ -462,8 +462,8 @@
    "fetched": 33,
    "kept": 0,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 657
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 795
   },
   {
    "id": "news-mca",
@@ -473,11 +473,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=MCA%20(%22general%20circular%22%20OR%20notification%20OR%20%22Companies%20Act%22%20OR%20LLP%20OR%20extended)%20when%3A10d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 40,
-   "kept": 14,
+   "fetched": 52,
+   "kept": 21,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 314
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 312
   },
   {
    "id": "taxguru-company",
@@ -490,8 +490,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1420
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 3917
   },
   {
    "id": "taxguru-corporate",
@@ -504,8 +504,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1417
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 3693
   },
   {
    "id": "mahagst-pt",
@@ -519,7 +519,7 @@
    "kept": 0,
    "error": "the website did not answer in time",
    "lastOk": null,
-   "ms": 113448
+   "ms": 118855
   },
   {
    "id": "news-mh",
@@ -529,11 +529,11 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=Maharashtra%20(%22profession%20tax%22%20OR%20MahaGST%20OR%20%22stamp%20duty%22%20OR%20%22amnesty%20scheme%22)%20when%3A30d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 57,
-   "kept": 18,
+   "fetched": 60,
+   "kept": 19,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 346
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 342
   },
   {
    "id": "sebi-rss",
@@ -546,8 +546,8 @@
    "fetched": 30,
    "kept": 7,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1924
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1053
   },
   {
    "id": "taxguru-sebi",
@@ -560,8 +560,8 @@
    "fetched": 75,
    "kept": 25,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 1960
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 1029
   },
   {
    "id": "news-tds",
@@ -571,14 +571,511 @@
    "official": false,
    "url": "https://news.google.com/rss/search?q=(TDS%20OR%20TCS%20OR%20TRACES)%20(CBDT%20OR%20notification%20OR%20%22due%20date%22%20OR%20form)%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
    "ok": true,
-   "fetched": 62,
-   "kept": 21,
+   "fetched": 59,
+   "kept": 20,
    "note": "",
-   "lastOk": "2026-12-30T08:07:57.951Z",
-   "ms": 380
+   "lastOk": "2026-12-30T13:04:11.285Z",
+   "ms": 459
   }
  ],
  "items": [
+  {
+   "id": "2d8f833707ac",
+   "area": "gst",
+   "sourceId": "taxguru-gst",
+   "source": "TaxGuru GST",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Goods and Services Tax | Separate GST Notices Mandatory for Different Financial Years: Andhra Pradesh HC",
+   "link": "https://taxguru.in/goods-and-service-tax/separate-gst-notices-mandatory-financial-years-andhra-pradesh-hc.html",
+   "published": "2026-12-30T10:26:53.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "The post Separate GST Notices Mandatory for Different Financial Years: Andhra Pradesh HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "764bad785864",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "TaxGuru",
+   "type": "Due date",
+   "title": "MCA Extends AOC-4 Filing Deadline for FY 2025-26 to 31 January 2027",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTVPdzREQlBCWWt0RUhCLUczeVIxeXlnbEdoUk5TYjRMSFk0R085UG4tSmdkUzZUeHF6RklSWnU3RDJYdnhMVGhxR2JzWmw1TXF1N0w0YUp0azU3ZG9lWVcwV2VweDFWeHJVMWsxSjV6MFZ6alZoMlJNQjgtRGM3LXMxcmVyd0l0WTBXSVZuc0xzQW1SY2JKVWpmTWc?oc=5",
+   "published": "2026-12-30T08:47:24.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-01-31",
+     "kind": "deadline",
+     "context": "MCA Extends AOC-4 Filing Deadline for FY 2025-26 to 31 January 2027"
+    }
+   ]
+  },
+  {
+   "id": "f4f5c3bb2676",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "CAclubindia",
+   "type": "Due date",
+   "title": "MCA Extends AOC-4 Filing Deadline for FY 2025-26 to 31st January 2027 Without Additional Fees",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV0JDeDBIZVUyb3NZb05MWDNORHNhZy13Zml2MUV5UmVrN1VaMGRzWTBna1o4eEs3WnJLa3YxaGZLdS1fNG1IWDBmYktGSXdvc0hBR2JWd09VQkZHZzBDaVZBaVEzaEV4VDJsQkZwTHlTdDhaQmJpeHBKMkRweDJoMTFncXRyUzZLcGRvaFFJN2R2NVpENkdDYURHNWZIaFhKZUVmdFdaTDRPQjgwRGR1eVdQT0FZOEh5cmxpa3NFc0tEeWFpaldkOU83TlZObEsySVE?oc=5",
+   "published": "2026-12-30T08:40:00.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-01-31",
+     "kind": "deadline",
+     "context": "MCA Extends AOC-4 Filing Deadline for FY 2025-26 to 31st January 2027 Without Additional Fees"
+    }
+   ]
+  },
+  {
+   "id": "85372357f82d",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "A2Z Taxcorp LLP",
+   "type": "Due date",
+   "title": "MCA Extends Time Limit for Filing Financial Statements in Form AOC-4 and its Variants for FY 2025-26 till January 31, 2027, without Additional Fees",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONkRjS1Y3M0ZSVlFyZXVyYUFhZWU3R2VJckFzVWJBNmFHZThsT2pKOVF3YW9vUThtOEp5NG0wR2MzUS0tTTN6cFZYNzJXS3Y0QjZiODBnU0c0Z2ZXMFFPWHJRQ0w1d2l1dmFaTlFQcWU5NUx4SmtXWUtFZm1Td2ZsSDdTWVhDYzl3YUlpOExlZUhBdzI0Z0ZuTmJtdE9ZWk40VlVNWXI1TlFVT05KRWVweXctSFNyZ1VZUEdVZ0FJcTMwUmQ4U1ZsWi04UGhmSWU2THdLcDQ4dnlCbXFocWRkNG9rYTFYVzgxTXNVYWV4TF9kRlJjVTFhbGpQN1dyQQ?oc=5",
+   "published": "2026-12-30T08:25:05.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-01-31",
+     "kind": "deadline",
+     "context": "MCA Extends Time Limit for Filing Financial Statements in Form AOC-4 and its Variants for FY 2025-26 till January 31, 2027, without Additional Fees"
+    }
+   ]
+  },
+  {
+   "id": "f2a33054c5f0",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "Business Standard",
+   "type": "Due date",
+   "title": "MCA extends FY26 filing deadline for second time amid portal glitches",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT3drOFVzSTBqcU1pQVpDMnZROVAwQWFvRm5CYzFhNTNUWnhwcEwtbk84LUc1WWNnOEctZktHdG5tZXhrRWxfS3Q5MUlLVmJPY1FldGczRHphakhBS2h6ajQyd0JBaVlUTmZPRjliNWJra0hIWnJJY3QyalNocWhDbnN6UlVRQ0tUdU9tSnRuYV9MS05sdENSbHc5ZDlfV0k5RlBjamZUMUhZMnF0dThqTXJfV3JZYXRnempOVHdTbGY1QTNUZ0I5bmNyLWxrM0o1WnBQWNIB2gFBVV95cUxNd0ppajZpY2szejFpWkYyTVZ2UzNQTEd2Q2tmUG4yOHFubHU3cGQ2REJwUG55X09CZkVIcm4tRnU0a2tqMU9fT18wS0g5b0tSb1hNMEp2LTZLejNIQWRUWi1zU1o3MFg1T2lndnN2ekEyZDFmREtmN29Zc1dLZkpjbm5Qc1FjZnJUcHM0MXVRNERxdUdKN2RUS3JDRkZ6ckgwZ3gtWnVRNGNvczVJZ0VzVFdHbmhtczNXTFJZYkZqZFhmbDlMdEVzUERCWHVRd2htOXpzNzF3Um5NUQ?oc=5",
+   "published": "2026-12-30T12:15:35.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "c7994a5a9c32",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "Juris Hour",
+   "type": "Due date",
+   "title": "MCA Extends Deadline for Filing Financial Statements for FY 2025-26 Without Additional Fees Till January 31, 2027",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0s4RjJzYXEybElBbVYtVVJVU2FOeGNlcUFKc1k3dm1NcUlzMTVsSk1VS1Q1dXhQX1RXYTI2UkI3b0RDZFpyb3lpQkJBc0xsVkNGQTFjdThRSHo4ZnMwcVVkX2RSYTY4RWl6dWx1Rnh4MmY0REZMNnN6UkJZRTJmM25SRDF3TkJlZEgxdGNwVEg5dw?oc=5",
+   "published": "2026-12-30T09:37:21.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-01-31",
+     "kind": "deadline",
+     "context": "MCA Extends Deadline for Filing Financial Statements for FY 2025-26 Without Additional Fees Till January 31, 2027"
+    }
+   ]
+  },
+  {
+   "id": "f7cc60fff648",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "Business Standard",
+   "type": "Due date",
+   "title": "Govt extends deadline for companies to file annual statements till Jan 31",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNelRhcnBZQmx6T3lCTkVhX3pJY2xLSTdnRUJ5UnZEeTNRNDRSdHUyZlJwV1dUYWZ0THl0YnpIQkhsRkl2dTlJdEpMc3JPVTd2U1c5UnhvdkJoTjVzMHRCRjIxc1pmNTRrT3hjdGgzUXJyUlppdXh1aS1yMnpvcjNwT3NpR3I3aXNjX0RrTnBxTUFEdVo1em5ocnBDdGMxcnJ2SzJPZlBDQ0tyNVBXT2hFVTRGMEJ5amFIM1NGLVNxREM4MEFUeGhKWEk0UUc3LVpJMmVNZGh2eUNTZ9IB3wFBVV95cUxQUTJvNEZ3akh4UzVRUjFVYk16ajBVTURGMHJQSW5pc3hZajJ2VzRvQ2JSQlNYZnV5WTQtMnEwUV9XMzBaRy11VnJrUElPNU51Z1NqWTBPM2ppSnFsRU1VaFlOTEZNNGVEM0ZSRnJJWnJnazhZYS1TOHFRVngxdVlvUnBNLXg2bVloaGtYWURwaHUyVFVOWkcwODRnTm1kTVl4YUpFSzBydUpaQ3FiY0NfdUhzNm5TNzdiZ2RjQ01xZjIzWVdwRFNYWGNFbk0xRjZsUl9QVUtQQVBsdTE2U1h3?oc=5",
+   "published": "2026-12-30T10:01:31.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "b088362f4088",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "Free Press Journal",
+   "type": "Due date",
+   "title": "MCA Offers New Year Relief To Companies, FY26 Financial Statement Filing Deadline Extended To January 31",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORjNHQlpZdnFDWmwySDA5S21tLVJQUGNWZFVRSnRsU2RhRzlOTWtNR2Q1T2JfakoxUTBaal9aLVBPTTlnWEhUa2V6VVZScEhMZXBpbFBjV1pXSTdKRktyQnktdnRXUllRbElIRFdMd1ZaUGxZZDl1Q1R6OW5aUHZwSkdQdndiVk5peU5vVndvSEV5eWJHSFd5UTlfUFBtWUk4SEgxSnBfblNoUmtORzY3dHkwWlQ0d0FpM3lyWE5aV0RLVjFjY0NSTjNYdmR3RkJGVzVwZ2FxM1ZmTTBl0gHiAUFVX3lxTE5OeEVzVjFYeFNQZzdMRzFScnZaQm9VLS1nUG51TWQ3V09zbGstQUU5aGlrMC1kbWhXYzllMFNXenByQy1WcVhzY3U1Y3Z2VnpQdjZMUWVDSEpDamh4anFJdnBKbGVwaVVVRUJuNGw2Ty1BeWx5bGw5NVJlMlJpbXVzT2hxRlQzWUZLdDVYamk3QzgtblEtbEkxUFlCZ1Boa2x1aVZLUTV2SFZZT0dEQkw1aHMxVnFVR3Q0UmtBWDhUZmQ4SV9lSjlEZy0xbVc5ZmFHSEpTLUd2dDhkWDlCOG9GYlE?oc=5",
+   "published": "2026-12-30T10:02:24.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "2f10cd789622",
+   "area": "mca",
+   "sourceId": "news-mca",
+   "source": "News search: MCA",
+   "official": false,
+   "publisher": "StudyCafe",
+   "type": "Due date",
+   "title": "MCA Extends Due Date for Financial Statements Filing in Form AOC-4 and Its Variants for FY 2025-26",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVBJWDh5SlRPdGlTaXVwN3R4bWMwTXN3U1l5LUROQXhYYjQ5M2E2UWRvNWVLOVEtbDdsa1JtV21wQ1ZRbXROVjVxREg4b3dpYU1FOVFvUTZaVk8xZEFYZlloUjlQcVpUYXFaQ1J4NVM5ckdrRU1LQWkycGxoeXhMMERZYXRQcC1iOGNnUTFWRnh2R19XS3lkbFBVb1ZqSDgzMmVXTTBOSjZ3MVFKc0xjdEJJWVZZOEFhTU0zd21ZWVdhMW4xVlBaSkJ3Yw?oc=5",
+   "published": "2026-12-30T09:42:28.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "e43117cc7529",
+   "area": "it",
+   "sourceId": "taxguru-it",
+   "source": "TaxGuru Income Tax",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Income Tax | Bombay HC Stayed Section 271DA Penalty Proceedings Pending Quantum Appeal",
+   "link": "https://taxguru.in/income-tax/bombay-hc-stayed-section-271da-penalty-proceedings-pending-quantum-appeal.html",
+   "published": "2026-12-30T08:11:57.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "The post Bombay HC Stayed Section 271DA Penalty Proceedings Pending Quantum Appeal appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "1a06002dd2e2",
+   "area": "mca",
+   "sourceId": "taxguru-company",
+   "source": "TaxGuru Company Law",
+   "official": false,
+   "publisher": "",
+   "type": "Due date",
+   "title": "Company Law | MCA Extends AOC-4 Filing Deadline for FY 2025-26 to 31 January 2027",
+   "link": "https://taxguru.in/company-law/mca-extends-aoc-4-filing-deadline-fy-2025-26-31-january-2027.html",
+   "published": "2026-12-30T08:47:24.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "MCA extends AOC-4 and its variants filing deadline for FY 2025-26 to 31 January 2027 without payment of additional fees.The post MCA Extends AOC-4 Filing Deadline for FY 2025-26 to 31 January 2027 appeared first on TaxGuru.",
+   "notes": [
+    "Summary: The Ministry of Corporate Affairs (MCA), vide General Circular No. 07/2026 dated 30 December 2026, has extended the time for filing annual financial statements in Form AOC-4 and its variants under the Companies Act, 2013, for the financial year…",
+    "The relaxation has been granted in continuation of General Circular No. 5/2026, following representations received from various stakeholders requesting an extension of the filing deadline.",
+    "Companies filing their financial statements in these prescribed forms within the extended period will not be required to pay additional filing fees."
+   ],
+   "refs": [
+    "General Circular No. 07/2026",
+    "General Circular No. 5/2026",
+    "Circular No. 07/2026",
+    "Circular No. 5/2026"
+   ],
+   "deadlines": [
+    {
+     "date": "2027-01-31",
+     "kind": "deadline",
+     "context": "Company Law | MCA Extends AOC-4 Filing Deadline for FY 2025-26 to 31 January 2027\nMCA extends AOC-4 and its variants filing deadline for FY 2025-26 to 31 January 2027 without payment of additional fees."
+    }
+   ]
+  },
+  {
+   "id": "9acb05c002f3",
+   "area": "mca",
+   "sourceId": "taxguru-corporate",
+   "source": "TaxGuru Corporate Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Corporate Law | Judgments Based on Unverified AI-Generated Propositions Are Legally Unsustainable: Delhi HC",
+   "link": "https://taxguru.in/corporate-law/judgments-based-unverified-ai-generated-propositions-legally-unsustainable-delhi-hc.html",
+   "published": "2026-12-30T11:03:25.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "The post Judgments Based on Unverified AI-Generated Propositions Are Legally Unsustainable: Delhi HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "061c9ef9affc",
+   "area": "mca",
+   "sourceId": "taxguru-corporate",
+   "source": "TaxGuru Corporate Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Corporate Law | Fashion Company Restrained From Infringing Copyrighted Sound Recordings: Delhi HC",
+   "link": "https://taxguru.in/corporate-law/fashion-company-restrained-infringing-copyrighted-sound-recordings-delhi-hc.html",
+   "published": "2026-12-30T11:02:23.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "The post Fashion Company Restrained From Infringing Copyrighted Sound Recordings: Delhi HC appeared first on TaxGuru.",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "fc12d929a424",
+   "area": "mca",
+   "sourceId": "taxguru-corporate",
+   "source": "TaxGuru Corporate Law",
+   "official": false,
+   "publisher": "",
+   "type": "Judgment",
+   "title": "Corporate Law | Mere Use of ‘Jihadi’ Not by Itself an Insult to Muslim Community: Karnataka HC",
+   "link": "https://taxguru.in/corporate-law/mere-jihadi-not-insult-muslim-community-karnataka-hc.html",
+   "published": "2026-12-30T08:25:18.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "Karnataka HC quashes criminal proceedings, holding that mere use of ‘Jihadi’ does not establish religious enmity or criminal intimidation.The post Mere Use of ‘Jihadi’ Not by Itself an Insult to Muslim Community:…",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "aeef67120b3f",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+   "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
+   "published": "2026-12-30T00:00:00.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+   "notes": [
+    "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "8b04284009bf",
+   "area": "sebi",
+   "sourceId": "taxguru-sebi",
+   "source": "TaxGuru SEBI",
+   "official": false,
+   "publisher": "",
+   "type": "Update",
+   "title": "SEBI | SEBI Revises Advertisement Code for Online Bond Platform Providers",
+   "link": "https://taxguru.in/sebi/sebi-revises-advertisement-code-online-bond-platform-providers.html",
+   "published": "2026-12-30T08:19:21.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "SEBI revises OBPP Advertisement Code from April 8, 2027, prescribing risk warnings, mandatory disclosures and restrictions on promotional claims.The post SEBI Revises Advertisement Code for Online Bond Platform Providers appeared first on TaxGuru.",
+   "notes": [
+    "Stock exchanges must establish requisite implementation systems, amend applicable rules and disseminate the circular to stock brokers.",
+    "CIRCULAR No: HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 | Dated: December 29, 2026",
+    "The provisions of this Circular shall come into force with effect from April 08, 2027."
+   ],
+   "refs": [
+    "Circular No. HO/17/48/",
+    "Circular No. HO/38/14/"
+   ],
+   "deadlines": [
+    {
+     "date": "2027-04-08",
+     "kind": "effective",
+     "context": "HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026 dated December 29, 2026, has revised the Advertisement Code applicable to Online Bond Platform Providers (OBPPs), effective from April 8, 2027."
+    }
+   ]
+  },
+  {
+   "id": "be16fd2a4f14",
+   "area": "sebi",
+   "sourceId": "taxguru-sebi",
+   "source": "TaxGuru SEBI",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "SEBI | SEBI Omits Regulation 22(6) and (7) of FPI Regulations, 2019",
+   "link": "https://taxguru.in/sebi/sebi-omits-regulation-22-6-7-fpi-regulations-2019.html",
+   "published": "2026-12-30T08:16:59.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "SEBI amends Foreign Portfolio Investors Regulations, 2019, omitting sub-regulations (6) and (7) of Regulation 22 with effect from Gazette publication.The post SEBI Omits Regulation 22(6) and (7) of FPI Regulations, 2019 appeared first on TaxGuru.",
+   "notes": [
+    "SEBI/LAD-DOP/2026/332 dated 24 December 2026, has notified the Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026, further amending the Foreign Portfolio Investors Regulations, 2019.",
+    "The amended regulations shall come into force from the date of their publication in the Official Gazette.",
+    "The notification also records that the principal regulations were originally published on 23 September 2019 and were last amended on 7 July 2026 through Notification No."
+   ],
+   "refs": [
+    "F. No. SEBI/LAD-DOP/2026/332"
+   ],
+   "deadlines": []
+  },
+  {
+   "id": "155c7c5430b6",
+   "area": "sebi",
+   "sourceId": "taxguru-sebi",
+   "source": "TaxGuru SEBI",
+   "official": false,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "SEBI | SEBI Amends Employees’ Service Regulations on Property Transactions",
+   "link": "https://taxguru.in/sebi/sebi-amends-employees-service-regulations-property-transactions.html",
+   "published": "2026-12-30T08:16:35.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "SEBI inserts Regulation 65A requiring prior OEC approval for employees’ immovable property transactions with persons having recent official dealings.The post SEBI Amends Employees’ Service Regulations on Property Transactions appeared first on TaxGuru.",
+   "notes": [
+    "SEBI/LAD-DOP/2026/331 dated December 24, 2026, has notified the Securities and Exchange Board of India (Employees’ Service) (Third Amendment) Regulations, 2026, amending the existing Employees’ Service Regulations, 2001.",
+    "Additionally, Regulation 66(5) has been amended to extend the existing transaction disclosure requirements to movable property.",
+    "No. 857(E) and were last amended on October 10, 2026 by the Securities and Exchange Board of India (Employees’ Service) (Second Amendment) Regulations, 2026 vide notification no."
+   ],
+   "refs": [
+    "F. No. SEBI/LAD-DOP/2026/331"
+   ],
+   "deadlines": []
+  },
+  {
+   "id": "a01b68f7abeb",
+   "area": "loan",
+   "sourceId": "news-loan-central",
+   "source": "News search: central schemes",
+   "official": false,
+   "publisher": "Cityairnews",
+   "type": "Scheme",
+   "title": "MGSIPA Organises Advanced Capacity Building Programme for Textile MSMEs of Ludhiana in Collaboration with NIIFT under RAMP Scheme",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR2FCOWdPcmpXSmpfa3hIQlE3LUExYUdncEk4cVRzY2hHdjdhQlMzck5TcDV6VWZzaG5IV3NuNENYS1NhNG9TSW9OYzFiaTRkeUNubUFDSkNBN3hFVEpLR1FmZFFWYkN6bW1LZVhIaFZUZThPRWM5N1NvQWVEMVR1ekNUZUsxV0h4VzZKQlNXVms2TG1YOER6R2t6TkVmZTQxclBkejRiTUVoZXRacWJteXB2bG1nNFd3R1RVSEhOQm04elJiU1dwSk04aWlmVVVKMU1JMlFMNGxqZk5GbDF3ZFNWazhMY0tXUlliU1J3em45WmJPUkR6Mg?oc=5",
+   "published": "2026-12-30T11:13:15.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "a8d773ae7e28",
+   "area": "loan",
+   "sourceId": "news-loan-mh",
+   "source": "News search: Maharashtra subsidies",
+   "official": false,
+   "publisher": "ET Government",
+   "type": "Scheme",
+   "title": "Govt preparing guidelines for ₹2,814 cr scheme to promote critical mineral processing: Reddy",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQUx4VmVCVzZqcXp6ZW1mSkRxT1BFM0hIOEtKUXYweU5FLUg4SHJ3MkhLSDNQc2h2dDE0OVJqcHBWSnZmMnJZbUFWMXlSejB4TkVIMHl0WXg1bkNZYjcwejBidk1pNWVHdXdqNDNFWTVNN204aXlxS1o0MmFEX1UzcWpIdGtpM05YY2FRdDVsY25tdXROYml6LUota2VfbXlhcFcyMWV5NDBTNVRNLVNOUnZzSHl0OTdWdlZyZVVYc0dJMlM4U2V3YVE1aUUzRDNmTGZkMlNpdXJkOGdDSUhmWWxwRVZpWXAzR01PV0Z5RWpKVThCRjR0OElMeERDaXpTeEstNUxOWdIB9wFBVV95cUxQVTNRVXZXcmR6NEF2ZGgxRzRaRkpEWmtJTnlXNW1YT3RNZ29hUWdLTjc2QzE4NEpuMGpIZm55NGo5a3FOQjByOC1haTRoNk1ZS1dtbGtpTmUtT19JcGNNMm5BaGFuWDFsNTdkRFNTa0ZiSlRjVGJsdEQyd1lZWXFpTTJ2X2ZLQ0xLTVM2bDVGWjN4VGJDdnhtRTNJWElISmwzOTRiUlhDVzhxazRodTkySTZXaGpVR0I5OE5XOFphNnA3WkZWeFpMVXNIaE9YdUtQSFltU0NtN2xzRGc0RDNFMzlha3FoeGhMZkdkVEpNQ1pIVmppM0ZN?oc=5",
+   "published": "2026-12-30T07:59:56.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "abebdc3a1bf0",
+   "area": "loan",
+   "sourceId": "news-loan-mh",
+   "source": "News search: Maharashtra subsidies",
+   "official": false,
+   "publisher": "Indian Masterminds",
+   "type": "Due date",
+   "title": "Govt Extends PLI Scheme for Textiles Application Deadline to February 28, 2027, to Boost Industry Participation",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTU2TGJtTXNscWpyMlBUZDItZXRma2R4MVpsSlpjcVRfVUxUaUpLU2tldWJZMkJrenctNWZBalRrclFtNVJtdlkxaEtDOHZYMTZ3VzlVZUEya0RuSUt1ZUw5dVFvQ0NFOWNtd1V4N2pKMVRhZTAxRmFVSy1XQWZOVmU5UmNraXo3YkNUaU9jMF85elRMc0s0MTNudTYwUmJZR2xtRGFHMUtRUQ?oc=5",
+   "published": "2026-12-30T08:21:23.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": [
+    {
+     "date": "2027-02-28",
+     "kind": "deadline",
+     "context": "Govt Extends PLI Scheme for Textiles Application Deadline to February 28, 2027, to Boost Industry Participation"
+    }
+   ]
+  },
+  {
+   "id": "49bf640e3c31",
+   "area": "loan",
+   "sourceId": "news-loan-mh",
+   "source": "News search: Maharashtra subsidies",
+   "official": false,
+   "publisher": "Free Press Journal",
+   "type": "Scheme",
+   "title": "Maharashtra Crosses 15.41 Lakh Households Under PM Surya Ghar Scheme",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONWloNWRHelMxdENtbHZXdTluX3k5dHR4b1pzbFo5aFdyOGRzSGR6cXhnZ0t1RjR1MTB4MHpmMHpzWUNNR09nSkp1NTlxZUkxU2NEbFdCVFptYUE0UzlsQU1jN3JVZDlSUW1XaXhqQlpNcFlkRmk0eDJXNzNKRXpvYmtxMzdueVEtNllkZDZNV2VvVGgtWE1sUlRqdnlWNERIQ0p3Qm90MNIBrAFBVV95cUxQQXlOM1h2R2kzQTFXTE1nMUN4Wmt1dEYxblBkV3BnUnB2VFYwdzl2QVBEZFZVVFVlYUl3ZjR2bjBGTVVKZFZ1VnNsN1p0RGxZSmJSUWx5NmNFOVhIbnNDbks1SmRPR2gtSldncjhVRjVRSkFGemh5dWFRZm9fSTc0eURKSEh5X3ROaDRDUnBYa0M2RDJqZ04wRXZnSjkzaU1YMTVLc3NtdVZjM2dt?oc=5",
+   "published": "2026-12-30T10:29:33.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "2ddb831ba7ec",
+   "area": "loan",
+   "sourceId": "news-loan-mh",
+   "source": "News search: Maharashtra subsidies",
+   "official": false,
+   "publisher": "lagatar24.com",
+   "type": "Scheme",
+   "title": "Modi Government’s UDAN Scheme: Have Thousands of Crores Gone Down the Drain?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnV3YjZYU08wQlJRTnhhZE0xcTNsM2lJdUZiZ1ZTbFpINlpDaGJyeUp6YjFyU1hWN29pZEZqUGwtVDV6VDc1TXpGNENNdU44RTZfc2todHVvMVJlZmZWVzN6R2Vta1hjMG9MaVNVMFZkMjdHZ2oyTDBQSUQ1VVJFQ0JuTUZ6UGtpNzNXMVk2ZXRXckxlT28tVmRhRHk?oc=5",
+   "published": "2026-12-30T08:50:04.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "7144abf70c3e",
+   "area": "loan",
+   "sourceId": "news-loan-north",
+   "source": "News search: UP, Delhi, Punjab, Haryana, Bihar",
+   "official": false,
+   "publisher": "Islamabad 51",
+   "type": "Scheme",
+   "title": "Punjab electric bike scheme kicks off today with Rs90,000 subsidy per unit",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmtFZWxKTFI4ckRDcGhWaVlabE9HV3JnVXlqZVhzN3JUSDlfRFdhQlhHYzFQeHgtNGFXZ2RfRXZodldUajloSGUtU3p6dE03b0NMTjkyNndYV1FpZjZ6QlA2REc5b2NkX3lqZW43enJFQTFXS2ZwMThDVEdMeHFFZEtza2I5U29fWXVUVVBNT2pLdmw0MGtyMWQ3ODF1WG8?oc=5",
+   "published": "2026-12-30T05:03:35.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "cab436118ed5",
+   "area": "loan",
+   "sourceId": "news-loan-farm",
+   "source": "News search: agriculture and MSME credit",
+   "official": false,
+   "publisher": "LiveChennai",
+   "type": "Scheme",
+   "title": "Tamil Nadu Sanctions Rs 2,283 Crore for Rural Infrastructure Development Under TN-VETRI Scheme",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ldl9JTENMWE14cWRncUpFZ0NFMWtHSXhSQ05wbERZaEppWU5Sck0tUkdzWFk5T0lfR2JzOVE4M3pzbXlhUk9uRDA3bDA3UjNZVHFkUEN4anpEWm44SUhFQnMtMHp5X1VlN2xGYi1ZUQ?oc=5",
+   "published": "2026-12-30T04:14:28.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
   {
    "id": "f4b6a3b8ded0",
    "area": "gst",
@@ -1714,6 +2211,63 @@
    "refs": [],
    "deadlines": [],
    "pdf": true
+  },
+  {
+   "id": "21c8efe1c5db",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
+   "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html",
+   "published": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
+   "notes": [
+    "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "d076d0e4cd1e",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+   "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+   "published": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+   "notes": [
+    "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026"
+   ],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "c1aafca24883",
+   "area": "sebi",
+   "sourceId": "sebi-rss",
+   "source": "SEBI",
+   "official": true,
+   "publisher": "",
+   "type": "Amendment",
+   "title": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
+   "link": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-regulations-2001-last-amended-on-december-29-2026-_106530.html",
+   "published": "2026-12-29T00:00:00.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
+   "notes": [
+    "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]"
+   ],
+   "refs": [],
+   "deadlines": []
   },
   {
    "id": "1c8d4204ab15",
@@ -4407,6 +4961,23 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORDFfdmFaR0JvZHJ0YzB2LVhiWlhpNzBJWVJrbHptMmZqY2lWanR3RHNibE43RFdzUENrUndEVms3TXRES1pBVFpINEZmMWtReDdRTEUxQ0JVMERhNnd6aTFXdWsydzFJWWJYUERnaXVHbGtXbm9LQzRfY3JFc0xCSVVzV3E0VlIxRHQ2V1dLc1p3VzY2S2VnaG9DNl9XSTBRYmQwZG9mU2c5SEdzb0J5cDhSMEg2UTZkNFRoSVN3M0h0S0U1Z3ZqcDJjcHJNSTZaZk5XZ9IB2gFBVV95cUxOVjdVWW4wdEd4WlJublBFejJoajNVRHdrdFdldElDQldwc2F1ZnBPZ0k4WTBIWU9vUWQwSnM3MVc1WHpDa2lpSXhnLXdsclU4VFI4WmVDUUxJTndUeE5hLUpvQ0xFeGpsbmNZVmZGNjA0enJVSDZpc1RmRm5PNERqdzB6dWw2eUxVTk9GY2RRcmdFZ2FjaEVlQklBQ1hkQjUweXhmRUpyUDVkUDJVX0w0RGlSRklFcUowR0hMYS01VVBXd1FxVFB0Qy13YXJlYXN2a3FSY2dGamZYZw?oc=5",
    "published": "2026-12-28T18:43:49.000Z",
    "firstSeen": "2026-12-28T20:15:56.068Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
+   "id": "da0474ff0e85",
+   "area": "labour",
+   "sourceId": "news-labour",
+   "source": "News search: EPFO, ESIC, labour codes",
+   "official": false,
+   "publisher": "Careers360",
+   "type": "Notification",
+   "title": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtOTRZTWtab0p5dXQ3QWJJX2F4eUdaSktaZXlqZjNCV2ZvVUtxSTNvNHZvdnlseVNnd2h4RVVvNDNLX2FTWmwzalZaZmhpQ214YUVHR3ZmWmJJUklSV2UtS2p3TUtUMlZHVWZMcQ?oc=5",
+   "published": "2026-12-28T15:19:00.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
    "summary": "",
    "notes": [],
    "refs": [],
@@ -25542,6 +26113,23 @@
    "deadlines": []
   },
   {
+   "id": "8f9218f2c4d3",
+   "area": "loan",
+   "sourceId": "news-loan-farm",
+   "source": "News search: agriculture and MSME credit",
+   "official": false,
+   "publisher": "Career Power",
+   "type": "Notification",
+   "title": "SBI PO 2027 Notification, Application Dates & Eligibility Criteria",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5SXNnYzF0Yjd5cUJyNFkyVXNDSFlYbGFsbEdYMUdxUXBxeWRxejMzRWZBXzRmeWtlUjNlSFNPZmhVSGJmc3JQMTE3eUktUlU?oc=5",
+   "published": "2026-12-17T08:00:00.000Z",
+   "firstSeen": "2026-12-30T13:04:11.285Z",
+   "summary": "",
+   "notes": [],
+   "refs": [],
+   "deadlines": []
+  },
+  {
    "id": "5a5c5a2b800f",
    "area": "mh",
    "sourceId": "news-mh",
@@ -45461,7 +46049,10 @@
    "summary": "",
    "notes": [],
    "refs": [],
-   "deadlines": []
+   "deadlines": [],
+   "alsoIn": [
+    "News search: Maharashtra levies"
+   ]
   },
   {
    "id": "e54a0990e13d",
